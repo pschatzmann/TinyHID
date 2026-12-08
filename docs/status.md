@@ -1,0 +1,3 @@
+# Status
+
+Unit tests (wire format, descriptor parser, bridge, CH9350 protocol, streams, TCP, device selection, BLE GATT objects) pass on Linux, and all examples compile for ESP32, ESP32-S3, ESP32-C3, Pico, Pico W and Pico 2 W. On hardware, `NimBLEHIDOutput` was tested on an ESP32 with a Linux host and `NimBLEHIDInput` on an ESP32 with a Linux PC as BLE device; `thid-bridge --out ble` (`LinuxBLEHIDOutput`, BlueZ 5.72) was tested with an ESP32 running `NimBLEHIDInput` as host (pairing, keyboard and mouse reports); the other board ports have not been tested on hardware yet, and the ESP-IDF Bluetooth Classic ports are only compile checked.

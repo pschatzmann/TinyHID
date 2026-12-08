@@ -1,0 +1,12 @@
+# Lets members of the group "input" use thid-bridge without root:
+# read /dev/hidraw* and create virtual devices with /dev/uinput and /dev/uhid.
+# (/dev/input/event* already belong to group "input" on most distributions.)
+#
+#   sudo cp 70-thid-bridge.rules /etc/udev/rules.d/
+#   sudo udevadm control --reload && sudo udevadm trigger
+#   sudo usermod -aG input $USER     # then log in again
+#
+# Note: members of "input" can read every keystroke and inject input.
+KERNEL=="uinput", GROUP="input", MODE="0660", OPTIONS+="static_node=uinput"
+KERNEL=="uhid", GROUP="input", MODE="0660"
+SUBSYSTEM=="hidraw", GROUP="input", MODE="0660"

@@ -1,0 +1,22 @@
+PROJECT_NAME           = "TinyHID"
+PROJECT_BRIEF          = "Header-only HID bridge for BLE, Bluetooth, USB, CH9350 and Streams"
+PROJECT_NUMBER         = 0.1.0
+OUTPUT_DIRECTORY       = html-out
+INPUT                  = src README.md
+USE_MDFILE_AS_MAINPAGE = README.md
+FILE_PATTERNS          = *.h *.md
+RECURSIVE              = YES
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = NO
+EXTRACT_STATIC         = YES
+OPTIMIZE_OUTPUT_FOR_C  = NO
+MARKDOWN_SUPPORT       = YES
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+GENERATE_LATEX         = NO
+SOURCE_BROWSER         = YES
+ENABLE_PREPROCESSING   = YES
+MACRO_EXPANSION        = YES
+PREDEFINED             = "THID_PRINTF_FORMAT(x,y)="
+QUIET                  = YES
+WARN_IF_UNDOCUMENTED   = NO

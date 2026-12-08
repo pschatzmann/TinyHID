@@ -1,0 +1,13 @@
+{
+  "name": "TinyHID",
+  "version": "0.1.0",
+  "description": "Header-only HID bridge: reads keyboards, mice, remotes, barcode scanners and gamepads from several devices at once (BLE, Bluetooth, USB, CH9350, Stream) and sends their events to several outputs (BLE, Bluetooth, USB, CH9350, Stream), on one board or forwarded between boards.",
+  "keywords": "hid, ble, bluetooth, usb, keyboard, mouse, gamepad, bridge, ch9350",
+  "repository": { "type": "git", "url": "https://github.com/pschatzmann/TinyHID" },
+  "authors": [{ "name": "Phil Schatzmann", "maintainer": true }],
+  "license": "MIT",
+  "frameworks": "arduino",
+  "platforms": ["espressif32", "raspberrypi"],
+  "headerOnly": true,
+  "build": { "srcFilter": ["-<*>"] }
+}
