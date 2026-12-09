@@ -139,7 +139,7 @@ Processing events in your own code</h1>
 <p>To feed your own events into the bridge, derive a class from <span class="tt">HIDInput</span> and call <span class="tt">emit()</span>, e.g. <span class="tt">emit(HIDEvent::makeKeyboard(modifiers, keys))</span>. <span class="tt">emit()</span> can be called from any task or interrupt.</p>
 <h2 class="doxsection"><a class="anchor" id="example-keyboard-and-mouse-at-the-same-time"></a>
 Example: keyboard and mouse at the same time</h2>
-<p>One <span class="tt">NimBLEHIDInput</span> connects to up to 3 BLE devices, e.g. a keyboard and a mouse. A single <span class="tt">CallbackOutput</span> receives the events of both; <span class="tt">e.type</span> tells them apart and <span class="tt">e.device</span> says which device sent them:</p>
+<p>On the ESP32, one <span class="tt">BLEHIDInput</span> connects to up to 3 BLE devices, e.g. a keyboard and a mouse (on the Pico W to one). A single <span class="tt">CallbackOutput</span> receives the events of both; <span class="tt">e.type</span> tells them apart and <span class="tt">e.device</span> says which device sent them:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &quot;<a class="code" href="TinyHID_8h.html">TinyHID.h</a>&quot;</span></div>
 <div class="line"><span class="preprocessor">#include &quot;<a class="code" href="BLE_8h.html">TinyHID/BLE.h</a>&quot;</span></div>
 <div class="line"> </div>
@@ -184,7 +184,7 @@ Example: keyboard and mouse at the same time</h2>
 <div class="line"><span class="keywordtype">int</span> ble = bridge.addInput(bleIn);   <span class="comment">// e.source == ble for its events</span></div>
 <div class="line"><span class="keywordtype">int</span> usb = bridge.addInput(usbIn);   <span class="comment">// e.source == usb</span></div>
 </div><!-- fragment --></li>
-<li>To forward both instead of handling them, add an output such as <span class="tt">Esp32USBHIDOutput</span> or <span class="tt">NimBLEHIDOutput</span> in place of the callback: keyboard and mouse then appear there as one combined device. </li>
+<li>To forward both instead of handling them, add an output such as <span class="tt">USBHIDOutput</span> or <span class="tt">BLEHIDOutput</span> in place of the callback: keyboard and mouse then appear there as one combined device. </li>
 </ul>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->

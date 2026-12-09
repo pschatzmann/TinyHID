@@ -25,11 +25,12 @@
 var NAVTREE =
 [
   [ "TinyHID", "index.html", [
+    [ "Why another HID library", "index.html#why-another-hid-library", null ],
     [ "Example", "index.html#example", null ],
     [ "Documentation", "index.html#documentation", null ],
     [ "Installation in Arduino", "index.html#installation-in-arduino", null ],
     [ "License", "index.html#license", null ],
-    [ "BLE Input with NimBLEHIDInput", "md_docs_2ble-input.html", null ],
+    [ "BLE Input on the ESP32 (NimBLEHIDInput)", "md_docs_2ble-input.html", null ],
     [ "CH9350 Modules", "md_docs_2ch9350.html", null ],
     [ "Routing and Processing Events", "md_docs_2events.html", [
       [ "Routing", "md_docs_2events.html#routing", null ],
@@ -101,7 +102,7 @@ var NAVTREEINDEX =
 "classthid_1_1Lock.html#adb98ab709bee1cffaaf73b3970302dcd",
 "classthid_1_1PicoBluetoothHIDOutput.html#ac63c71587c1d78d9283ebc12f5e78dc7",
 "classthid_1_1ch9350proto_1_1FrameParser.html#add6ff6b0222cd9f60a0160c0184be1e8",
-"namespacethid_1_1linuxkeys.html#acdf365e57078a4bfa9625f745f739c50"
+"namespacethid_1_1linuxkeys.html#aa2a15c3c82d5b88c6cf25de3f4ee8ea5"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

@@ -111,6 +111,18 @@ $(function(){initNavTree('index.html','',''); });
 <li>Runs and is tested on Linux with CMake; the <span class="tt">thid-bridge</span> command line tool makes a PC a bridge node (also as BLE keyboard/mouse)</li>
 </ul>
 <p>Runs on ESP32 (incl. S2/S3/P4/C3/C6/H2), RP2040/RP2350 (incl. Pico W) and Linux: see <a class="el" href="md_docs_2platforms.html">Platforms</a> for which input and output classes each one supports.</p>
+<h1 class="doxsection"><a class="anchor" id="why-another-hid-library"></a>
+Why another HID library</h1>
+<p>There are good Arduino libraries for HID, but each covers one side of one connection: the Arduino <span class="tt">Keyboard</span>/<span class="tt">Mouse</span> libraries and ESP32 BLE Keyboard make the board a keyboard, USB Host Shield or PS2Keyboard read one. Each has its own data model (characters, key codes or raw reports) and usually supports one platform. Combining them, e.g. to turn a BLE keyboard into a USB keyboard, means writing the glue yourself: converting between the models, merging keys of several keyboards, and releasing keys when a device disconnects, so that nothing stays pressed.</p>
+<p>TinyHID is that glue, as a library:</p>
+<ul>
+<li><b>One event model for everything:</b> every input produces the same keyboard, mouse, consumer and gamepad events, and every output accepts them. Any input works with any output, and new inputs or outputs work with all existing ones.</li>
+<li><b>Several devices at once:</b> any number of inputs and outputs in one sketch, with routing. The state of all devices is merged correctly, and disconnects or link losses release the keys.</li>
+<li><b>Same code on every board:</b> <span class="tt">BLEHIDInput</span>, <span class="tt">USBHIDOutput</span> etc. select the implementation for the board, so a sketch moves between ESP32, RP2040 and Linux with few or no changes.</li>
+<li><b>Between boards and PCs:</b> events can be forwarded over a UART or TCP, so the input and the output do not need to be on the same board. <span class="tt">thid-bridge</span> makes a Linux PC part of the chain.</li>
+<li><b>Tested:</b> the core runs on Linux, where the protocol handling is unit tested without hardware.</li>
+</ul>
+<p>If you only need one thing, e.g. a board that types text as a BLE keyboard, a library with a <span class="tt">print()</span>-style API like ESP32 BLE Keyboard is simpler. TinyHID is for connecting devices: reading, converting, combining and forwarding HID input.</p>
 <h1 class="doxsection"><a class="anchor" id="example"></a>
 Example</h1>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &quot;<a class="code" href="TinyHID_8h.html">TinyHID.h</a>&quot;</span></div>
@@ -140,7 +152,7 @@ Example</h1>
 Documentation</h1>
 <ul>
 <li><a class="el" href="md_docs_2platforms.html">Platforms and board settings</a>: supported inputs and outputs per platform, Arduino IDE board settings, Arduino ESP32 restrictions</li>
-<li><a class="el" href="md_docs_2ble-input.html">BLE input</a>: using BLE keyboards, mice and remotes with <span class="tt">NimBLEHIDInput</span></li>
+<li><a class="el" href="md_docs_2ble-input.html">BLE input</a>: using BLE keyboards, mice and remotes with <span class="tt">BLEHIDInput</span> on the ESP32</li>
 <li><a class="el" href="md_docs_2events.html">Routing and processing events</a>: <span class="tt">route()</span>, <span class="tt">CallbackOutput</span>, custom inputs and outputs</li>
 <li><a class="el" href="md_docs_2stream.html">Forwarding over a Stream</a>: sending events between boards via Serial or TCP</li>
 <li><a class="el" href="md_docs_2ch9350.html">CH9350 modules</a>: USB input and output via a CH9350 module</li>

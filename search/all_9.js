@@ -15,7 +15,7 @@ var searchData=
   ['info_12',['info',['../structthid_1_1HIDEvent.html#a74ff5a2e170f22bdcf1730efe3d126c4',1,'thid::HIDEvent::info'],['../classthid_1_1Logger.html#aa077b0bf5345d3a5ee0fda54eccada34',1,'thid::Logger::info()']]],
   ['initdevice_13',['initDevice',['../classthid_1_1PS2Input.html#a8e67d5a586f702aefc00a4d0c8ccff83',1,'thid::PS2Input::initDevice()'],['../classthid_1_1PS2KeyboardInput.html#a2aa77e351a7e797cdfb91d195a20245f',1,'thid::PS2KeyboardInput::initDevice()'],['../classthid_1_1PS2MouseInput.html#a23d4e1a7fe274247bc28c115d57caf2f',1,'thid::PS2MouseInput::initDevice()']]],
   ['input_14',['input',['../classthid_1_1HIDBridge.html#a7365b35d95530ac32abd8114b5ea622f',1,'thid::HIDBridge::input()'],['../classthid_1_1UHIDDevice.html#aab1f1edead7a2cde0743c5bdc612e5c6',1,'thid::UHIDDevice::input()']]],
-  ['input_20with_20nimblehidinput_15',['BLE Input with NimBLEHIDInput',['../md_docs_2ble-input.html',1,'']]],
+  ['input_20on_20the_20esp32_20nimblehidinput_15',['BLE Input on the ESP32 (NimBLEHIDInput)',['../md_docs_2ble-input.html',1,'']]],
   ['inputcount_16',['inputCount',['../classthid_1_1HIDBridge.html#aadb1d8c96ffd5a7e187699ab73b19f0d',1,'thid::HIDBridge']]],
   ['inputs_20and_20outputs_17',['Supported inputs and outputs',['../md_docs_2platforms.html#supported-inputs-and-outputs',1,'']]],
   ['inputstate_18',['InputState',['../classthid_1_1InputState.html',1,'thid']]],
