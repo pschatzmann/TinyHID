@@ -11,6 +11,7 @@
 | USB input (host) | via CH9350 | `Esp32USBHIDInput` | `TinyUSBHIDInput` (native or PIO-USB) | `LinuxEvdevInput`, `LinuxHidrawInput`, `LinuxMatchInput` |
 | USB output (device) | via CH9350 | `Esp32USBHIDOutput` | `TinyUSBHIDOutput` | `LinuxUInputOutput`, `LinuxUHIDOutput` |
 | CH9350 module | `CH9350Input`, `CH9350Output` | same | same | same (serial adapter) |
+| PS/2 keyboard, mouse (input) | `PS2KeyboardInput`, `PS2MouseInput` | same | same | – |
 | Stream (Serial, TCP ...) | `StreamInput`, `StreamOutput` | same | same | same (`PosixSerialStream`, `TcpClientStream`, `TcpServerStream`) |
 | Text (barcode scanners) | `KeyboardTextSink` | same | same | same |
 | Debug output | `PrintOutput` | same | same | same |

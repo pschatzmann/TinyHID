@@ -37,7 +37,7 @@ set(THID_WARNINGS -Wall -Wextra -Wno-unused-parameter)
 
 if(THID_BUILD_TESTS)
   enable_testing()
-  foreach(t test_codec test_parser test_bridge test_ch9350 test_stream test_linux)
+  foreach(t test_codec test_parser test_bridge test_ch9350 test_stream test_linux test_ps2)
     add_executable(${t} tests/${t}.cpp)
     target_link_libraries(${t} PRIVATE TinyHID)
     target_compile_options(${t} PRIVATE ${THID_WARNINGS})

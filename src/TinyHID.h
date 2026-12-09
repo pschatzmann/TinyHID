@@ -2,7 +2,7 @@
 /**
  * @file TinyHID.h
  * @brief Header-only HID bridge: keyboard, mouse, consumer and gamepad events from BLE,
- * Bluetooth Classic, USB, CH9350 modules or any Stream to BLE, Bluetooth, USB, CH9350 or a Stream.
+ * Bluetooth Classic, USB, CH9350 modules, PS/2 keyboards and mice or any Stream to BLE, Bluetooth, USB, CH9350 or a Stream.
  *
  * Includes the platform independent part and the ports that are available on the
  * current target. Platform ports are opt-in where they pull in large libraries:
@@ -27,6 +27,8 @@
 #include "TinyHID/stream/StreamOutput.h"
 #include "TinyHID/ch9350/CH9350Input.h"
 #include "TinyHID/ch9350/CH9350Output.h"
+#include "TinyHID/ps2/PS2KeyboardInput.h"
+#include "TinyHID/ps2/PS2MouseInput.h"
 
 #if THID_PLATFORM_LINUX
 #include "TinyHID/linux/LinuxDeviceFinder.h"

@@ -43,7 +43,7 @@ constexpr uint16_t kRawEvents = eventMask(EventType::Raw) | eventMask(EventType:
                                 eventMask(EventType::ReleaseAll);
 
 /// How a device is connected.
-enum class Transport : uint8_t { Unknown = 0, USB, BLE, BTClassic, Stream, CH9350, Linux, Virtual };
+enum class Transport : uint8_t { Unknown = 0, USB, BLE, BTClassic, Stream, CH9350, Linux, Virtual, PS2 };
 
 /// Device kinds, used as bits in DeviceData::kinds.
 enum DeviceKind : uint8_t { KindKeyboard = 1, KindMouse = 2, KindConsumer = 4, KindGamepad = 8 };
@@ -262,6 +262,7 @@ inline const char* toString(Transport t) {
     case Transport::CH9350: return "ch9350";
     case Transport::Linux: return "linux";
     case Transport::Virtual: return "virtual";
+    case Transport::PS2: return "ps2";
     default: return "unknown";
   }
 }
