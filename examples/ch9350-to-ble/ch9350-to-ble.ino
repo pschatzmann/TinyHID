@@ -5,7 +5,7 @@
 // Libraries: NimBLE-Arduino 2.x
 
 #include "TinyHID.h"
-#include "TinyHID/BLE.h"
+#include "TinyHID/BLEHIDOutput.h"
 
 const int RX_PIN = 16, TX_PIN = 17;
 

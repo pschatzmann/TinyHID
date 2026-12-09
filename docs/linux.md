@@ -71,6 +71,6 @@ thid-bridge --in "evdev:Apple Internal Keyboard:grab" --in evdev:id=046d:c05f --
 - The reports require an encrypted (paired) link, as HID hosts expect. After changing the descriptor parts, remove the pairing on the host, since hosts cache the services.
 - When `thid-bridge` stops, it disconnects the connected hosts, so they reconnect (without pairing again) when it is started the next time.
 - Bluetooth Classic HID output is not supported on Linux.
-- In your own programs: `BLEHIDOutput` from `TinyHID/BLE.h` (`LinuxBLEHIDOutput`, not included by `TinyHID.h`; link with `-ldbus-1`).
+- In your own programs: `BLEHIDOutput` from `TinyHID/BLEHIDOutput.h` (`LinuxBLEHIDOutput`, not included by `TinyHID.h`; link with `-ldbus-1`).
 
 __Permissions:__ `/dev/input/event*` and `/dev/hidraw*` need root or the group `input`; `/dev/uinput` and `/dev/uhid` need root or a udev rule. [70-thid-bridge.rules](../tools/thid-bridge/70-thid-bridge.rules) gives the group `input` access to all of them (instructions in the file). Members of `input` can read every keystroke and inject input, so only add trusted users.

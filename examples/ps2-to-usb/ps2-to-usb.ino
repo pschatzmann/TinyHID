@@ -7,7 +7,7 @@
 // Leave out the input you do not need.
 
 #include "TinyHID.h"
-#include "TinyHID/USB.h"
+#include "TinyHID/USBHIDOutput.h"
 
 PS2KeyboardInput keyboard(2, 3);  // clock, data
 PS2MouseInput mouse(4, 5);

@@ -4,7 +4,7 @@
 
 ```cpp
 #include "TinyHID.h"
-#include "TinyHID/BLE.h"
+#include "TinyHID/BLEHIDOutput.h"
 
 PS2KeyboardInput keyboard(4, 5);  // clock GPIO, data GPIO
 PS2MouseInput mouse(6, 7);

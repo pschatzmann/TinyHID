@@ -61,7 +61,7 @@ On the ESP32, one `BLEHIDInput` connects to up to 3 BLE devices, e.g. a keyboard
 
 ```cpp
 #include "TinyHID.h"
-#include "TinyHID/BLE.h"
+#include "TinyHID/BLEHIDInput.h"
 
 BLEHIDInput bleIn;             // BLE keyboard + mouse
 HIDBridge bridge;

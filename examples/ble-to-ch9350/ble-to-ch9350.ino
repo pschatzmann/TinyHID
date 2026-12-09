@@ -6,7 +6,7 @@
 // Libraries: NimBLE-Arduino 2.x
 
 #include "TinyHID.h"
-#include "TinyHID/BLE.h"
+#include "TinyHID/BLEHIDInput.h"
 
 BLEHIDInput bleIn;
 CH9350Output ch9350(Serial1);

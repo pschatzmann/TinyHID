@@ -5,8 +5,8 @@
 // Put the BLE device into pairing mode; log output goes to Serial0 (UART, 115200).
 
 #include "TinyHID.h"
-#include "TinyHID/BLE.h"
-#include "TinyHID/USB.h"
+#include "TinyHID/BLEHIDInput.h"
+#include "TinyHID/USBHIDOutput.h"
 
 BLEHIDInput bleIn;
 USBHIDOutput usbOut("TinyHID");

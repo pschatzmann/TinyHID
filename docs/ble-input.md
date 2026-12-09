@@ -1,10 +1,10 @@
 # BLE Input on the ESP32 (NimBLEHIDInput)
 
-`NimBLEHIDInput` (`BLEHIDInput` of `TinyHID/BLE.h` on the ESP32) makes the ESP32 a BLE host (like a phone or PC) for BLE keyboards, mice, media remotes, barcode scanners and gamepads:
+`NimBLEHIDInput` (`BLEHIDInput` of `TinyHID/BLEHIDInput.h` on the ESP32) makes the ESP32 a BLE host (like a phone or PC) for BLE keyboards, mice, media remotes, barcode scanners and gamepads:
 
 ```cpp
 #include "TinyHID.h"
-#include "TinyHID/BLE.h"
+#include "TinyHID/BLEHIDInput.h"
 
 BLEHIDInput bleIn;                     // connects to any BLE HID device
 PrintOutput printer(Serial);

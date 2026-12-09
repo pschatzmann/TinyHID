@@ -117,24 +117,24 @@ class PicoBluetoothHIDInput : public HIDInput {
   }
 
   // callbacks from BTstack
-  static void onKeyDown(void* ref, int usage) { ((PicoBTHIDInput*)ref)->key(usage, true); }
-  static void onKeyUp(void* ref, int usage) { ((PicoBTHIDInput*)ref)->key(usage, false); }
+  static void onKeyDown(void* ref, int usage) { ((PicoBluetoothHIDInput*)ref)->key(usage, true); }
+  static void onKeyUp(void* ref, int usage) { ((PicoBluetoothHIDInput*)ref)->key(usage, false); }
   static void onMouseMove(void* ref, int dx, int dy, int wheel) {
-    auto* self = (PicoBTHIDInput*)ref;
+    auto* self = (PicoBluetoothHIDInput*)ref;
     if (dx || dy || wheel) self->emit(HIDEvent::makeMouse(self->buttons_, (int16_t)dx, (int16_t)dy, (int16_t)wheel));
   }
   static void onMouseButton(void* ref, int button, bool down) {
-    auto* self = (PicoBTHIDInput*)ref;
+    auto* self = (PicoBluetoothHIDInput*)ref;
     if (button < 0 || button > 7) return;
     uint8_t bit = (uint8_t)(1u << button);
     self->buttons_ = down ? (self->buttons_ | bit) : (self->buttons_ & ~bit);
     self->emit(HIDEvent::makeMouse(self->buttons_, 0, 0));
   }
-  static void onConsumerDown(void* ref, int usage) { ((PicoBTHIDInput*)ref)->emit(HIDEvent::makeConsumer((uint16_t)usage)); }
-  static void onConsumerUp(void* ref, int) { ((PicoBTHIDInput*)ref)->emit(HIDEvent::makeConsumer(0)); }
+  static void onConsumerDown(void* ref, int usage) { ((PicoBluetoothHIDInput*)ref)->emit(HIDEvent::makeConsumer((uint16_t)usage)); }
+  static void onConsumerUp(void* ref, int) { ((PicoBluetoothHIDInput*)ref)->emit(HIDEvent::makeConsumer(0)); }
   static void onJoystick(void* ref, int x, int y, int z, int rz, uint8_t hat, uint32_t buttons) {
     int16_t axes[6] = {scale(x), scale(y), scale(z), 0, 0, scale(rz)};
-    ((PicoBTHIDInput*)ref)->emit(HIDEvent::makeGamepad(axes, hat <= 7 ? hat : kHatCentered, buttons));
+    ((PicoBluetoothHIDInput*)ref)->emit(HIDEvent::makeGamepad(axes, hat <= 7 ? hat : kHatCentered, buttons));
   }
 };
 

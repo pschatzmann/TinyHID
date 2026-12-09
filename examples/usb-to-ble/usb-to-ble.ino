@@ -5,8 +5,8 @@
 // Libraries: NimBLE-Arduino 2.x. Log output on Serial0 (UART).
 
 #include "TinyHID.h"
-#include "TinyHID/USB.h"
-#include "TinyHID/BLE.h"
+#include "TinyHID/BLEHIDOutput.h"
+#include "TinyHID/USBHIDInput.h"
 
 USBHIDInput usbIn;
 BLEHIDOutput bleOut("TinyHID", PartAll);

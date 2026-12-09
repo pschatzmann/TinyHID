@@ -43,8 +43,8 @@ If you only need one thing, e.g. a board that types text as a BLE keyboard, a li
 
 ```cpp
 #include "TinyHID.h"
-#include "TinyHID/BLE.h"       // BLEHIDInput, BLEHIDOutput
-#include "TinyHID/USB.h"       // USBHIDInput, USBHIDOutput
+#include "TinyHID/BLEHIDInput.h"
+#include "TinyHID/USBHIDOutput.h"
 
 BLEHIDInput bleIn;             // BLE keyboard, mouse, remote ...
 USBHIDOutput usbOut;           // appears as USB keyboard/mouse on the PC
@@ -61,7 +61,7 @@ void setup() {
 void loop() { bridge.loop(); }
 ```
 
-`TinyHID/BLE.h`, `TinyHID/USB.h` and `TinyHID/Bluetooth.h` select the implementation for the board, e.g. on an ESP32-S3 `BLEHIDInput` is `NimBLEHIDInput` and `USBHIDOutput` is `Esp32USBHIDOutput`. On a board without the feature, the compiler explains what is missing (see [Platforms](docs/platforms.md#common-headers)).
+The headers `TinyHID/BLEHIDInput.h`, `TinyHID/USBHIDOutput.h` ... select the implementation for the board, e.g. on an ESP32-S3 `BLEHIDInput` is `NimBLEHIDInput` and `USBHIDOutput` is `Esp32USBHIDOutput`. On a board without the feature, the compiler explains what is missing (see [Platforms](docs/platforms.md#common-headers)).
 
 More in [examples](examples).
 
@@ -70,7 +70,7 @@ More in [examples](examples).
 - [Platforms and board settings](docs/platforms.md): supported inputs and outputs per platform, Arduino IDE board settings, Arduino ESP32 restrictions
 - [BLE input](docs/ble-input.md): using BLE keyboards, mice and remotes with `BLEHIDInput` on the ESP32
 - [Routing and processing events](docs/events.md): `route()`, `CallbackOutput`, custom inputs and outputs
-- [Forwarding over a Stream](docs/stream.md): sending events between boards via Serial or TCP
+- [Forwarding over a Stream](docs/stream.md): sending events between boards via Serial or TCP, and the frame protocol
 - [CH9350 modules](docs/ch9350.md): USB input and output via a CH9350 module
 - [PS/2 keyboards and mice](docs/ps2.md): wiring, `PS2KeyboardInput`, `PS2MouseInput` and how the PS/2 port works
 - [Linux](docs/linux.md): CMake build, tests and the `thid-bridge` command line tool

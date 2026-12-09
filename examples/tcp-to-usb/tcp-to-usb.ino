@@ -7,7 +7,7 @@
 #include <WiFi.h>
 
 #include "TinyHID.h"
-#include "TinyHID/USB.h"
+#include "TinyHID/USBHIDOutput.h"
 
 USBHIDOutput usbOut("TinyHID", PartAll);
 

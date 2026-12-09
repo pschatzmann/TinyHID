@@ -4,10 +4,10 @@
 // Wiring: module TX -> GP1 (Serial1 RX), module RX -> GP0 (Serial1 TX), GND, 5 V.
 
 #include "TinyHID.h"
-#include "TinyHID/Bluetooth.h"
+#include "TinyHID/BTHIDOutput.h"
 
 CH9350Input ch9350(Serial1);
-BTHIDOutput btOut("TinyHID");  // Bluetooth Classic; BLE: TinyHID/BLE.h, BLEHIDOutput
+BTHIDOutput btOut("TinyHID");  // Bluetooth Classic; BLE: TinyHID/BLEHIDOutput.h
 HIDBridge bridge;
 
 void setup() {

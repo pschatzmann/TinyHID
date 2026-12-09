@@ -5,7 +5,8 @@
 // Libraries: Pico-PIO-USB. Wiring: GP16 = D+, GP17 = D-, 5 V and GND to the USB socket.
 
 #include "TinyHID.h"
-#include "TinyHID/USB.h"
+#include "TinyHID/USBHIDInput.h"
+#include "TinyHID/USBHIDOutput.h"
 
 USBHIDInput usbIn;
 USBHIDOutput usbOut("TinyHID", PartAll);

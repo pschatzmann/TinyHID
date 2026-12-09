@@ -7,7 +7,7 @@
 // file (bluetooth.cpp) and is only used here through the HIDInput interface.
 
 #include "TinyHID.h"
-#include "TinyHID/USB.h"
+#include "TinyHID/USBHIDOutput.h"
 
 HIDInput& bluetoothInput();  // bluetooth.cpp
 

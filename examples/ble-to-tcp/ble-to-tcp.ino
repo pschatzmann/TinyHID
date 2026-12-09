@@ -6,7 +6,7 @@
 #include <WiFi.h>
 
 #include "TinyHID.h"
-#include "TinyHID/BLE.h"
+#include "TinyHID/BLEHIDInput.h"
 
 const char* SSID = "ssid";
 const char* PASSWORD = "password";

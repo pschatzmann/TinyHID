@@ -9,7 +9,8 @@
 #include "nvs_flash.h"
 
 #include "TinyHID.h"
-#include "TinyHID/Bluetooth.h"
+#include "TinyHID/BTHIDInput.h"
+#include "TinyHID/BTHIDOutput.h"
 
 #ifndef MODE_DEVICE
 #define MODE_DEVICE 0

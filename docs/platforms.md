@@ -2,20 +2,23 @@
 
 ## Common headers
 
-Three headers give the same class names on every platform and select the implementation for the board:
+Each platform independent class has its own header (`TinyHID/<Class>.h`), which selects the implementation for the board:
 
-| Header | Classes | Constructors |
+| Header | Class | Constructor |
 |---|---|---|
-| `TinyHID/BLE.h` | `BLEHIDInput`, `BLEHIDOutput` | `BLEHIDInput(name)`, `BLEHIDOutput(name, parts)` |
-| `TinyHID/USB.h` | `USBHIDInput` (host), `USBHIDOutput` (device) | `USBHIDInput()`, `USBHIDOutput(name, parts)` |
-| `TinyHID/Bluetooth.h` | `BTHIDInput`, `BTHIDOutput` (Bluetooth Classic) | `BTHIDInput(name)`, `BTHIDOutput(name, parts)` |
+| `TinyHID/BLEHIDInput.h` | `BLEHIDInput`: BLE host | `BLEHIDInput(name)` |
+| `TinyHID/BLEHIDOutput.h` | `BLEHIDOutput`: BLE HID device | `BLEHIDOutput(name, parts)` |
+| `TinyHID/USBHIDInput.h` | `USBHIDInput`: USB host | `USBHIDInput()` |
+| `TinyHID/USBHIDOutput.h` | `USBHIDOutput`: USB HID device | `USBHIDOutput(name, parts)` |
+| `TinyHID/BTHIDInput.h` | `BTHIDInput`: Bluetooth Classic host | `BTHIDInput(name)` |
+| `TinyHID/BTHIDOutput.h` | `BTHIDOutput`: Bluetooth Classic device | `BTHIDOutput(name, parts)` |
 
 `name` is the name the board shows to the host (BLE/Bluetooth name, USB product name; default "TinyHID"), `parts` selects the device types of the report descriptor (default `PartKeyboardMouse`: keyboard, mouse and consumer control).
 
 ```cpp
 #include "TinyHID.h"
-#include "TinyHID/BLE.h"
-#include "TinyHID/USB.h"
+#include "TinyHID/BLEHIDInput.h"
+#include "TinyHID/USBHIDOutput.h"
 
 BLEHIDInput bleIn;
 USBHIDOutput usbOut("My Keyboard", PartAll);
@@ -35,12 +38,12 @@ Use the classes of the first column; the platform columns show the class they st
 
 | Class | Header | ESP32, C3, C6, H2 | ESP32-S2, S3, P4 | RP2040 / RP2350 | Linux |
 |---|---|---|---|---|---|
-| `BLEHIDInput` | `TinyHID/BLE.h` | `NimBLEHIDInput` | `NimBLEHIDInput` (S3) | `PicoBLEHIDInput` (Pico W) | – (pair with BlueZ, `LinuxMatchInput`) |
-| `BLEHIDOutput` | `TinyHID/BLE.h` | `NimBLEHIDOutput` | `NimBLEHIDOutput` (S3) | `PicoBLEHIDOutput` (Pico W) | `LinuxBLEHIDOutput` (BlueZ) |
-| `BTHIDInput` (Classic) | `TinyHID/Bluetooth.h` | `IdfBTHIDInput` (ESP32, ESP-IDF build) | – | `PicoBTHIDInput` (Pico W) | – (pair with BlueZ, `LinuxMatchInput`) |
-| `BTHIDOutput` (Classic) | `TinyHID/Bluetooth.h` | `IdfBTHIDOutput` (ESP32, ESP-IDF build) | – | `PicoBTHIDOutput` (Pico W) | – |
-| `USBHIDInput` (host) | `TinyHID/USB.h` | – (`CH9350Input`) | `Esp32USBHIDInput` | `TinyUSBHIDInput` (native or PIO-USB) | – (`LinuxMatchInput`) |
-| `USBHIDOutput` (device) | `TinyHID/USB.h` | – (`CH9350Output`) | `Esp32USBHIDOutput` | `TinyUSBHIDOutput` | `LinuxUHIDOutput` |
+| `BLEHIDInput` | `TinyHID/BLEHIDInput.h` | `NimBLEHIDInput` | `NimBLEHIDInput` (S3) | `PicoBLEHIDInput` (Pico W) | – (pair with BlueZ, `LinuxMatchInput`) |
+| `BLEHIDOutput` | `TinyHID/BLEHIDOutput.h` | `NimBLEHIDOutput` | `NimBLEHIDOutput` (S3) | `PicoBLEHIDOutput` (Pico W) | `LinuxBLEHIDOutput` (BlueZ) |
+| `BTHIDInput` (Classic) | `TinyHID/BTHIDInput.h` | `IdfBTHIDInput` (ESP32, ESP-IDF build) | – | `PicoBTHIDInput` (Pico W) | – (pair with BlueZ, `LinuxMatchInput`) |
+| `BTHIDOutput` (Classic) | `TinyHID/BTHIDOutput.h` | `IdfBTHIDOutput` (ESP32, ESP-IDF build) | – | `PicoBTHIDOutput` (Pico W) | – |
+| `USBHIDInput` (host) | `TinyHID/USBHIDInput.h` | – (`CH9350Input`) | `Esp32USBHIDInput` | `TinyUSBHIDInput` (native or PIO-USB) | – (`LinuxMatchInput`) |
+| `USBHIDOutput` (device) | `TinyHID/USBHIDOutput.h` | – (`CH9350Output`) | `Esp32USBHIDOutput` | `TinyUSBHIDOutput` | `LinuxUHIDOutput` |
 | `CH9350Input`, `CH9350Output` | `TinyHID.h` | ✓ | ✓ | ✓ | ✓ (serial adapter) |
 | `PS2KeyboardInput`, `PS2MouseInput` | `TinyHID.h` | ✓ | ✓ | ✓ | – |
 | `StreamInput`, `StreamOutput` | `TinyHID.h` | ✓ | ✓ | ✓ | ✓ (`PosixSerialStream`, `TcpClientStream`, `TcpServerStream`) |
@@ -63,7 +66,7 @@ ESP32-C3/C6/H2: BLE, CH9350 and Stream. The original ESP32 has no native USB: us
 
 ## Pico W: BTstack and TinyUSB
 
-Note for the Pico W: the headers of BTstack and Adafruit TinyUSB cannot be included in the same `.cpp` file (both define `hid_report_type_t`). If a sketch uses Bluetooth or BLE together with USB, put the Bluetooth object (`TinyHID/BLE.h` or `TinyHID/Bluetooth.h`) in its own `.cpp` file and use it through `HIDInput&`/`HIDOutput&` (see [examples/bt-to-usb](../examples/bt-to-usb)); including both in one file stops with an `#error` that says so. `TinyHID/USB.h` defines the TinyUSB host callbacks on RP2040, so include it in only one file.
+Note for the Pico W: the headers of BTstack and Adafruit TinyUSB cannot be included in the same `.cpp` file (both define `hid_report_type_t`). If a sketch uses Bluetooth or BLE together with USB, put the Bluetooth object (`TinyHID/BLEHIDInput.h`, `TinyHID/BTHIDInput.h` ...) in its own `.cpp` file and use it through `HIDInput&`/`HIDOutput&` (see [examples/bt-to-usb](../examples/bt-to-usb)); including both in one file stops with an `#error` that says so. A Bluetooth/BLE input and a Bluetooth/BLE output cannot be used together on the Pico W, so including both headers also stops with an `#error`. `TinyHID/USBHIDInput.h` defines the TinyUSB host callbacks on RP2040, so include it in only one file.
 
 ## Arduino ESP32
 

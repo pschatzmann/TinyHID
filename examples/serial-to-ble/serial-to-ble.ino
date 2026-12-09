@@ -7,7 +7,7 @@
 // The serial port carries the frames, so there is no logging on it.
 
 #include "TinyHID.h"
-#include "TinyHID/BLE.h"
+#include "TinyHID/BLEHIDOutput.h"
 
 StreamInput fromPC(Serial);
 BLEHIDOutput bleOut("TinyHID", PartAll);

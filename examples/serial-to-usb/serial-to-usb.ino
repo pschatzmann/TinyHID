@@ -5,7 +5,7 @@
 // Baud rate 921600 on both sides.
 
 #include "TinyHID.h"
-#include "TinyHID/USB.h"
+#include "TinyHID/USBHIDOutput.h"
 
 USBHIDOutput usbOut("TinyHID", PartAll);
 
