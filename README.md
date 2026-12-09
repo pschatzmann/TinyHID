@@ -76,7 +76,7 @@ More in [examples](examples).
 - [PS/2 keyboards and mice](docs/ps2.md): wiring, `PS2KeyboardInput`, `PS2MouseInput` and how the PS/2 port works
 - [Linux](docs/linux.md): CMake build, tests and the `thid-bridge` command line tool
 - [Status](docs/status.md): what has been tested on which hardware
-- [Potential improvements](docs/improvements.md): additional microcontrollers and the state of the nRF52840 (Nano 33 BLE)
+- [Potential improvements](docs/improvements.md): additional microcontrollers and the state of the Nano 33 BLE (nRF52840) port
 - [Class Documentation](https://pschatzmann.github.io/TinyHID/annotated.html) Generated Doxygen Documentation
 
 

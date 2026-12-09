@@ -36,20 +36,22 @@ Including the header alone does not fail, so a sketch for several boards can inc
 
 Use the classes of the first column; the platform columns show the class they stand for (– : not available).
 
-| Class | Header | ESP32, C3, C6, H2 | ESP32-S2, S3, P4 | RP2040 / RP2350 | Linux |
-|---|---|---|---|---|---|
-| `BLEHIDInput` | `TinyHID/BLEHIDInput.h` | `NimBLEHIDInput` | `NimBLEHIDInput` (S3) | `PicoBLEHIDInput` (Pico W) | – (pair with BlueZ, `LinuxMatchInput`) |
-| `BLEHIDOutput` | `TinyHID/BLEHIDOutput.h` | `NimBLEHIDOutput` | `NimBLEHIDOutput` (S3) | `PicoBLEHIDOutput` (Pico W) | `LinuxBLEHIDOutput` (BlueZ) |
-| `BTHIDInput` (Classic) | `TinyHID/BTHIDInput.h` | `IdfBTHIDInput` (ESP32, ESP-IDF build) | – | `PicoBTHIDInput` (Pico W) | – (pair with BlueZ, `LinuxMatchInput`) |
-| `BTHIDOutput` (Classic) | `TinyHID/BTHIDOutput.h` | `IdfBTHIDOutput` (ESP32, ESP-IDF build) | – | `PicoBTHIDOutput` (Pico W) | – |
-| `USBHIDInput` (host) | `TinyHID/USBHIDInput.h` | – (`CH9350Input`) | `Esp32USBHIDInput` | `TinyUSBHIDInput` (native or PIO-USB) | – (`LinuxMatchInput`) |
-| `USBHIDOutput` (device) | `TinyHID/USBHIDOutput.h` | – (`CH9350Output`) | `Esp32USBHIDOutput` | `TinyUSBHIDOutput` | `LinuxUHIDOutput` |
-| `CH9350Input`, `CH9350Output` | `TinyHID.h` | ✓ | ✓ | ✓ | ✓ (serial adapter) |
-| `PS2KeyboardInput`, `PS2MouseInput` | `TinyHID.h` | ✓ | ✓ | ✓ | – |
-| `StreamInput`, `StreamOutput` | `TinyHID.h` | ✓ | ✓ | ✓ | ✓ (`PosixSerialStream`, `TcpClientStream`, `TcpServerStream`) |
-| `KeyboardTextSink` (barcode scanners) | `TinyHID.h` | ✓ | ✓ | ✓ | ✓ |
-| `PrintOutput` (debug) | `TinyHID.h` | ✓ | ✓ | ✓ | ✓ |
-| `CallbackOutput` (your own code) | `TinyHID.h` | ✓ | ✓ | ✓ | ✓ |
+| Class | Header | ESP32, C3, C6, H2 | ESP32-S2, S3, P4 | RP2040 / RP2350 | Linux | Nano 33 BLE (Mbed) |
+|---|---|---|---|---|---|---|
+| `BLEHIDInput` | `TinyHID/BLEHIDInput.h` | `NimBLEHIDInput` | `NimBLEHIDInput` (S3) | `PicoBLEHIDInput` (Pico W) | – (pair with BlueZ, `LinuxMatchInput`) | – |
+| `BLEHIDOutput` | `TinyHID/BLEHIDOutput.h` | `NimBLEHIDOutput` | `NimBLEHIDOutput` (S3) | `PicoBLEHIDOutput` (Pico W) | `LinuxBLEHIDOutput` (BlueZ) | `ArduinoBLEHIDOutput` (ArduinoBLE library) |
+| `BTHIDInput` (Classic) | `TinyHID/BTHIDInput.h` | `IdfBTHIDInput` (ESP32, ESP-IDF build) | – | `PicoBTHIDInput` (Pico W) | – (pair with BlueZ, `LinuxMatchInput`) | – |
+| `BTHIDOutput` (Classic) | `TinyHID/BTHIDOutput.h` | `IdfBTHIDOutput` (ESP32, ESP-IDF build) | – | `PicoBTHIDOutput` (Pico W) | – | – |
+| `USBHIDInput` (host) | `TinyHID/USBHIDInput.h` | – (`CH9350Input`) | `Esp32USBHIDInput` | `TinyUSBHIDInput` (native or PIO-USB) | – (`LinuxMatchInput`) | – (`CH9350Input`) |
+| `USBHIDOutput` (device) | `TinyHID/USBHIDOutput.h` | – (`CH9350Output`) | `Esp32USBHIDOutput` | `TinyUSBHIDOutput` | `LinuxUHIDOutput` | `MbedUSBHIDOutput` |
+| `CH9350Input`, `CH9350Output` | `TinyHID.h` | ✓ | ✓ | ✓ | ✓ (serial adapter) | ✓ |
+| `PS2KeyboardInput`, `PS2MouseInput` | `TinyHID.h` | ✓ | ✓ | ✓ | – | ✓ |
+| `StreamInput`, `StreamOutput` | `TinyHID.h` | ✓ | ✓ | ✓ | ✓ (`PosixSerialStream`, `TcpClientStream`, `TcpServerStream`) | ✓ |
+| `KeyboardTextSink` (barcode scanners) | `TinyHID.h` | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `PrintOutput` (debug) | `TinyHID.h` | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `CallbackOutput` (your own code) | `TinyHID.h` | ✓ | ✓ | ✓ | ✓ | ✓ |
+
+Nano 33 BLE: `ArduinoBLEHIDOutput` stores the pairing keys of up to 4 hosts in the internal flash (Mbed KVStore), so a paired host reconnects after a reset. Uploading a sketch can erase them; then remove the device on the host and pair again. `clearBonds()` forgets all hosts. BLE input is not available yet, see [Potential improvements](improvements.md#arduino-nano-33-ble--ble-sense-nrf52840-mbed-core).
 
 Linux only (`TinyHID.h`): `LinuxMatchInput` (devices by path, Bluetooth address, id or name), `LinuxEvdevInput`, `LinuxHidrawInput` and `LinuxUInputOutput` (virtual input devices via `/dev/uinput`).
 

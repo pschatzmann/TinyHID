@@ -8,6 +8,9 @@
 // ---------------------------------------------------------------- platform
 #if defined(ARDUINO_ARCH_ESP32) || defined(ESP_PLATFORM)
 #define THID_PLATFORM_ESP32 1
+#elif defined(ARDUINO_ARCH_MBED)
+/// Arduino Mbed OS cores (Nano 33 BLE, Nano RP2040 Connect, Portenta ...)
+#define THID_PLATFORM_MBED 1
 #elif defined(ARDUINO_ARCH_RP2040)
 #define THID_PLATFORM_RP2040 1
 #elif defined(__linux__) && !defined(ARDUINO)
@@ -22,6 +25,9 @@
 #endif
 #ifndef THID_PLATFORM_LINUX
 #define THID_PLATFORM_LINUX 0
+#endif
+#ifndef THID_PLATFORM_MBED
+#define THID_PLATFORM_MBED 0
 #endif
 
 // ---------------------------------------------------------------- sizes

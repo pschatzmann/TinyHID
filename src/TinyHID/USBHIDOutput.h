@@ -7,6 +7,7 @@
  * |---|---|
  * | ESP32-S2, S3, P4 ("USB Mode: USB-OTG (TinyUSB)") | Esp32USBHIDOutput |
  * | RP2040 / RP2350 ("USB Stack: Adafruit TinyUSB") | TinyUSBHIDOutput |
+ * | Arduino Mbed OS boards (Nano 33 BLE ...) | MbedUSBHIDOutput |
  * | Linux | LinuxUHIDOutput (virtual device via /dev/uhid) |
  * | ESP32, C3, C6, H2 | – (use CH9350Output) |
  *
@@ -50,6 +51,13 @@ namespace thid {
 THID_UNSUPPORTED_OUTPUT(USBHIDOutput, "select the board setting \"USB Stack: Adafruit TinyUSB\"");
 }  // namespace thid
 #endif
+
+#elif THID_PLATFORM_MBED
+#include "ports/mbed/MbedUSBHIDOutput.h"
+namespace thid {
+/// USB HID device: MbedUSBHIDOutput.
+using USBHIDOutput = MbedUSBHIDOutput;
+}  // namespace thid
 
 #elif THID_PLATFORM_LINUX
 #include "linux/LinuxUHIDOutput.h"

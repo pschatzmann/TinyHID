@@ -7,6 +7,7 @@
  * |---|---|
  * | ESP32, S3, C3, C6, H2 | NimBLEHIDOutput |
  * | Pico W / Pico 2 W | PicoBLEHIDOutput |
+ * | Arduino Mbed OS boards with ArduinoBLE (Nano 33 BLE ...) | ArduinoBLEHIDOutput |
  * | Linux | LinuxBLEHIDOutput (needs libdbus) |
  *
  * Constructor: `BLEHIDOutput(name, parts)`. Where it is not available, creating a BLEHIDOutput stops the compilation
@@ -49,6 +50,13 @@ namespace thid {
 THID_UNSUPPORTED_OUTPUT(BLEHIDOutput, "needs a board with Bluetooth (Pico W, Pico 2 W)");
 }  // namespace thid
 #endif
+
+#elif THID_PLATFORM_MBED
+#include "ports/arduinoble/ArduinoBLEHIDOutput.h"  // needs the ArduinoBLE library
+namespace thid {
+/// BLE HID device: ArduinoBLEHIDOutput.
+using BLEHIDOutput = ArduinoBLEHIDOutput;
+}  // namespace thid
 
 #elif THID_PLATFORM_LINUX
 #if __has_include(<dbus/dbus.h>)
