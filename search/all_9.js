@@ -27,5 +27,6 @@ var searchData=
   ['hidreportparser_2eh_24',['HIDReportParser.h',['../HIDReportParser_8h.html',1,'']]],
   ['hidtolinux_25',['hidToLinux',['../namespacethid_1_1linuxkeys.html#a2eb84bb8cc8c89afdd95986834909889',1,'thid::linuxkeys']]],
   ['hidusagetoascii_26',['hidUsageToAscii',['../namespacethid.html#a102c80eded6c6b58e3d5d3d422dc3aca',1,'thid']]],
-  ['how_20ps2port_20works_27',['How PS2Port works',['../md_docs_2ps2.html#how-ps2port-works',1,'']]]
+  ['host_27',['ESP32 USB host',['../md_docs_2platforms.html#esp32-usb-host',1,'']]],
+  ['how_20ps2port_20works_28',['How PS2Port works',['../md_docs_2ps2.html#how-ps2port-works',1,'']]]
 ];

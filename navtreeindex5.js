@@ -153,6 +153,7 @@ var NAVTREEINDEX5 =
 "md_docs_2platforms.html#arduino-esp32":[10,4],
 "md_docs_2platforms.html#board-settings":[10,2],
 "md_docs_2platforms.html#common-headers":[10,0],
+"md_docs_2platforms.html#esp32-usb-host":[10,4,0],
 "md_docs_2platforms.html#pico-w-btstack-and-tinyusb":[10,3],
 "md_docs_2platforms.html#supported-inputs-and-outputs":[10,1],
 "md_docs_2ps2.html":[11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX5 =
 "namespacethid.html#afbce4c7778ef035d4cda6f5a49ed9e4c":[14,0,0,88],
 "namespacethid.html#afbce4c7778ef035d4cda6f5a49ed9e4ca761234e50969402339cbcb4c3184e7d2":[14,0,0,88,1],
 "namespacethid.html#afbce4c7778ef035d4cda6f5a49ed9e4ca84a93bfd4569acb347a6a458b4b43f69":[14,0,0,88,4],
-"namespacethid.html#afbce4c7778ef035d4cda6f5a49ed9e4ca967357f685d61fbb4c8882dfc7b09a51":[14,0,0,88,0],
-"namespacethid.html#afbce4c7778ef035d4cda6f5a49ed9e4cabf87edb4b5d327806c1465ff6c742092":[14,0,0,88,3]
+"namespacethid.html#afbce4c7778ef035d4cda6f5a49ed9e4ca967357f685d61fbb4c8882dfc7b09a51":[14,0,0,88,0]
 };

@@ -55,7 +55,9 @@ var NAVTREE =
       [ "Supported inputs and outputs", "md_docs_2platforms.html#supported-inputs-and-outputs", null ],
       [ "Board settings", "md_docs_2platforms.html#board-settings", null ],
       [ "Pico W: BTstack and TinyUSB", "md_docs_2platforms.html#pico-w-btstack-and-tinyusb", null ],
-      [ "Arduino ESP32", "md_docs_2platforms.html#arduino-esp32", null ]
+      [ "Arduino ESP32", "md_docs_2platforms.html#arduino-esp32", [
+        [ "ESP32 USB host", "md_docs_2platforms.html#esp32-usb-host", null ]
+      ] ]
     ] ],
     [ "PS/2 Keyboards and Mice", "md_docs_2ps2.html", [
       [ "Wiring", "md_docs_2ps2.html#wiring", null ],
@@ -119,8 +121,8 @@ var NAVTREEINDEX =
 "classthid_1_1LinuxUHIDOutput.html#ac4e146e5ffefb62045bd8e33afc4bf2c",
 "classthid_1_1PS2MouseInput.html#a05a95e5a8fae1436c3421f144be54153",
 "classthid_1_1TinyUSBHIDInput.html#a8e282107ad389d033308ed9259abfd2a",
-"namespacethid.html#afbce4c7778ef035d4cda6f5a49ed9e4cae670f125e873afb2beb03f0f408d0624",
-"structthid_1_1LinuxDeviceInfo.html#a68f3055164643c1ceb9c07394ff380a0"
+"namespacethid.html#afbce4c7778ef035d4cda6f5a49ed9e4cabf87edb4b5d327806c1465ff6c742092",
+"structthid_1_1LinuxDeviceInfo.html#a5c19f9087bfddb48deccc9276fe858a9"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

@@ -194,9 +194,65 @@ Arduino ESP32</h1>
 <li><b>BLE uses NimBLE-Arduino 2.x</b>, not the BLE library of the core. Do not use the core's <span class="tt">BLEDevice</span> or <span class="tt">BluetoothSerial</span> in the same sketch: NimBLE-Arduino releases the memory of the Classic Bluetooth controller at start, and the two BLE stacks cannot run together.</li>
 <li><b>BLE input and output together</b> work (NimBLE runs central and peripheral roles at the same time). NimBLE-Arduino allows 3 connections and 3 bonds by default (<span class="tt">CONFIG_BT_NIMBLE_MAX_CONNECTIONS</span>, <span class="tt">CONFIG_BT_NIMBLE_MAX_BONDS</span> in <span class="tt">nimconfig.h</span>); <span class="tt">NimBLEHIDInput</span> handles up to <span class="tt"><a class="el" href="NimBLEHIDInput_8h.html#a4a323f18e4ad212a74fc7e35e165657d">THID_BLE_MAX_DEVICES</a></span> (3) devices.</li>
 <li><b>USB-OTG (S2/S3/P4):</b> needs the board setting "USB Mode: USB-OTG (TinyUSB)". The port is either a USB device (<span class="tt">USBHIDOutput</span>) or a USB host (<span class="tt">USBHIDInput</span>), chosen by the sketch; for host mode the port needs 5 V on VBUS. <span class="tt"><a class="el" href="ArduinoShim_8h.html#a711433f47d6a5c5f489c02db80597c89">Serial</a></span> is then the TinyUSB CDC port (device mode) or not available (host mode): log to <span class="tt">Serial0</span> (UART). Upload through the UART port or the bootloader (hold BOOT while resetting) when the sketch uses the port as host.</li>
-<li><b>USB host:</b> uses the USB host HID support of arduino-esp32 3.3 (hubs as far as the core supports them). Devices are switched to report protocol, so mice with 12/16 bit axes and extra buttons work.</li>
+<li><b>USB host:</b> uses the USB host HID support of arduino-esp32 3.3 (TinyUSB, hubs as far as the core supports them). Devices are switched to report protocol, so mice with 12/16 bit axes and extra buttons work. Low-speed devices behind a hub are not detected: see <a class="el" href="#esp32-usb-host">ESP32 USB host</a>.</li>
 <li><b>No USB at all</b> (ESP32, C3, C6, H2): a CH9350 module on a UART provides USB input (lower computer mode) and USB output to a PC (upper computer mode).</li>
-<li><b>Tested:</b> <span class="tt">NimBLEHIDOutput</span> (ESP32 as BLE device, Linux PC as host) and <span class="tt">NimBLEHIDInput</span> (ESP32 as BLE host, Linux PC with <span class="tt">thid-bridge --out ble</span> as device): pairing, bonding, keyboard and mouse reports. The other ESP32 ports are compile checked only. </li>
+<li><b>Tested:</b> <span class="tt">NimBLEHIDOutput</span> (ESP32 as BLE device, Linux PC as host) and <span class="tt">NimBLEHIDInput</span> (ESP32 as BLE host, Linux PC with <span class="tt">thid-bridge --out ble</span> as device): pairing, bonding, keyboard and mouse reports. <span class="tt">Esp32USBHIDInput</span> on an ESP32-S3 (arduino-esp32 3.3.12): the host starts and detects a hub; a low-speed mouse behind the hub is not detected (see <a class="el" href="#esp32-usb-host">ESP32 USB host</a>). The other ESP32 ports are compile checked only.</li>
+</ul>
+<h2 class="doxsection"><a class="anchor" id="esp32-usb-host"></a>
+ESP32 USB host</h2>
+<p><span class="tt">Esp32USBHIDInput</span> (<span class="tt">USBHIDInput</span>) makes the USB-OTG port of an ESP32-S2, S3 or P4 a USB host. The core's USB stack (TinyUSB, precompiled in the Arduino libraries) detects the devices; TinyHID only sees a device after the core has set it up.</p>
+<p><b>Board settings:</b> "USB Mode: USB-OTG (TinyUSB)" and "USB CDC On Boot: Disabled" (arduino-cli: <span class="tt">USBMode=default,CDCOnBoot=default</span>).</p>
+<p><b>One port, two roles:</b> on most S3 boards the USB-C connector is the only native USB port. The same connector is used for the upload (the board is a USB device, the PC the host) and for the keyboard or mouse (the board is the host). When the sketch starts the host (<span class="tt">bridge.begin()</span>), the port switches over: the board disappears from the PC, and <span class="tt"><a class="el" href="ArduinoShim_8h.html#a711433f47d6a5c5f489c02db80597c89">Serial</a></span> (USB) is no longer available. Consequences:</p>
+<ul>
+<li>Logging: use <span class="tt">Serial0</span> (UART pins, or the UART-to-USB chip of the board if it has one), or show the state on the display.</li>
+<li>Upload: connect the board to the PC and start the bootloader (hold BOOT, press RESET, release BOOT). After the upload press RESET: the sketch starts and the port is a host again.</li>
+</ul>
+<p><b>Wiring:</b></p>
+<div class="fragment"><div class="line">board USB-C ── OTG adapter or OTG hub ── keyboard / mouse</div>
+</div><!-- fragment --><ul>
+<li>The host must supply 5 V on VBUS. Many boards do not drive VBUS from their USB-C connector: use a powered OTG hub, or a powered OTG adapter.</li>
+<li>A powered hub must not also have a data connection to a PC: an OTG hub whose power input is plugged into a computer may pass the data through, and the PC becomes the host of the devices (check with <span class="tt">lsusb</span> on the PC: the keyboard or mouse must not be listed). Power the hub from a charger, a battery or with a charge-only cable.</li>
+</ul>
+<p><b>Speeds and hubs:</b> the ESP32-S2/S3 are full-speed hosts (12 Mbit/s); the P4 also has a high-speed port.</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Device  </th><th class="markdownTableHeadNone">Directly on the port  </th><th class="markdownTableHeadNone">Behind a hub  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Full-speed (12 Mbit/s): most wireless receivers (2.4 GHz dongles, Logitech Unifying), many keyboards and gamepads  </td><td class="markdownTableBodyNone">yes  </td><td class="markdownTableBodyNone">yes  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Low-speed (1.5 Mbit/s): most simple wired mice, many simple keyboards  </td><td class="markdownTableBodyNone">yes  </td><td class="markdownTableBodyNone"><b>no</b> (arduino-esp32 3.3.12, TinyUSB 0.21)  </td></tr>
+</table>
+<p>A low-speed device behind a hub needs the host to talk to it through the hub with preamble packets. The S2/S3 controller has the setting for it (the low-speed bit of the host channels), but the TinyUSB host of the Arduino core does not detect such a device: on an ESP32-S3 the hub (a USB 2.0 hub, <span class="tt">214b:7250</span>) is detected, the low-speed mouse behind it (<span class="tt">1c4f:0003</span>) is not. This cannot be changed from a sketch or from TinyHID: it needs a patched TinyUSB in a rebuild of the core's libraries (esp32-arduino-lib-builder).</p>
+<p>Alternatives for low-speed keyboards and mice:</p>
+<ul>
+<li>connect the device directly to the board (powered OTG adapter), without a hub;</li>
+<li>a <a class="el" href="md_docs_2ch9350.html">CH9350 module</a> (<span class="tt">CH9350Input</span>): a USB host chip on a UART that handles low-speed devices and hubs itself; the native USB port stays free for the upload and <span class="tt"><a class="el" href="ArduinoShim_8h.html#a711433f47d6a5c5f489c02db80597c89">Serial</a></span>;</li>
+<li>a BLE keyboard or mouse (<span class="tt">NimBLEHIDInput</span>).</li>
+</ul>
+<p>The speed of a device: on Linux <span class="tt">lsusb -t</span> (1.5M, 12M, 480M) or <span class="tt">cat /sys/bus/usb/devices/*/speed</span> with the device plugged into the PC.</p>
+<p><b>Diagnostics without a serial port:</b> the TinyUSB host functions of the core tell which devices were detected, e.g. to show them on a display:</p>
+<div class="fragment"><div class="line"><span class="preprocessor">#include &quot;tusb.h&quot;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="comment">// every detected device (hubs too): address, vendor:product, speed (L, F, H)</span></div>
+<div class="line">String usbDevices() {</div>
+<div class="line">  String out;</div>
+<div class="line">  <span class="keywordflow">for</span> (uint8_t addr = 1; addr &lt;= CFG_TUH_DEVICE_MAX + CFG_TUH_HUB; ++addr) {</div>
+<div class="line">    <span class="keywordflow">if</span> (!tuh_mounted(addr)) <span class="keywordflow">continue</span>;</div>
+<div class="line">    uint16_t vid = 0, pid = 0;</div>
+<div class="line">    tuh_vid_pid_get(addr, &amp;vid, &amp;pid);</div>
+<div class="line">    tusb_speed_t speed = tuh_speed_get(addr);</div>
+<div class="line">    <span class="keywordtype">char</span> buf[24];</div>
+<div class="line">    snprintf(buf, <span class="keyword">sizeof</span>(buf), <span class="stringliteral">&quot;%u:%04x:%04x%c &quot;</span>, addr, vid, pid,</div>
+<div class="line">             speed == TUSB_SPEED_LOW ? <span class="charliteral">&#39;L&#39;</span> : speed == TUSB_SPEED_HIGH ? <span class="charliteral">&#39;H&#39;</span> : <span class="charliteral">&#39;F&#39;</span>);</div>
+<div class="line">    out += buf;</div>
+<div class="line">  }</div>
+<div class="line">  <span class="keywordflow">return</span> out.length() ? out : String(<span class="stringliteral">&quot;nothing&quot;</span>);</div>
+<div class="line">}</div>
+</div><!-- fragment --><p>Hubs get the addresses after the devices (<span class="tt">CFG_TUH_DEVICE_MAX + 1</span> ...). What the result means:</p>
+<ul>
+<li><span class="tt">nothing</span>: no device detected: VBUS (power), the OTG cable or adapter, or the host was not started (<span class="tt">bridge.begin()</span> returned false);</li>
+<li>only the hub: the devices behind it are not detected: low-speed devices (see above) or no power on the hub's ports;</li>
+<li>the device is listed but no <span class="tt">DeviceAdded</span> event arrives: the core did not bind an HID interface of it (e.g. a device without HID class, or more HID interfaces than <span class="tt"><a class="el" href="Esp32USBHIDInput_8h.html#ab3accc08cf683d99698952c633bbb62c">THID_USB_HOST_INTERFACES</a></span>). </li>
 </ul>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->

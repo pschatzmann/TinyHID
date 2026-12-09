@@ -1,5 +1,6 @@
 var NAVTREEINDEX6 =
 {
+"namespacethid.html#afbce4c7778ef035d4cda6f5a49ed9e4cabf87edb4b5d327806c1465ff6c742092":[14,0,0,88,3],
 "namespacethid.html#afbce4c7778ef035d4cda6f5a49ed9e4cae670f125e873afb2beb03f0f408d0624":[14,0,0,88,2],
 "namespacethid.html#afbf7621a6badd49d7aed92a33d5cf7eb":[14,0,0,101],
 "namespacethid.html#afee8b8fec0dab7d128cb82882b9d3c63":[14,0,0,86],
@@ -248,6 +249,5 @@ var NAVTREEINDEX6 =
 "structthid_1_1LinuxDeviceInfo.html#a24fc91ca151a2f6731bb07b5df542886":[15,0,0,32,3],
 "structthid_1_1LinuxDeviceInfo.html#a4fcd0442028100bfb9ed6fadde323632":[14,0,0,37,8],
 "structthid_1_1LinuxDeviceInfo.html#a4fcd0442028100bfb9ed6fadde323632":[15,0,0,32,8],
-"structthid_1_1LinuxDeviceInfo.html#a5c19f9087bfddb48deccc9276fe858a9":[14,0,0,37,5],
-"structthid_1_1LinuxDeviceInfo.html#a5c19f9087bfddb48deccc9276fe858a9":[15,0,0,32,5]
+"structthid_1_1LinuxDeviceInfo.html#a5c19f9087bfddb48deccc9276fe858a9":[14,0,0,37,5]
 };

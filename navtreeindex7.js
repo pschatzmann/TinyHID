@@ -1,5 +1,6 @@
 var NAVTREEINDEX7 =
 {
+"structthid_1_1LinuxDeviceInfo.html#a5c19f9087bfddb48deccc9276fe858a9":[15,0,0,32,5],
 "structthid_1_1LinuxDeviceInfo.html#a68f3055164643c1ceb9c07394ff380a0":[14,0,0,37,6],
 "structthid_1_1LinuxDeviceInfo.html#a68f3055164643c1ceb9c07394ff380a0":[15,0,0,32,6],
 "structthid_1_1LinuxDeviceInfo.html#a78bcca456c626c89080e7c254f3f3ad5":[14,0,0,37,2],
