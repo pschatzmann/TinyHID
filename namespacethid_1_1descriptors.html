@@ -92,16 +92,26 @@ $(function(){initNavTree('namespacethid_1_1descriptors.html','',''); });
   <div class="headertitle"><div class="title">thid::descriptors Namespace Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Report descriptor parts that <a class="el" href="namespacethid.html#a2b5cde6e6855e500da8c8713ff794fb2" title="Writes the composite descriptor with the selected parts to buf; returns its length (0 if too small).">buildReportDescriptor()</a> combines into one composite descriptor.  
+<a href="#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:a3c3067f1a25e1b5e2dedc98ce9cfaea7" id="r_a3c3067f1a25e1b5e2dedc98ce9cfaea7"><td class="memItemLeft" align="right" valign="top">static const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3c3067f1a25e1b5e2dedc98ce9cfaea7">keyboard</a> []</td></tr>
+<tr class="memdesc:a3c3067f1a25e1b5e2dedc98ce9cfaea7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Boot compatible keyboard: modifiers, 6 keys, LED output report.  <br /></td></tr>
 <tr class="memitem:a76e465bd7774b085e18ce9de2d2cfbe7" id="r_a76e465bd7774b085e18ce9de2d2cfbe7"><td class="memItemLeft" align="right" valign="top">static const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a76e465bd7774b085e18ce9de2d2cfbe7">mouse</a> []</td></tr>
+<tr class="memdesc:a76e465bd7774b085e18ce9de2d2cfbe7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Relative mouse: 5 buttons, 16 bit X/Y, wheel and horizontal pan.  <br /></td></tr>
 <tr class="memitem:a0e9ca0d6f7d1f636c1d5246b48bba7dc" id="r_a0e9ca0d6f7d1f636c1d5246b48bba7dc"><td class="memItemLeft" align="right" valign="top">static const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0e9ca0d6f7d1f636c1d5246b48bba7dc">consumer</a> []</td></tr>
+<tr class="memdesc:a0e9ca0d6f7d1f636c1d5246b48bba7dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Consumer control (media keys): one 16 bit usage.  <br /></td></tr>
 <tr class="memitem:a68c29cbe2fc56efebace0ad2334b376f" id="r_a68c29cbe2fc56efebace0ad2334b376f"><td class="memItemLeft" align="right" valign="top">static const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a68c29cbe2fc56efebace0ad2334b376f">absMouse</a> []</td></tr>
+<tr class="memdesc:a68c29cbe2fc56efebace0ad2334b376f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Absolute mouse (touch screen, tablet): 5 buttons, X/Y in 0..32767, wheel.  <br /></td></tr>
 <tr class="memitem:a1e641518c19178e2492f82809c1169b8" id="r_a1e641518c19178e2492f82809c1169b8"><td class="memItemLeft" align="right" valign="top">static const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1e641518c19178e2492f82809c1169b8">gamepad</a> []</td></tr>
+<tr class="memdesc:a1e641518c19178e2492f82809c1169b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gamepad: 6 axes, hat switch, 32 buttons.  <br /></td></tr>
 </table>
-<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Variable Documentation</h2>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Report descriptor parts that <a class="el" href="namespacethid.html#a2b5cde6e6855e500da8c8713ff794fb2" title="Writes the composite descriptor with the selected parts to buf; returns its length (0 if too small).">buildReportDescriptor()</a> combines into one composite descriptor. </p>
+</div><a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Variable Documentation</h2>
 <a id="a68c29cbe2fc56efebace0ad2334b376f" name="a68c29cbe2fc56efebace0ad2334b376f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a68c29cbe2fc56efebace0ad2334b376f">&#9670;&#160;</a></span>absMouse</h2>
 
@@ -138,7 +148,9 @@ Variables</h2></td></tr>
 <div class="line">}</div>
 <div class="ttc" id="anamespacethid_html_a878f4898b29041f076f849219c198183aacfc90524d906da56a3ca8a3829b5526"><div class="ttname"><a href="namespacethid.html#a878f4898b29041f076f849219c198183aacfc90524d906da56a3ca8a3829b5526">thid::ReportAbsMouse</a></div><div class="ttdeci">@ ReportAbsMouse</div><div class="ttdef"><b>Definition</b> <a href="HIDDescriptors_8h_source.html#l00020">HIDDescriptors.h:20</a></div></div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="HIDDescriptors_8h_source.html#l00090">90</a> of file <a class="el" href="HIDDescriptors_8h_source.html">HIDDescriptors.h</a>.</p>
+<p>Absolute mouse (touch screen, tablet): 5 buttons, X/Y in 0..32767, wheel. </p>
+
+<p class="definition">Definition at line <a class="el" href="HIDDescriptors_8h_source.html#l00095">95</a> of file <a class="el" href="HIDDescriptors_8h_source.html">HIDDescriptors.h</a>.</p>
 
 </div>
 </div>
@@ -171,7 +183,9 @@ Variables</h2></td></tr>
 <div class="line">}</div>
 <div class="ttc" id="anamespacethid_html_a878f4898b29041f076f849219c198183ac277fb4f35a04bc08b2b21b7257c69d5"><div class="ttname"><a href="namespacethid.html#a878f4898b29041f076f849219c198183ac277fb4f35a04bc08b2b21b7257c69d5">thid::ReportConsumer</a></div><div class="ttdeci">@ ReportConsumer</div><div class="ttdef"><b>Definition</b> <a href="HIDDescriptors_8h_source.html#l00020">HIDDescriptors.h:20</a></div></div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="HIDDescriptors_8h_source.html#l00081">81</a> of file <a class="el" href="HIDDescriptors_8h_source.html">HIDDescriptors.h</a>.</p>
+<p>Consumer control (media keys): one 16 bit usage. </p>
+
+<p class="definition">Definition at line <a class="el" href="HIDDescriptors_8h_source.html#l00085">85</a> of file <a class="el" href="HIDDescriptors_8h_source.html">HIDDescriptors.h</a>.</p>
 
 </div>
 </div>
@@ -211,7 +225,9 @@ Variables</h2></td></tr>
 <div class="line">}</div>
 <div class="ttc" id="anamespacethid_html_a878f4898b29041f076f849219c198183ad44b1b847e5c299f11c4cb7b00c1dfb6"><div class="ttname"><a href="namespacethid.html#a878f4898b29041f076f849219c198183ad44b1b847e5c299f11c4cb7b00c1dfb6">thid::ReportGamepad</a></div><div class="ttdeci">@ ReportGamepad</div><div class="ttdef"><b>Definition</b> <a href="HIDDescriptors_8h_source.html#l00020">HIDDescriptors.h:20</a></div></div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="HIDDescriptors_8h_source.html#l00106">106</a> of file <a class="el" href="HIDDescriptors_8h_source.html">HIDDescriptors.h</a>.</p>
+<p>Gamepad: 6 axes, hat switch, 32 buttons. </p>
+
+<p class="definition">Definition at line <a class="el" href="HIDDescriptors_8h_source.html#l00112">112</a> of file <a class="el" href="HIDDescriptors_8h_source.html">HIDDescriptors.h</a>.</p>
 
 </div>
 </div>
@@ -254,7 +270,9 @@ Variables</h2></td></tr>
 <div class="line">}</div>
 <div class="ttc" id="anamespacethid_html_a878f4898b29041f076f849219c198183a731245c3f0d489ef1e4dc0d97a395aa7"><div class="ttname"><a href="namespacethid.html#a878f4898b29041f076f849219c198183a731245c3f0d489ef1e4dc0d97a395aa7">thid::ReportKeyboard</a></div><div class="ttdeci">@ ReportKeyboard</div><div class="ttdef"><b>Definition</b> <a href="HIDDescriptors_8h_source.html#l00020">HIDDescriptors.h:20</a></div></div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="HIDDescriptors_8h_source.html#l00044">44</a> of file <a class="el" href="HIDDescriptors_8h_source.html">HIDDescriptors.h</a>.</p>
+<p>Boot compatible keyboard: modifiers, 6 keys, LED output report. </p>
+
+<p class="definition">Definition at line <a class="el" href="HIDDescriptors_8h_source.html#l00046">46</a> of file <a class="el" href="HIDDescriptors_8h_source.html">HIDDescriptors.h</a>.</p>
 
 </div>
 </div>
@@ -296,7 +314,9 @@ Variables</h2></td></tr>
 <div class="line">}</div>
 <div class="ttc" id="anamespacethid_html_a878f4898b29041f076f849219c198183a42d0e7c785805e684cbd0c968369a551"><div class="ttname"><a href="namespacethid.html#a878f4898b29041f076f849219c198183a42d0e7c785805e684cbd0c968369a551">thid::ReportMouse</a></div><div class="ttdeci">@ ReportMouse</div><div class="ttdef"><b>Definition</b> <a href="HIDDescriptors_8h_source.html#l00020">HIDDescriptors.h:20</a></div></div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="HIDDescriptors_8h_source.html#l00063">63</a> of file <a class="el" href="HIDDescriptors_8h_source.html">HIDDescriptors.h</a>.</p>
+<p>Relative mouse: 5 buttons, 16 bit X/Y, wheel and horizontal pan. </p>
+
+<p class="definition">Definition at line <a class="el" href="HIDDescriptors_8h_source.html#l00066">66</a> of file <a class="el" href="HIDDescriptors_8h_source.html">HIDDescriptors.h</a>.</p>
 
 </div>
 </div>

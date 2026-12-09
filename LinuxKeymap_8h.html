@@ -129,12 +129,13 @@ This graph shows which files directly or indirectly include this file:</div>
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:thid_3A_3Alinuxkeys_3A_3AConsumerKey" id="r_thid_3A_3Alinuxkeys_3A_3AConsumerKey"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthid_1_1linuxkeys_1_1ConsumerKey.html">thid::linuxkeys::ConsumerKey</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Consumer usage &lt;-&gt; Linux key code for common media keys.  <a href="structthid_1_1linuxkeys_1_1ConsumerKey.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:thid" id="r_thid"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethid.html">thid</a></td></tr>
+<tr class="memdesc:namespacethid"><td class="mdescLeft">&#160;</td><td class="mdescRight">All classes of TinyHID: the <a class="el" href="classthid_1_1HIDBridge.html" title="Collects events of all inputs in a queue and passes them to the outputs.">HIDBridge</a>, its inputs and outputs, and the event types. <br /></td></tr>
 <tr class="memitem:thid_3A_3Alinuxkeys" id="r_thid_3A_3Alinuxkeys"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethid_1_1linuxkeys.html">thid::linuxkeys</a></td></tr>
+<tr class="memdesc:namespacethid_1_1linuxkeys"><td class="mdescLeft">&#160;</td><td class="mdescRight">Conversion between HID keyboard and consumer usages and Linux input key codes. <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -152,6 +153,7 @@ Variables</h2></td></tr>
 <tr class="memitem:a2eb84bb8cc8c89afdd95986834909889" id="r_a2eb84bb8cc8c89afdd95986834909889"><td class="memItemLeft" align="right" valign="top">static const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethid_1_1linuxkeys.html#a2eb84bb8cc8c89afdd95986834909889">thid::linuxkeys::hidToLinux</a> [256]</td></tr>
 <tr class="memdesc:a2eb84bb8cc8c89afdd95986834909889"><td class="mdescLeft">&#160;</td><td class="mdescRight">HID keyboard usage (page 0x07) -&gt; Linux key code (same table as the kernel's hid-input.c).  <br /></td></tr>
 <tr class="memitem:a43ceb51719c96c30f7448243da5058c8" id="r_a43ceb51719c96c30f7448243da5058c8"><td class="memItemLeft" align="right" valign="top">static const <a class="el" href="structthid_1_1linuxkeys_1_1ConsumerKey.html">ConsumerKey</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethid_1_1linuxkeys.html#a43ceb51719c96c30f7448243da5058c8">thid::linuxkeys::consumerKeys</a> []</td></tr>
+<tr class="memdesc:a43ceb51719c96c30f7448243da5058c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Consumer control usages that have a Linux key code.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Conversion between HID usages and Linux input key codes. </p>

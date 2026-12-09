@@ -92,11 +92,13 @@ $(function(){initNavTree('namespacethid_1_1linuxkeys.html','',''); });
   <div class="headertitle"><div class="title">thid::linuxkeys Namespace Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Conversion between HID keyboard and consumer usages and Linux input key codes.  
+<a href="#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:ConsumerKey" id="r_ConsumerKey"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structthid_1_1linuxkeys_1_1ConsumerKey.html">ConsumerKey</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Consumer usage &lt;-&gt; Linux key code for common media keys.  <a href="structthid_1_1linuxkeys_1_1ConsumerKey.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -114,8 +116,11 @@ Variables</h2></td></tr>
 <tr class="memitem:a2eb84bb8cc8c89afdd95986834909889" id="r_a2eb84bb8cc8c89afdd95986834909889"><td class="memItemLeft" align="right" valign="top">static const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2eb84bb8cc8c89afdd95986834909889">hidToLinux</a> [256]</td></tr>
 <tr class="memdesc:a2eb84bb8cc8c89afdd95986834909889"><td class="mdescLeft">&#160;</td><td class="mdescRight">HID keyboard usage (page 0x07) -&gt; Linux key code (same table as the kernel's hid-input.c).  <br /></td></tr>
 <tr class="memitem:a43ceb51719c96c30f7448243da5058c8" id="r_a43ceb51719c96c30f7448243da5058c8"><td class="memItemLeft" align="right" valign="top">static const <a class="el" href="structthid_1_1linuxkeys_1_1ConsumerKey.html">ConsumerKey</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a43ceb51719c96c30f7448243da5058c8">consumerKeys</a> []</td></tr>
+<tr class="memdesc:a43ceb51719c96c30f7448243da5058c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Consumer control usages that have a Linux key code.  <br /></td></tr>
 </table>
-<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Conversion between HID keyboard and consumer usages and Linux input key codes. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="acdf365e57078a4bfa9625f745f739c50" name="acdf365e57078a4bfa9625f745f739c50"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#acdf365e57078a4bfa9625f745f739c50">&#9670;&#160;</a></span>consumerFromKey()</h2>
 
@@ -141,7 +146,7 @@ Variables</h2></td></tr>
 
 <p>Consumer usage of a Linux key code (0 if none). </p>
 
-<p class="definition">Definition at line <a class="el" href="LinuxKeymap_8h_source.html#l00069">69</a> of file <a class="el" href="LinuxKeymap_8h_source.html">LinuxKeymap.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="LinuxKeymap_8h_source.html#l00072">72</a> of file <a class="el" href="LinuxKeymap_8h_source.html">LinuxKeymap.h</a>.</p>
 
 </div>
 </div>
@@ -170,7 +175,7 @@ Variables</h2></td></tr>
 
 <p>HID keyboard usage of a Linux key code (0 if none). </p>
 
-<p class="definition">Definition at line <a class="el" href="LinuxKeymap_8h_source.html#l00054">54</a> of file <a class="el" href="LinuxKeymap_8h_source.html">LinuxKeymap.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="LinuxKeymap_8h_source.html#l00057">57</a> of file <a class="el" href="LinuxKeymap_8h_source.html">LinuxKeymap.h</a>.</p>
 
 </div>
 </div>
@@ -199,7 +204,7 @@ Variables</h2></td></tr>
 
 <p>Linux key code of a consumer usage (0 if none). </p>
 
-<p class="definition">Definition at line <a class="el" href="LinuxKeymap_8h_source.html#l00062">62</a> of file <a class="el" href="LinuxKeymap_8h_source.html">LinuxKeymap.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="LinuxKeymap_8h_source.html#l00065">65</a> of file <a class="el" href="LinuxKeymap_8h_source.html">LinuxKeymap.h</a>.</p>
 
 </div>
 </div>
@@ -228,7 +233,7 @@ Variables</h2></td></tr>
 
 <p>Linux key code of a HID keyboard usage (0 if none). </p>
 
-<p class="definition">Definition at line <a class="el" href="LinuxKeymap_8h_source.html#l00051">51</a> of file <a class="el" href="LinuxKeymap_8h_source.html">LinuxKeymap.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="LinuxKeymap_8h_source.html#l00054">54</a> of file <a class="el" href="LinuxKeymap_8h_source.html">LinuxKeymap.h</a>.</p>
 
 </div>
 </div>
@@ -265,7 +270,9 @@ Variables</h2></td></tr>
 <div class="line">    {0x0227, KEY_REFRESH},      {0x022A, KEY_BOOKMARKS},</div>
 <div class="line">}</div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="LinuxKeymap_8h_source.html#l00037">37</a> of file <a class="el" href="LinuxKeymap_8h_source.html">LinuxKeymap.h</a>.</p>
+<p>Consumer control usages that have a Linux key code. </p>
+
+<p class="definition">Definition at line <a class="el" href="LinuxKeymap_8h_source.html#l00040">40</a> of file <a class="el" href="LinuxKeymap_8h_source.html">LinuxKeymap.h</a>.</p>
 
 </div>
 </div>
@@ -309,7 +316,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p>HID keyboard usage (page 0x07) -&gt; Linux key code (same table as the kernel's hid-input.c). </p>
 
-<p class="definition">Definition at line <a class="el" href="LinuxKeymap_8h_source.html#l00013">13</a> of file <a class="el" href="LinuxKeymap_8h_source.html">LinuxKeymap.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="LinuxKeymap_8h_source.html#l00014">14</a> of file <a class="el" href="LinuxKeymap_8h_source.html">LinuxKeymap.h</a>.</p>
 
 </div>
 </div>

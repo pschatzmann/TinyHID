@@ -111,14 +111,14 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:aeaed8290c8649331ca46ab1d94db00a1" id="r_aeaed8290c8649331ca46ab1d94db00a1"><td class="memItemLeft" align="right" valign="top">static size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeaed8290c8649331ca46ab1d94db00a1">encodeEvent</a> (const <a class="el" href="structthid_1_1HIDEvent.html">HIDEvent</a> &amp;e, uint8_t seq, uint8_t *out)</td></tr>
 <tr class="memdesc:aeaed8290c8649331ca46ab1d94db00a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes the COBS encoded frame of <span class="tt">e</span> (with delimiter) to <span class="tt">out</span> (at least <a class="el" href="namespacethid_1_1wire.html#a8961cbabd50b82cb0b0d9cb2276d414c" title="COBS adds one byte per 254 plus one; plus the 0x00 delimiter.">wire::MaxEncoded</a> bytes). Returns the number of bytes, 0 if the event has no wire form.  <br /></td></tr>
 <tr class="memitem:a5ad330ddb2fcaeb89ecd88023eeae742" id="r_a5ad330ddb2fcaeb89ecd88023eeae742"><td class="memItemLeft" align="right" valign="top">static size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5ad330ddb2fcaeb89ecd88023eeae742">encodeControl</a> (uint8_t type, uint8_t seq, const char *text, uint8_t *out)</td></tr>
-<tr class="memdesc:a5ad330ddb2fcaeb89ecd88023eeae742"><td class="mdescLeft">&#160;</td><td class="mdescRight">Encodes a control frame (<a class="el" href="namespacethid_1_1wire.html#a4d7016d380e6ff6b8231faacfc3207a3">wire::FrameHello</a>, <a class="el" href="namespacethid_1_1wire.html#a06cb9bbd793267bf92cea767bcfb9e79">wire::FrameHeartbeat</a>) with an optional text payload.  <br /></td></tr>
+<tr class="memdesc:a5ad330ddb2fcaeb89ecd88023eeae742"><td class="mdescLeft">&#160;</td><td class="mdescRight">Encodes a control frame (<a class="el" href="namespacethid_1_1wire.html#a4d7016d380e6ff6b8231faacfc3207a3" title="Frame type sent by StreamOutput::begin().">wire::FrameHello</a>, <a class="el" href="namespacethid_1_1wire.html#a06cb9bbd793267bf92cea767bcfb9e79" title="Frame type sent periodically to detect link loss.">wire::FrameHeartbeat</a>) with an optional text payload.  <br /></td></tr>
 <tr class="memitem:afac4ba40769715c7952b785302467021" id="r_afac4ba40769715c7952b785302467021"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#a1b8240ac1c7bdf4b9e93071f14d869ae">Result</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afac4ba40769715c7952b785302467021">decodeFrame</a> (const uint8_t *f, size_t n, <a class="el" href="structthid_1_1HIDEvent.html">HIDEvent</a> &amp;e, uint8_t &amp;seq, uint8_t &amp;controlType)</td></tr>
 <tr class="memdesc:afac4ba40769715c7952b785302467021"><td class="mdescLeft">&#160;</td><td class="mdescRight">Decodes a frame (already COBS decoded, CRC included). Returns Event and fills <span class="tt">e</span>, Control and sets <span class="tt">controlType</span>, or Error.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Serializes events to frames and back. </p>
 
-<p class="definition">Definition at line <a class="el" href="FrameCodec_8h_source.html#l00086">86</a> of file <a class="el" href="FrameCodec_8h_source.html">FrameCodec.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="FrameCodec_8h_source.html#l00087">87</a> of file <a class="el" href="FrameCodec_8h_source.html">FrameCodec.h</a>.</p>
 </div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Member Enumeration Documentation</h2>
 <a id="a1b8240ac1c7bdf4b9e93071f14d869ae" name="a1b8240ac1c7bdf4b9e93071f14d869ae"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1b8240ac1c7bdf4b9e93071f14d869ae">&#9670;&#160;</a></span>Result</h2>
@@ -147,7 +147,7 @@ Static Public Member Functions</h2></td></tr>
 <tr><td class="fieldname"><a id="a1b8240ac1c7bdf4b9e93071f14d869aea902b0d55fddef6f8d651fe1035b7d4bd" name="a1b8240ac1c7bdf4b9e93071f14d869aea902b0d55fddef6f8d651fe1035b7d4bd"></a>Error&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="FrameCodec_8h_source.html#l00173">173</a> of file <a class="el" href="FrameCodec_8h_source.html">FrameCodec.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="FrameCodec_8h_source.html#l00174">174</a> of file <a class="el" href="FrameCodec_8h_source.html">FrameCodec.h</a>.</p>
 
 </div>
 </div>
@@ -196,7 +196,7 @@ Static Public Member Functions</h2></td></tr>
 
 <p>Decodes a frame (already COBS decoded, CRC included). Returns Event and fills <span class="tt">e</span>, Control and sets <span class="tt">controlType</span>, or Error. </p>
 
-<p class="definition">Definition at line <a class="el" href="FrameCodec_8h_source.html#l00179">179</a> of file <a class="el" href="FrameCodec_8h_source.html">FrameCodec.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="FrameCodec_8h_source.html#l00180">180</a> of file <a class="el" href="FrameCodec_8h_source.html">FrameCodec.h</a>.</p>
 
 </div>
 </div>
@@ -237,9 +237,9 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Encodes a control frame (<a class="el" href="namespacethid_1_1wire.html#a4d7016d380e6ff6b8231faacfc3207a3">wire::FrameHello</a>, <a class="el" href="namespacethid_1_1wire.html#a06cb9bbd793267bf92cea767bcfb9e79">wire::FrameHeartbeat</a>) with an optional text payload. </p>
+<p>Encodes a control frame (<a class="el" href="namespacethid_1_1wire.html#a4d7016d380e6ff6b8231faacfc3207a3" title="Frame type sent by StreamOutput::begin().">wire::FrameHello</a>, <a class="el" href="namespacethid_1_1wire.html#a06cb9bbd793267bf92cea767bcfb9e79" title="Frame type sent periodically to detect link loss.">wire::FrameHeartbeat</a>) with an optional text payload. </p>
 
-<p class="definition">Definition at line <a class="el" href="FrameCodec_8h_source.html#l00156">156</a> of file <a class="el" href="FrameCodec_8h_source.html">FrameCodec.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="FrameCodec_8h_source.html#l00157">157</a> of file <a class="el" href="FrameCodec_8h_source.html">FrameCodec.h</a>.</p>
 
 </div>
 </div>
@@ -277,7 +277,7 @@ Static Public Member Functions</h2></td></tr>
 
 <p>Writes the COBS encoded frame of <span class="tt">e</span> (with delimiter) to <span class="tt">out</span> (at least <a class="el" href="namespacethid_1_1wire.html#a8961cbabd50b82cb0b0d9cb2276d414c" title="COBS adds one byte per 254 plus one; plus the 0x00 delimiter.">wire::MaxEncoded</a> bytes). Returns the number of bytes, 0 if the event has no wire form. </p>
 
-<p class="definition">Definition at line <a class="el" href="FrameCodec_8h_source.html#l00092">92</a> of file <a class="el" href="FrameCodec_8h_source.html">FrameCodec.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="FrameCodec_8h_source.html#l00093">93</a> of file <a class="el" href="FrameCodec_8h_source.html">FrameCodec.h</a>.</p>
 
 </div>
 </div>

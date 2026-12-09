@@ -92,6 +92,9 @@ $(function(){initNavTree('namespacethid_1_1ch9350proto.html','',''); });
   <div class="headertitle"><div class="title">thid::ch9350proto Namespace Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Frame format, commands and frame parser of the CH9350L serial protocol.  
+<a href="#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
@@ -145,11 +148,15 @@ Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:a4345e01ceea85b71f3d035699b5765c0" id="r_a4345e01ceea85b71f3d035699b5765c0"><td class="memItemLeft" align="right" valign="top">constexpr uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4345e01ceea85b71f3d035699b5765c0">Header0</a> = 0x57</td></tr>
+<tr class="memdesc:a4345e01ceea85b71f3d035699b5765c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">First byte of every frame.  <br /></td></tr>
 <tr class="memitem:a642dd644987fa4af698f3f7f88969502" id="r_a642dd644987fa4af698f3f7f88969502"><td class="memItemLeft" align="right" valign="top">constexpr uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a642dd644987fa4af698f3f7f88969502">Header1</a> = 0xAB</td></tr>
+<tr class="memdesc:a642dd644987fa4af698f3f7f88969502"><td class="mdescLeft">&#160;</td><td class="mdescRight">Second byte of every frame.  <br /></td></tr>
 <tr class="memitem:aced2b9cfcab89d7fef68b9f53849f428" id="r_aced2b9cfcab89d7fef68b9f53849f428"><td class="memItemLeft" align="right" valign="top">static const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aced2b9cfcab89d7fef68b9f53849f428">ReplyStandalone</a> [11] = {0x57, 0xAB, 0x12, 0x00, 0x00, 0x00, 0x00, 0xFF, 0x80, 0x00, 0x20}</td></tr>
 <tr class="memdesc:aced2b9cfcab89d7fef68b9f53849f428"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reply that makes a lower computer in state 0 stop sending status requests (datasheet 4.2).  <br /></td></tr>
 </table>
-<a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Frame format, commands and frame parser of the CH9350L serial protocol. </p>
+</div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
 <a id="a03bebbeda01c916e82b31a2851991048" name="a03bebbeda01c916e82b31a2851991048"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a03bebbeda01c916e82b31a2851991048">&#9670;&#160;</a></span>Command</h2>
 
@@ -181,7 +188,7 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="a03bebbeda01c916e82b31a2851991048aea3f59db5f46bc7ec95316b41e7806c5" name="a03bebbeda01c916e82b31a2851991048aea3f59db5f46bc7ec95316b41e7806c5"></a>CmdVersion&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="CH9350Protocol_8h_source.html#l00039">39</a> of file <a class="el" href="CH9350Protocol_8h_source.html">CH9350Protocol.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="CH9350Protocol_8h_source.html#l00040">40</a> of file <a class="el" href="CH9350Protocol_8h_source.html">CH9350Protocol.h</a>.</p>
 
 </div>
 </div>
@@ -205,7 +212,7 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="a2ca226f5d81dbf3f4256172a3ad41412a51398a5a87d5c6b6a49d01a2ae2a0096" name="a2ca226f5d81dbf3f4256172a3ad41412a51398a5a87d5c6b6a49d01a2ae2a0096"></a>FlagMultimedia&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="CH9350Protocol_8h_source.html#l00058">58</a> of file <a class="el" href="CH9350Protocol_8h_source.html">CH9350Protocol.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="CH9350Protocol_8h_source.html#l00059">59</a> of file <a class="el" href="CH9350Protocol_8h_source.html">CH9350Protocol.h</a>.</p>
 
 </div>
 </div>
@@ -259,7 +266,7 @@ Variables</h2></td></tr>
 
 <p>Builds a key value frame (for tests and for emulating a lower computer); returns its length. </p>
 
-<p class="definition">Definition at line <a class="el" href="CH9350Protocol_8h_source.html#l00210">210</a> of file <a class="el" href="CH9350Protocol_8h_source.html">CH9350Protocol.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="CH9350Protocol_8h_source.html#l00211">211</a> of file <a class="el" href="CH9350Protocol_8h_source.html">CH9350Protocol.h</a>.</p>
 
 </div>
 </div>
@@ -307,7 +314,7 @@ Variables</h2></td></tr>
 
 <p>Checks a key value frame (0x83/0x88) as returned by <a class="el" href="classthid_1_1ch9350proto_1_1FrameParser.html#a56548469f60e6232a767897e50822eff" title="Payload of the last complete frame (without header and command).">FrameParser::data()</a>: [len][flag][data...][serial][checksum]. On success <span class="tt">payload</span>/<span class="tt">payloadLen</span> point to the HID data. </p>
 
-<p class="definition">Definition at line <a class="el" href="CH9350Protocol_8h_source.html#l00196">196</a> of file <a class="el" href="CH9350Protocol_8h_source.html">CH9350Protocol.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="CH9350Protocol_8h_source.html#l00197">197</a> of file <a class="el" href="CH9350Protocol_8h_source.html">CH9350Protocol.h</a>.</p>
 
 </div>
 </div>
@@ -336,7 +343,7 @@ Variables</h2></td></tr>
 
 <p>True if the flag byte marks a device in boot (BIOS) protocol. </p>
 
-<p class="definition">Definition at line <a class="el" href="CH9350Protocol_8h_source.html#l00063">63</a> of file <a class="el" href="CH9350Protocol_8h_source.html">CH9350Protocol.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="CH9350Protocol_8h_source.html#l00064">64</a> of file <a class="el" href="CH9350Protocol_8h_source.html">CH9350Protocol.h</a>.</p>
 
 </div>
 </div>
@@ -365,7 +372,7 @@ Variables</h2></td></tr>
 
 <p>Returns the kind (<a class="el" href="#a2ca226f5d81dbf3f4256172a3ad41412" title="Kind bits (5..4) of the flag byte of a key value frame.">FlagKind</a>) of a key value frame's flag byte. </p>
 
-<p class="definition">Definition at line <a class="el" href="CH9350Protocol_8h_source.html#l00061">61</a> of file <a class="el" href="CH9350Protocol_8h_source.html">CH9350Protocol.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="CH9350Protocol_8h_source.html#l00062">62</a> of file <a class="el" href="CH9350Protocol_8h_source.html">CH9350Protocol.h</a>.</p>
 
 </div>
 </div>
@@ -394,7 +401,7 @@ Variables</h2></td></tr>
 
 <p>Returns the USB port (0 or 1) of a key value frame's flag byte. </p>
 
-<p class="definition">Definition at line <a class="el" href="CH9350Protocol_8h_source.html#l00065">65</a> of file <a class="el" href="CH9350Protocol_8h_source.html">CH9350Protocol.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="CH9350Protocol_8h_source.html#l00066">66</a> of file <a class="el" href="CH9350Protocol_8h_source.html">CH9350Protocol.h</a>.</p>
 
 </div>
 </div>
@@ -419,7 +426,9 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CH9350Protocol_8h_source.html#l00035">35</a> of file <a class="el" href="CH9350Protocol_8h_source.html">CH9350Protocol.h</a>.</p>
+<p>First byte of every frame. </p>
+
+<p class="definition">Definition at line <a class="el" href="CH9350Protocol_8h_source.html#l00036">36</a> of file <a class="el" href="CH9350Protocol_8h_source.html">CH9350Protocol.h</a>.</p>
 
 </div>
 </div>
@@ -443,7 +452,9 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="CH9350Protocol_8h_source.html#l00036">36</a> of file <a class="el" href="CH9350Protocol_8h_source.html">CH9350Protocol.h</a>.</p>
+<p>Second byte of every frame. </p>
+
+<p class="definition">Definition at line <a class="el" href="CH9350Protocol_8h_source.html#l00037">37</a> of file <a class="el" href="CH9350Protocol_8h_source.html">CH9350Protocol.h</a>.</p>
 
 </div>
 </div>
@@ -469,7 +480,7 @@ Variables</h2></td></tr>
 
 <p>Reply that makes a lower computer in state 0 stop sending status requests (datasheet 4.2). </p>
 
-<p class="definition">Definition at line <a class="el" href="CH9350Protocol_8h_source.html#l00068">68</a> of file <a class="el" href="CH9350Protocol_8h_source.html">CH9350Protocol.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="CH9350Protocol_8h_source.html#l00069">69</a> of file <a class="el" href="CH9350Protocol_8h_source.html">CH9350Protocol.h</a>.</p>
 
 </div>
 </div>
