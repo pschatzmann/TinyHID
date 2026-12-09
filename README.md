@@ -57,7 +57,7 @@ More in [examples](examples).
 - [CH9350 modules](docs/ch9350.md): USB input and output via a CH9350 module
 - [Linux](docs/linux.md): CMake build, tests and the `thid-bridge` command line tool
 - [Status](docs/status.md): what has been tested on which hardware
-- [Class Documentation](https://pschatzmann.github.io/TinyHID/annotated.html)
+- [Class Documentation](https://pschatzmann.github.io/TinyHID/annotated.html) Generated Doxygen Documentation
 
 
 ## Installation in Arduino
