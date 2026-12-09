@@ -1,4 +1,4 @@
-# BLE Input with NimBLEHIDInput
+# BLE Input on the ESP32 (NimBLEHIDInput)
 
 `NimBLEHIDInput` (`BLEHIDInput` of `TinyHID/BLE.h` on the ESP32) makes the ESP32 a BLE host (like a phone or PC) for BLE keyboards, mice, media remotes, barcode scanners and gamepads:
 

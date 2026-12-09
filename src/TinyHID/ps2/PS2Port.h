@@ -59,7 +59,8 @@ class PS2Port : public PS2Link {
     setupPin(clock_);
     setupPin(data_);
     bits_ = 0;
-    head_ = tail_ = 0;
+    head_ = 0;
+    tail_ = 0;
     tx_ = TxIdle;
     ports()[slot] = this;
     slot_ = slot;
@@ -227,7 +228,7 @@ class PS2Port : public PS2Link {
   }
 
   static THID_PS2_ISR PS2Port** ports() {
-    static PS2Port* p[THID_PS2_MAX_PORTS] = {nullptr};
+    static PS2Port* p[8] = {nullptr};  // isrFor() has 8 entries; begin() uses THID_PS2_MAX_PORTS
     return p;
   }
 

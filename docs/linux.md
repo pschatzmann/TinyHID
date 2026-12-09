@@ -60,7 +60,7 @@ thid-bridge --in hidraw:/dev/hidraw2:raw --out serial:/dev/ttyACM0:921600   # ra
 
 __Bluetooth input:__ Bluetooth keyboards, mice and gamepads (BLE and Classic) are paired with the normal Linux tools (`bluetoothctl`, desktop settings); BlueZ then creates evdev/hidraw nodes, which `thid-bridge` reads like any other device.
 
-__BLE output:__ `--out ble` makes the PC a BLE HID device (HID over GATT): it registers the HID, Battery and Device Information services and an advertisement with BlueZ over D-Bus. Phones, tablets, other PCs or an ESP32 with `NimBLEHIDInput` connect to it like to a BLE keyboard. For example, forward the PC keyboard and mouse to a tablet:
+__BLE output:__ `--out ble` makes the PC a BLE HID device (HID over GATT): it registers the HID, Battery and Device Information services and an advertisement with BlueZ over D-Bus. Phones, tablets, other PCs or a board with `BLEHIDInput` connect to it like to a BLE keyboard. For example, forward the PC keyboard and mouse to a tablet:
 
 ```
 thid-bridge --in "evdev:Apple Internal Keyboard:grab" --in evdev:id=046d:c05f --out ble:MyKeyboard
@@ -71,6 +71,6 @@ thid-bridge --in "evdev:Apple Internal Keyboard:grab" --in evdev:id=046d:c05f --
 - The reports require an encrypted (paired) link, as HID hosts expect. After changing the descriptor parts, remove the pairing on the host, since hosts cache the services.
 - When `thid-bridge` stops, it disconnects the connected hosts, so they reconnect (without pairing again) when it is started the next time.
 - Bluetooth Classic HID output is not supported on Linux.
-- In your own programs: `LinuxBLEHIDOutput` in `TinyHID/linux/LinuxBLEHIDOutput.h` (not included by `TinyHID.h`; link with `-ldbus-1`).
+- In your own programs: `BLEHIDOutput` from `TinyHID/BLE.h` (`LinuxBLEHIDOutput`, not included by `TinyHID.h`; link with `-ldbus-1`).
 
 __Permissions:__ `/dev/input/event*` and `/dev/hidraw*` need root or the group `input`; `/dev/uinput` and `/dev/uhid` need root or a udev rule. [70-thid-bridge.rules](../tools/thid-bridge/70-thid-bridge.rules) gives the group `input` access to all of them (instructions in the file). Members of `input` can read every keystroke and inject input, so only add trusted users.

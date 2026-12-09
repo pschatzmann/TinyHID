@@ -31,26 +31,30 @@ Including the header alone does not fail, so a sketch for several boards can inc
 
 ## Supported inputs and outputs
 
-| | ESP32 (Arduino) | ESP32-S2/S3/P4 | RP2040 / RP2350 | Linux |
-|---|---|---|---|---|
-| BLE input (host) | `NimBLEHIDInput` | `NimBLEHIDInput` (S3) | `PicoBLEHIDInput` (Pico W) | devices paired with BlueZ: `LinuxMatchInput` |
-| BLE output (device) | `NimBLEHIDOutput` | `NimBLEHIDOutput` (S3) | `PicoBLEHIDOutput` (Pico W) | `LinuxBLEHIDOutput` (BlueZ) |
-| Bluetooth Classic input | `IdfBTHIDInput` (ESP-IDF build) | – | `PicoBTHIDInput` (Pico W) | devices paired with BlueZ: `LinuxMatchInput` |
-| Bluetooth Classic output | `IdfBTHIDOutput` (ESP-IDF build) | – | `PicoBTHIDOutput` (Pico W) | – |
-| USB input (host) | via CH9350 | `Esp32USBHIDInput` | `TinyUSBHIDInput` (native or PIO-USB) | `LinuxEvdevInput`, `LinuxHidrawInput`, `LinuxMatchInput` |
-| USB output (device) | via CH9350 | `Esp32USBHIDOutput` | `TinyUSBHIDOutput` | `LinuxUHIDOutput`, `LinuxUInputOutput` |
-| CH9350 module | `CH9350Input`, `CH9350Output` | same | same | same (serial adapter) |
-| PS/2 keyboard, mouse (input) | `PS2KeyboardInput`, `PS2MouseInput` | same | same | – |
-| Stream (Serial, TCP ...) | `StreamInput`, `StreamOutput` | same | same | same (`PosixSerialStream`, `TcpClientStream`, `TcpServerStream`) |
-| Text (barcode scanners) | `KeyboardTextSink` | same | same | same |
-| Debug output | `PrintOutput` | same | same | same |
-| Your own code | `CallbackOutput` | same | same | same |
+Use the classes of the first column; the platform columns show the class they stand for (– : not available).
+
+| Class | Header | ESP32, C3, C6, H2 | ESP32-S2, S3, P4 | RP2040 / RP2350 | Linux |
+|---|---|---|---|---|---|
+| `BLEHIDInput` | `TinyHID/BLE.h` | `NimBLEHIDInput` | `NimBLEHIDInput` (S3) | `PicoBLEHIDInput` (Pico W) | – (pair with BlueZ, `LinuxMatchInput`) |
+| `BLEHIDOutput` | `TinyHID/BLE.h` | `NimBLEHIDOutput` | `NimBLEHIDOutput` (S3) | `PicoBLEHIDOutput` (Pico W) | `LinuxBLEHIDOutput` (BlueZ) |
+| `BTHIDInput` (Classic) | `TinyHID/Bluetooth.h` | `IdfBTHIDInput` (ESP32, ESP-IDF build) | – | `PicoBTHIDInput` (Pico W) | – (pair with BlueZ, `LinuxMatchInput`) |
+| `BTHIDOutput` (Classic) | `TinyHID/Bluetooth.h` | `IdfBTHIDOutput` (ESP32, ESP-IDF build) | – | `PicoBTHIDOutput` (Pico W) | – |
+| `USBHIDInput` (host) | `TinyHID/USB.h` | – (`CH9350Input`) | `Esp32USBHIDInput` | `TinyUSBHIDInput` (native or PIO-USB) | – (`LinuxMatchInput`) |
+| `USBHIDOutput` (device) | `TinyHID/USB.h` | – (`CH9350Output`) | `Esp32USBHIDOutput` | `TinyUSBHIDOutput` | `LinuxUHIDOutput` |
+| `CH9350Input`, `CH9350Output` | `TinyHID.h` | ✓ | ✓ | ✓ | ✓ (serial adapter) |
+| `PS2KeyboardInput`, `PS2MouseInput` | `TinyHID.h` | ✓ | ✓ | ✓ | – |
+| `StreamInput`, `StreamOutput` | `TinyHID.h` | ✓ | ✓ | ✓ | ✓ (`PosixSerialStream`, `TcpClientStream`, `TcpServerStream`) |
+| `KeyboardTextSink` (barcode scanners) | `TinyHID.h` | ✓ | ✓ | ✓ | ✓ |
+| `PrintOutput` (debug) | `TinyHID.h` | ✓ | ✓ | ✓ | ✓ |
+| `CallbackOutput` (your own code) | `TinyHID.h` | ✓ | ✓ | ✓ | ✓ |
+
+Linux only (`TinyHID.h`): `LinuxMatchInput` (devices by path, Bluetooth address, id or name), `LinuxEvdevInput`, `LinuxHidrawInput` and `LinuxUInputOutput` (virtual input devices via `/dev/uinput`).
 
 ESP32-C3/C6/H2: BLE, CH9350 and Stream. The original ESP32 has no native USB: use a CH9350 module for USB. See [Arduino ESP32](#arduino-esp32) for the restrictions of the Arduino core.
 
 ## Board settings
 
-- __ESP32-S2/S3/P4 with USB:__ "USB Mode: USB-OTG (TinyUSB)". The OTG port is either a USB device (`Esp32USBHIDOutput`) or a USB host (`Esp32USBHIDInput`), not both. Log output then goes to `Serial0` (UART)
+- __ESP32-S2/S3/P4 with USB:__ "USB Mode: USB-OTG (TinyUSB)". The OTG port is either a USB device (`USBHIDOutput`) or a USB host (`USBHIDInput`), not both. Log output then goes to `Serial0` (UART)
 - __BLE on ESP32:__ install [NimBLE-Arduino](https://github.com/h2zero/NimBLE-Arduino) 2.x
 - __RP2040/RP2350 USB device:__ "USB Stack: Adafruit TinyUSB"
 - __RP2040/RP2350 USB host:__ "USB Stack: Adafruit TinyUSB Host (native)", or a second port with the [Pico-PIO-USB](https://github.com/sekigon-gonnoc/Pico-PIO-USB) library (`setPioPins()`, see `usb-host-to-usb`)
@@ -76,7 +80,7 @@ The precompiled libraries of the Arduino core (arduino-esp32 3.x) fix the Blueto
 - __Bluetooth Classic HID:__ the HID host and device profiles (`CONFIG_BT_HID_HOST_ENABLED`, `CONFIG_BT_HID_DEVICE_ENABLED`) are not compiled into the Arduino libraries, and they cannot be enabled from a sketch. `IdfBTHIDInput` / `IdfBTHIDOutput` therefore need an ESP-IDF build (pure ESP-IDF as in `examples/idf-classic-bt`, or Arduino as an ESP-IDF component) with these options in `sdkconfig`. Only the original ESP32 has Bluetooth Classic.
 - __BLE uses NimBLE-Arduino 2.x__, not the BLE library of the core. Do not use the core's `BLEDevice` or `BluetoothSerial` in the same sketch: NimBLE-Arduino releases the memory of the Classic Bluetooth controller at start, and the two BLE stacks cannot run together.
 - __BLE input and output together__ work (NimBLE runs central and peripheral roles at the same time). NimBLE-Arduino allows 3 connections and 3 bonds by default (`CONFIG_BT_NIMBLE_MAX_CONNECTIONS`, `CONFIG_BT_NIMBLE_MAX_BONDS` in `nimconfig.h`); `NimBLEHIDInput` handles up to `THID_BLE_MAX_DEVICES` (3) devices.
-- __USB-OTG (S2/S3/P4):__ needs the board setting "USB Mode: USB-OTG (TinyUSB)". The port is either a USB device (`Esp32USBHIDOutput`) or a USB host (`Esp32USBHIDInput`), chosen by the sketch; for host mode the port needs 5 V on VBUS. `Serial` is then the TinyUSB CDC port (device mode) or not available (host mode): log to `Serial0` (UART). Upload through the UART port or the bootloader (hold BOOT while resetting) when the sketch uses the port as host.
+- __USB-OTG (S2/S3/P4):__ needs the board setting "USB Mode: USB-OTG (TinyUSB)". The port is either a USB device (`USBHIDOutput`) or a USB host (`USBHIDInput`), chosen by the sketch; for host mode the port needs 5 V on VBUS. `Serial` is then the TinyUSB CDC port (device mode) or not available (host mode): log to `Serial0` (UART). Upload through the UART port or the bootloader (hold BOOT while resetting) when the sketch uses the port as host.
 - __USB host:__ uses the USB host HID support of arduino-esp32 3.3 (hubs as far as the core supports them). Devices are switched to report protocol, so mice with 12/16 bit axes and extra buttons work.
 - __No USB at all__ (ESP32, C3, C6, H2): a CH9350 module on a UART provides USB input (lower computer mode) and USB output to a PC (upper computer mode).
 - __Tested:__ `NimBLEHIDOutput` (ESP32 as BLE device, Linux PC as host) and `NimBLEHIDInput` (ESP32 as BLE host, Linux PC with `thid-bridge --out ble` as device): pairing, bonding, keyboard and mouse reports. The other ESP32 ports are compile checked only.

@@ -57,7 +57,7 @@ To feed your own events into the bridge, derive a class from `HIDInput` and call
 
 ### Example: keyboard and mouse at the same time
 
-One `NimBLEHIDInput` connects to up to 3 BLE devices, e.g. a keyboard and a mouse. A single `CallbackOutput` receives the events of both; `e.type` tells them apart and `e.device` says which device sent them:
+On the ESP32, one `BLEHIDInput` connects to up to 3 BLE devices, e.g. a keyboard and a mouse (on the Pico W to one). A single `CallbackOutput` receives the events of both; `e.type` tells them apart and `e.device` says which device sent them:
 
 ```cpp
 #include "TinyHID.h"
@@ -105,4 +105,4 @@ void loop() { bridge.loop(); }
   int usb = bridge.addInput(usbIn);   // e.source == usb
   ```
 
-- To forward both instead of handling them, add an output such as `Esp32USBHIDOutput` or `NimBLEHIDOutput` in place of the callback: keyboard and mouse then appear there as one combined device.
+- To forward both instead of handling them, add an output such as `USBHIDOutput` or `BLEHIDOutput` in place of the callback: keyboard and mouse then appear there as one combined device.

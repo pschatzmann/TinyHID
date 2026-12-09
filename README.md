@@ -25,6 +25,20 @@ A __header-only C++ Arduino library__ that takes keyboards, mice, media remotes,
 
 Runs on ESP32 (incl. S2/S3/P4/C3/C6/H2), RP2040/RP2350 (incl. Pico W) and Linux: see [Platforms](docs/platforms.md) for which input and output classes each one supports.
 
+## Why another HID library
+
+There are good Arduino libraries for HID, but each covers one side of one connection: the Arduino `Keyboard`/`Mouse` libraries and ESP32 BLE Keyboard make the board a keyboard, USB Host Shield or PS2Keyboard read one. Each has its own data model (characters, key codes or raw reports) and usually supports one platform. Combining them, e.g. to turn a BLE keyboard into a USB keyboard, means writing the glue yourself: converting between the models, merging keys of several keyboards, and releasing keys when a device disconnects, so that nothing stays pressed.
+
+TinyHID is that glue, as a library:
+
+- __One event model for everything:__ every input produces the same keyboard, mouse, consumer and gamepad events, and every output accepts them. Any input works with any output, and new inputs or outputs work with all existing ones.
+- __Several devices at once:__ any number of inputs and outputs in one sketch, with routing. The state of all devices is merged correctly, and disconnects or link losses release the keys.
+- __Same code on every board:__ `BLEHIDInput`, `USBHIDOutput` etc. select the implementation for the board, so a sketch moves between ESP32, RP2040 and Linux with few or no changes.
+- __Between boards and PCs:__ events can be forwarded over a UART or TCP, so the input and the output do not need to be on the same board. `thid-bridge` makes a Linux PC part of the chain.
+- __Tested:__ the core runs on Linux, where the protocol handling is unit tested without hardware.
+
+If you only need one thing, e.g. a board that types text as a BLE keyboard, a library with a `print()`-style API like ESP32 BLE Keyboard is simpler. TinyHID is for connecting devices: reading, converting, combining and forwarding HID input.
+
 ## Example
 
 ```cpp
@@ -54,7 +68,7 @@ More in [examples](examples).
 ## Documentation
 
 - [Platforms and board settings](docs/platforms.md): supported inputs and outputs per platform, Arduino IDE board settings, Arduino ESP32 restrictions
-- [BLE input](docs/ble-input.md): using BLE keyboards, mice and remotes with `NimBLEHIDInput`
+- [BLE input](docs/ble-input.md): using BLE keyboards, mice and remotes with `BLEHIDInput` on the ESP32
 - [Routing and processing events](docs/events.md): `route()`, `CallbackOutput`, custom inputs and outputs
 - [Forwarding over a Stream](docs/stream.md): sending events between boards via Serial or TCP
 - [CH9350 modules](docs/ch9350.md): USB input and output via a CH9350 module
