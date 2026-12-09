@@ -1,0 +1,7 @@
+<map id="thid::PS2Input" name="thid::PS2Input">
+<area shape="rect" id="Node000001" title="Base of the PS/2 inputs: owns or uses a PS2Link and keeps the device connected." alt="" coords="71,106,182,134"/>
+<area shape="rect" id="Node000002" href="$classthid_1_1HIDInput.html" title="Source of HID events." alt="" coords="5,5,117,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="79,44,120,105,115,106,76,48"/>
+<area shape="rect" id="Node000003" href="$classthid_1_1PS2Link.html" title="Byte level connection to one PS/2 device (clock and data line)." alt="" coords="140,5,246,33"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="178,45,137,107,133,103,173,47"/>
+</map>

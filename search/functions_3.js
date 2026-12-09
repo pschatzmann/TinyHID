@@ -12,10 +12,11 @@ var searchData=
   ['descriptorusesreportids_9',['descriptorUsesReportIds',['../classthid_1_1LinuxUHIDPassthroughOutput.html#a31b05f836b6f45bb22ff3ce5041c12d7',1,'thid::LinuxUHIDPassthroughOutput']]],
   ['destroy_10',['destroy',['../classthid_1_1UHIDDevice.html#a81aeeab0b1dd005f298bed4221b2b29b',1,'thid::UHIDDevice']]],
   ['devicecount_11',['deviceCount',['../classthid_1_1LinuxMatchInput.html#a7f8cde7d330023ee1dcb817975d6dd7a',1,'thid::LinuxMatchInput']]],
-  ['devicekey_12',['deviceKey',['../structthid_1_1HIDEvent.html#ae607102f64871a9b3a0ecced19727067',1,'thid::HIDEvent']]],
-  ['disconnect_13',['disconnect',['../classthid_1_1TcpClientStream.html#a14dcfd088c74d456851d50eeb9c44927',1,'thid::TcpClientStream']]],
-  ['dispatch_14',['dispatch',['../classthid_1_1HIDBridge.html#a72bc3eaf106b2161212c6285f90264e3',1,'thid::HIDBridge']]],
-  ['dispatchqueued_15',['dispatchQueued',['../classthid_1_1HIDBridge.html#a5b9ff2683383b0953bceef7a8ba2e3eb',1,'thid::HIDBridge']]],
-  ['dropped_16',['dropped',['../classthid_1_1EventQueue.html#a9e8307eaac123d319d02ff2610eb920c',1,'thid::EventQueue']]],
-  ['droppedevents_17',['droppedEvents',['../classthid_1_1HIDBridge.html#a10dae7b1be9f8d3b6e4882f25e31c03c',1,'thid::HIDBridge']]]
+  ['deviceid_12',['deviceId',['../classthid_1_1PS2MouseInput.html#a3a2d9d3579616f223f8f066c5f9a0659',1,'thid::PS2MouseInput']]],
+  ['devicekey_13',['deviceKey',['../structthid_1_1HIDEvent.html#ae607102f64871a9b3a0ecced19727067',1,'thid::HIDEvent']]],
+  ['disconnect_14',['disconnect',['../classthid_1_1TcpClientStream.html#a14dcfd088c74d456851d50eeb9c44927',1,'thid::TcpClientStream']]],
+  ['dispatch_15',['dispatch',['../classthid_1_1HIDBridge.html#a72bc3eaf106b2161212c6285f90264e3',1,'thid::HIDBridge']]],
+  ['dispatchqueued_16',['dispatchQueued',['../classthid_1_1HIDBridge.html#a5b9ff2683383b0953bceef7a8ba2e3eb',1,'thid::HIDBridge']]],
+  ['dropped_17',['dropped',['../classthid_1_1EventQueue.html#a9e8307eaac123d319d02ff2610eb920c',1,'thid::EventQueue']]],
+  ['droppedevents_18',['droppedEvents',['../classthid_1_1HIDBridge.html#a10dae7b1be9f8d3b6e4882f25e31c03c',1,'thid::HIDBridge']]]
 ];

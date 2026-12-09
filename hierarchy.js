@@ -22,6 +22,10 @@ var hierarchy =
       [ "thid::LinuxHidrawInput", "classthid_1_1LinuxHidrawInput.html", null ],
       [ "thid::LinuxMatchInput", "classthid_1_1LinuxMatchInput.html", null ],
       [ "thid::NimBLEHIDInput", "classthid_1_1NimBLEHIDInput.html", null ],
+      [ "thid::PS2Input", "classthid_1_1PS2Input.html", [
+        [ "thid::PS2KeyboardInput", "classthid_1_1PS2KeyboardInput.html", null ],
+        [ "thid::PS2MouseInput", "classthid_1_1PS2MouseInput.html", null ]
+      ] ],
       [ "thid::PicoBTHIDInput", "classthid_1_1PicoBTHIDInput.html", null ],
       [ "thid::StreamInput", "classthid_1_1StreamInput.html", null ],
       [ "thid::TinyUSBHIDInput", "classthid_1_1TinyUSBHIDInput.html", null ]
@@ -77,6 +81,9 @@ var hierarchy =
         [ "thid::StreamPair< N >::End", "classthid_1_1StreamPair_1_1End.html", null ]
       ] ]
     ] ],
+    [ "thid::PS2KeyboardDecoder", "classthid_1_1PS2KeyboardDecoder.html", null ],
+    [ "thid::PS2Link", "classthid_1_1PS2Link.html", null ],
+    [ "thid::PS2MouseDecoder", "classthid_1_1PS2MouseDecoder.html", null ],
     [ "thid::RawData", "structthid_1_1RawData.html", null ],
     [ "thid::StreamPair&lt; N &gt;", "classthid_1_1StreamPair.html", null ],
     [ "thid::UHIDDevice", "classthid_1_1UHIDDevice.html", null ],

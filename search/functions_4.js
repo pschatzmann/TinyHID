@@ -11,5 +11,7 @@ var searchData=
   ['errors_8',['errors',['../classthid_1_1CH9350Input.html#a3fca9807599ba6195ddea7dd5ef350cd',1,'thid::CH9350Input::errors()'],['../classthid_1_1ch9350proto_1_1FrameParser.html#a7b2f4a68dc38ed9e842c34b43d13de3e',1,'thid::ch9350proto::FrameParser::errors()'],['../classthid_1_1FrameReader.html#ab74f659c94cbda23bf87a676f86d3b7f',1,'thid::FrameReader::errors()'],['../classthid_1_1StreamInput.html#ac14e7c5eb9eb5fe1f67f867455b5b243',1,'thid::StreamInput::errors()'],['../classthid_1_1StreamOutput.html#a0297154bb8e8d57e3cf184cfc72a5a4c',1,'thid::StreamOutput::errors()']]],
   ['esp32usbhidoutput_9',['Esp32USBHIDOutput',['../classthid_1_1Esp32USBHIDOutput.html#af5b126140d86a823ec865b2e56eb7d3f',1,'thid::Esp32USBHIDOutput']]],
   ['evdevdevices_10',['evdevDevices',['../classthid_1_1LinuxDeviceFinder.html#aa09012d51fe4012ec67dbe00ee48f5d4',1,'thid::LinuxDeviceFinder']]],
-  ['eventmask_11',['eventMask',['../namespacethid.html#ae1e6417250450c8d317eb90784e95253',1,'thid']]]
+  ['eventmask_11',['eventMask',['../namespacethid.html#ae1e6417250450c8d317eb90784e95253',1,'thid']]],
+  ['extendedconsumer_12',['extendedConsumer',['../namespacethid_1_1ps2.html#a9dce5e90ba43d0cdff1a8f73f3ac2501',1,'thid::ps2']]],
+  ['extendedusage_13',['extendedUsage',['../namespacethid_1_1ps2.html#a6e2b9424ffaa804036a532dfb51d4d24',1,'thid::ps2']]]
 ];

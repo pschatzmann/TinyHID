@@ -108,6 +108,8 @@ Namespaces</h2></td></tr>
 <tr class="memdesc:namespacethid_1_1hidusage"><td class="mdescLeft">&#160;</td><td class="mdescRight">HID usage pages and usages used by the parser. <br /></td></tr>
 <tr class="memitem:linuxkeys" id="r_linuxkeys"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethid_1_1linuxkeys.html">linuxkeys</a></td></tr>
 <tr class="memdesc:namespacethid_1_1linuxkeys"><td class="mdescLeft">&#160;</td><td class="mdescRight">Conversion between HID keyboard and consumer usages and Linux input key codes. <br /></td></tr>
+<tr class="memitem:ps2" id="r_ps2"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethid_1_1ps2.html">ps2</a></td></tr>
+<tr class="memdesc:namespacethid_1_1ps2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Commands, responses and LED bits of the PS/2 keyboard and mouse protocol. <br /></td></tr>
 <tr class="memitem:wire" id="r_wire"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacethid_1_1wire.html">wire</a></td></tr>
 <tr class="memdesc:namespacethid_1_1wire"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constants of the stream protocol. <br /></td></tr>
 </table><table class="memberdecls">
@@ -211,6 +213,18 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Receives the reports of up to THID_USB_HOST_INTERFACES HID interfaces. The device number of an event is the interface slot.  <a href="classthid_1_1TinyUSBHIDInput.html#details">More...</a><br /></td></tr>
 <tr class="memitem:TinyUSBHIDOutput" id="r_TinyUSBHIDOutput"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthid_1_1TinyUSBHIDOutput.html">TinyUSBHIDOutput</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The board appears to the PC as a USB keyboard/mouse/consumer/gamepad device. Select the descriptor parts with the constructor or <a class="el" href="classthid_1_1ReportOutput.html#aa769022cf7069e9f660c13803dae2138" title="Selects the parts of the composite descriptor (DescriptorPart bits); call before begin().">setParts()</a> before <a class="el" href="classthid_1_1TinyUSBHIDOutput.html#a8005ace0b5a7f83b91b252bf01677538" title="Starts the USB HID device.">begin()</a>.  <a href="classthid_1_1TinyUSBHIDOutput.html#details">More...</a><br /></td></tr>
+<tr class="memitem:PS2Input" id="r_PS2Input"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthid_1_1PS2Input.html">PS2Input</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base of the PS/2 inputs: owns or uses a <a class="el" href="classthid_1_1PS2Link.html" title="Byte level connection to one PS/2 device (clock and data line).">PS2Link</a> and keeps the device connected.  <a href="classthid_1_1PS2Input.html#details">More...</a><br /></td></tr>
+<tr class="memitem:PS2KeyboardInput" id="r_PS2KeyboardInput"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthid_1_1PS2KeyboardInput.html">PS2KeyboardInput</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a PS/2 keyboard (scan code set 2) and emits Keyboard and Consumer events.  <a href="classthid_1_1PS2KeyboardInput.html#details">More...</a><br /></td></tr>
+<tr class="memitem:PS2MouseInput" id="r_PS2MouseInput"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthid_1_1PS2MouseInput.html">PS2MouseInput</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a PS/2 mouse and emits Mouse events.  <a href="classthid_1_1PS2MouseInput.html#details">More...</a><br /></td></tr>
+<tr class="memitem:PS2Link" id="r_PS2Link"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthid_1_1PS2Link.html">PS2Link</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Byte level connection to one PS/2 device (clock and data line).  <a href="classthid_1_1PS2Link.html#details">More...</a><br /></td></tr>
+<tr class="memitem:PS2KeyboardDecoder" id="r_PS2KeyboardDecoder"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthid_1_1PS2KeyboardDecoder.html">PS2KeyboardDecoder</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Turns the scan codes (set 2) of a PS/2 keyboard into Keyboard and Consumer events.  <a href="classthid_1_1PS2KeyboardDecoder.html#details">More...</a><br /></td></tr>
+<tr class="memitem:PS2MouseDecoder" id="r_PS2MouseDecoder"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthid_1_1PS2MouseDecoder.html">PS2MouseDecoder</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Turns the movement packets of a PS/2 mouse into Mouse events.  <a href="classthid_1_1PS2MouseDecoder.html#details">More...</a><br /></td></tr>
 <tr class="memitem:FrameCodec" id="r_FrameCodec"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthid_1_1FrameCodec.html">FrameCodec</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serializes events to frames and back.  <a href="classthid_1_1FrameCodec.html#details">More...</a><br /></td></tr>
 <tr class="memitem:FrameReader" id="r_FrameReader"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthid_1_1FrameReader.html">FrameReader</a></td></tr>
@@ -285,6 +299,8 @@ Enumerations</h2></td></tr>
 , <a class="el" href="#a1017cfaff927701c264579676b5c598fa3931b1fab3efa49b52552ec8b6745e31">CH9350</a>
 , <a class="el" href="#a1017cfaff927701c264579676b5c598faedc9f0a5a5d57797bf68e37364743831">Linux</a>
 , <a class="el" href="#a1017cfaff927701c264579676b5c598fa615e6f9baca5553d44683a098d342b70">Virtual</a>
+, <br />
+&#160;&#160;<a class="el" href="#a1017cfaff927701c264579676b5c598fa0df194cb81602c4eb3f8eb4c8013f4fa">PS2</a>
 <br />
  }</td></tr>
 <tr class="memdesc:a1017cfaff927701c264579676b5c598f"><td class="mdescLeft">&#160;</td><td class="mdescRight">How a device is connected.  <a href="#a1017cfaff927701c264579676b5c598f">More...</a><br /></td></tr>
@@ -594,6 +610,7 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="a1017cfaff927701c264579676b5c598fa3931b1fab3efa49b52552ec8b6745e31" name="a1017cfaff927701c264579676b5c598fa3931b1fab3efa49b52552ec8b6745e31"></a>CH9350&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a1017cfaff927701c264579676b5c598faedc9f0a5a5d57797bf68e37364743831" name="a1017cfaff927701c264579676b5c598faedc9f0a5a5d57797bf68e37364743831"></a>Linux&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a1017cfaff927701c264579676b5c598fa615e6f9baca5553d44683a098d342b70" name="a1017cfaff927701c264579676b5c598fa615e6f9baca5553d44683a098d342b70"></a>Virtual&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a1017cfaff927701c264579676b5c598fa0df194cb81602c4eb3f8eb4c8013f4fa" name="a1017cfaff927701c264579676b5c598fa0df194cb81602c4eb3f8eb4c8013f4fa"></a>PS2&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
 <p class="definition">Definition at line <a class="el" href="HIDEvent_8h_source.html#l00046">46</a> of file <a class="el" href="HIDEvent_8h_source.html">HIDEvent.h</a>.</p>

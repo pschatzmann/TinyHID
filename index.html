@@ -98,13 +98,14 @@ $(function(){initNavTree('index.html','',''); });
 <div class="fragment"><div class="line">inputs (any number)                                   outputs (any number)</div>
 <div class="line">BLE / Bluetooth devices ─┐                        ┌─► BLE / Bluetooth HID device</div>
 <div class="line">USB keyboards, mice     ─┤                        ├─► USB HID device</div>
+<div class="line">PS/2 keyboards, mice    ─┤                        │</div>
 <div class="line">CH9350 module           ─┼─► HIDBridge (routing) ─┼─► CH9350 module (USB to a PC)</div>
 <div class="line">Stream (Serial, TCP)    ─┤                        ├─► Stream ──► other board / PC</div>
 <div class="line">Linux evdev / hidraw    ─┘                        └─► your callback, text, log ...</div>
 </div><!-- fragment --><ul>
 <li><b>Many to many:</b> every input is routed to every output by default; <span class="tt">route()</span> limits an input to selected outputs and event types</li>
 <li><b>Process:</b> handle the events in your own code with <span class="tt">CallbackOutput</span> (or your own <span class="tt">HIDOutput</span>), turn barcode scanner input into text lines, or log them</li>
-<li><b>Bridge:</b> events are normalized (keyboard, mouse, consumer, gamepad), so every input works with every output across <b>BLE</b>, <b>Bluetooth Classic</b>, <b>USB</b> and <b>CH9350 modules</b>. Keys from several keyboards are merged; disconnecting a device releases its keys. Raw passthrough (report descriptor + reports) is available as well</li>
+<li><b>Bridge:</b> events are normalized (keyboard, mouse, consumer, gamepad), so every input works with every output across <b>BLE</b>, <b>Bluetooth Classic</b>, <b>USB</b>, <b>PS/2</b> (input) and <b>CH9350 modules</b>. Keys from several keyboards are merged; disconnecting a device releases its keys. Raw passthrough (report descriptor + reports) is available as well</li>
 <li><b>Forward:</b> events travel over any Arduino <span class="tt"><a class="el" href="classStream.html" title="Byte input/output like Arduino&#39;s Stream.">Stream</a></span> (UART, WiFi TCP) between boards, or through a loopback on the same board; framing with COBS and CRC, link loss releases all keys</li>
 <li>Report descriptors of any device are parsed (keyboards incl. NKRO, mice with 8/12/16 bit axes, gamepads with hat switch, consumer controls)</li>
 <li>Runs and is tested on Linux with CMake; the <span class="tt">thid-bridge</span> command line tool makes a PC a bridge node (also as BLE keyboard/mouse)</li>
@@ -142,6 +143,7 @@ Documentation</h1>
 <li><a class="el" href="md_docs_2events.html">Routing and processing events</a>: <span class="tt">route()</span>, <span class="tt">CallbackOutput</span>, custom inputs and outputs</li>
 <li><a class="el" href="md_docs_2stream.html">Forwarding over a Stream</a>: sending events between boards via Serial or TCP</li>
 <li><a class="el" href="md_docs_2ch9350.html">CH9350 modules</a>: USB input and output via a CH9350 module</li>
+<li><a class="el" href="md_docs_2ps2.html">PS/2 keyboards and mice</a>: wiring, <span class="tt">PS2KeyboardInput</span>, <span class="tt">PS2MouseInput</span> and how the PS/2 port works</li>
 <li><a class="el" href="md_docs_2linux.html">Linux</a>: CMake build, tests and the <span class="tt">thid-bridge</span> command line tool</li>
 <li><a class="el" href="md_docs_2status.html">Status</a>: what has been tested on which hardware</li>
 <li><a href="https://pschatzmann.github.io/TinyHID/annotated.html">Class Documentation</a> Generated Doxygen Documentation</li>

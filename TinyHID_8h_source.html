@@ -112,19 +112,21 @@ $(function(){initNavTree('TinyHID_8h_source.html','',''); });
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="preprocessor">#include &quot;<a class="code" href="StreamOutput_8h.html">TinyHID/stream/StreamOutput.h</a>&quot;</span></div>
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor">#include &quot;<a class="code" href="CH9350Input_8h.html">TinyHID/ch9350/CH9350Input.h</a>&quot;</span></div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="preprocessor">#include &quot;<a class="code" href="CH9350Output_8h.html">TinyHID/ch9350/CH9350Output.h</a>&quot;</span></div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">#if THID_PLATFORM_LINUX</span></div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="preprocessor">#include &quot;<a class="code" href="LinuxDeviceFinder_8h.html">TinyHID/linux/LinuxDeviceFinder.h</a>&quot;</span></div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="preprocessor">#include &quot;<a class="code" href="LinuxEvdevInput_8h.html">TinyHID/linux/LinuxEvdevInput.h</a>&quot;</span></div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="preprocessor">#include &quot;<a class="code" href="LinuxHidrawInput_8h.html">TinyHID/linux/LinuxHidrawInput.h</a>&quot;</span></div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="preprocessor">#include &quot;<a class="code" href="LinuxUHIDOutput_8h.html">TinyHID/linux/LinuxUHIDOutput.h</a>&quot;</span></div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="preprocessor">#include &quot;<a class="code" href="LinuxUInputOutput_8h.html">TinyHID/linux/LinuxUInputOutput.h</a>&quot;</span></div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="preprocessor">#include &quot;<a class="code" href="PosixStreams_8h.html">TinyHID/linux/PosixStreams.h</a>&quot;</span></div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="preprocessor">#ifndef THID_NO_USING_NAMESPACE</span></div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="keyword">using namespace </span><a class="code hl_namespace" href="namespacethid.html">thid</a>;</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="preprocessor">#include &quot;<a class="code" href="PS2KeyboardInput_8h.html">TinyHID/ps2/PS2KeyboardInput.h</a>&quot;</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">#include &quot;<a class="code" href="PS2MouseInput_8h.html">TinyHID/ps2/PS2MouseInput.h</a>&quot;</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="preprocessor">#if THID_PLATFORM_LINUX</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="preprocessor">#include &quot;<a class="code" href="LinuxDeviceFinder_8h.html">TinyHID/linux/LinuxDeviceFinder.h</a>&quot;</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="preprocessor">#include &quot;<a class="code" href="LinuxEvdevInput_8h.html">TinyHID/linux/LinuxEvdevInput.h</a>&quot;</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="preprocessor">#include &quot;<a class="code" href="LinuxHidrawInput_8h.html">TinyHID/linux/LinuxHidrawInput.h</a>&quot;</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="preprocessor">#include &quot;<a class="code" href="LinuxUHIDOutput_8h.html">TinyHID/linux/LinuxUHIDOutput.h</a>&quot;</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="preprocessor">#include &quot;<a class="code" href="LinuxUInputOutput_8h.html">TinyHID/linux/LinuxUInputOutput.h</a>&quot;</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="preprocessor">#include &quot;<a class="code" href="PosixStreams_8h.html">TinyHID/linux/PosixStreams.h</a>&quot;</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="preprocessor">#ifndef THID_NO_USING_NAMESPACE</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="keyword">using namespace </span><a class="code hl_namespace" href="namespacethid.html">thid</a>;</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="preprocessor">#endif</span></div>
 <div class="ttc" id="aCH9350Input_8h_html"><div class="ttname"><a href="CH9350Input_8h.html">CH9350Input.h</a></div><div class="ttdoc">USB keyboards, mice and barcode scanners via a CH9350L module in lower computer mode.</div></div>
 <div class="ttc" id="aCH9350Output_8h_html"><div class="ttname"><a href="CH9350Output_8h.html">CH9350Output.h</a></div><div class="ttdoc">Sends keyboard and mouse events to a PC through a CH9350L in upper computer mode.</div></div>
 <div class="ttc" id="aCallbackOutput_8h_html"><div class="ttname"><a href="CallbackOutput_8h.html">CallbackOutput.h</a></div><div class="ttdoc">Output that passes every event to a callback function.</div></div>
@@ -144,6 +146,8 @@ $(function(){initNavTree('TinyHID_8h_source.html','',''); });
 <div class="ttc" id="aLinuxUInputOutput_8h_html"><div class="ttname"><a href="LinuxUInputOutput_8h.html">LinuxUInputOutput.h</a></div><div class="ttdoc">Creates virtual Linux input devices (/dev/uinput) from the events.</div></div>
 <div class="ttc" id="aLogger_8h_html"><div class="ttname"><a href="Logger_8h.html">Logger.h</a></div><div class="ttdoc">Printf-style logging through the global THID_LOGGER object.</div></div>
 <div class="ttc" id="aLoopbackStream_8h_html"><div class="ttname"><a href="LoopbackStream_8h.html">LoopbackStream.h</a></div><div class="ttdoc">In-memory Stream: what is written can be read back (same device forwarding, tests).</div></div>
+<div class="ttc" id="aPS2KeyboardInput_8h_html"><div class="ttname"><a href="PS2KeyboardInput_8h.html">PS2KeyboardInput.h</a></div><div class="ttdoc">PS/2 keyboard as input: keys, modifiers and multimedia keys.</div></div>
+<div class="ttc" id="aPS2MouseInput_8h_html"><div class="ttname"><a href="PS2MouseInput_8h.html">PS2MouseInput.h</a></div><div class="ttdoc">PS/2 mouse as input: movement, wheel and up to 5 buttons.</div></div>
 <div class="ttc" id="aPosixStreams_8h_html"><div class="ttname"><a href="PosixStreams_8h.html">PosixStreams.h</a></div><div class="ttdoc">Arduino Streams on Linux file descriptors: serial ports, TCP client/server, stdin/stdout.</div></div>
 <div class="ttc" id="aPrintOutput_8h_html"><div class="ttname"><a href="PrintOutput_8h.html">PrintOutput.h</a></div><div class="ttdoc">Output that prints every event in readable form (debugging).</div></div>
 <div class="ttc" id="aReportOutput_8h_html"><div class="ttname"><a href="ReportOutput_8h.html">ReportOutput.h</a></div><div class="ttdoc">Base class for outputs that act as an HID device with the composite descriptor (USB device,...</div></div>

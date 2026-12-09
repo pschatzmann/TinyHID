@@ -1,7 +1,5 @@
 var searchData=
 [
-  ['y_0',['Y',['../namespacethid_1_1hidusage.html#abf7f58c7f225ff36b79f2f48aa1a5b8b',1,'thid::hidusage']]],
-  ['y_1',['y',['../structthid_1_1MouseData.html#ae3b4b791e4f5c3a530d96b382a3ea80d',1,'thid::MouseData']]],
-  ['yield_2',['yield',['../ArduinoShim_8h.html#a58c8b2ad0ea491a6642e5e1cbd358c89',1,'ArduinoShim.h']]],
-  ['your_20own_20code_3',['Processing events in your own code',['../md_docs_2events.html#processing-events-in-your-own-code',1,'']]]
+  ['x_0',['X',['../namespacethid_1_1hidusage.html#a1cc79eb6d4df921d9fec3e6500ef8048',1,'thid::hidusage']]],
+  ['x_1',['x',['../structthid_1_1MouseData.html#a55272c04749cbf3f3e2d4e17d3d0155d',1,'thid::MouseData']]]
 ];

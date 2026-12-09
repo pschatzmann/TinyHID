@@ -1,0 +1,5 @@
+<map id="src/TinyHID/ps2/PS2KeyboardInput.h" name="src/TinyHID/ps2/PS2KeyboardInput.h">
+<area shape="rect" id="Node000001" title="PS/2 keyboard as input: keys, modifiers and multimedia keys." alt="" coords="5,5,218,50"/>
+<area shape="rect" id="Node000002" href="$TinyHID_8h.html" title="Header&#45;only HID bridge: keyboard, mouse, consumer and gamepad events from BLE, Bluetooth Classic,..." alt="" coords="57,98,166,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,64,114,98,109,96,110,68"/>
+</map>

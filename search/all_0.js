@@ -1,29 +1,4 @@
 var searchData=
 [
-  ['a_0',['a',['../classthid_1_1StreamPair.html#adbb2344ca46f27961138af69a21be1d4',1,'thid::StreamPair']]],
-  ['a_20stream_1',['Forwarding over a Stream',['../md_docs_2stream.html',1,'']]],
-  ['absmouse_2',['absMouse',['../namespacethid_1_1descriptors.html#a68c29cbe2fc56efebace0ad2334b376f',1,'thid::descriptors::absMouse'],['../namespacethid_1_1reports.html#a52e56730efc04069a92ca90c63441a81',1,'thid::reports::absMouse()']]],
-  ['absmousereportsize_3',['AbsMouseReportSize',['../namespacethid.html#afbce4c7778ef035d4cda6f5a49ed9e4cabf87edb4b5d327806c1465ff6c742092',1,'thid']]],
-  ['absolute_4',['absolute',['../structthid_1_1MouseData.html#afcc05da026911c625a55e96a5a8219d0',1,'thid::MouseData']]],
-  ['acpan_5',['ACPan',['../namespacethid_1_1hidusage.html#a015327aac860f131c62d8ce7127139cb',1,'thid::hidusage']]],
-  ['add_6',['add',['../classthid_1_1ch9350proto_1_1FrameParser.html#a0c8ea4282c368c274a120728ac11a494',1,'thid::ch9350proto::FrameParser::add()'],['../classthid_1_1FrameReader.html#a5a8f557bd358fa2058c0dcfa57bfec05',1,'thid::FrameReader::add()']]],
-  ['addinput_7',['addInput',['../classthid_1_1HIDBridge.html#a800bef2aca8186ea5337ffca8fcd5b94',1,'thid::HIDBridge']]],
-  ['addoutput_8',['addOutput',['../classthid_1_1HIDBridge.html#a4a45e43fc2371e2a854a984809ca58fe',1,'thid::HIDBridge']]],
-  ['and_20board_20settings_9',['Platforms and Board Settings',['../md_docs_2platforms.html',1,'']]],
-  ['and_20mouse_20at_20the_20same_20time_10',['Example: keyboard and mouse at the same time',['../md_docs_2events.html#example-keyboard-and-mouse-at-the-same-time',1,'']]],
-  ['and_20outputs_11',['Supported inputs and outputs',['../md_docs_2platforms.html#supported-inputs-and-outputs',1,'']]],
-  ['and_20processing_20events_12',['Routing and Processing Events',['../md_docs_2events.html',1,'']]],
-  ['and_20tinyusb_13',['Pico W: BTstack and TinyUSB',['../md_docs_2platforms.html#pico-w-btstack-and-tinyusb',1,'']]],
-  ['anypressed_14',['anyPressed',['../classthid_1_1InputState.html#aeffdf17a26efff2ea580cb01f513a8a0',1,'thid::InputState']]],
-  ['ap_15',['ap',['../classPrint.html#a1d039ca08c63d3d806ef1047997bcf86',1,'Print']]],
-  ['appkind_16',['AppKind',['../classthid_1_1HIDReportParser.html#a20ff5767ee30fc055cf1dfbe4947fe2c',1,'thid::HIDReportParser']]],
-  ['apply_17',['apply',['../classthid_1_1InputState.html#a5096f860708157c3101ce2f670dc1911',1,'thid::InputState']]],
-  ['arduino_18',['Installation in Arduino',['../index.html#installation-in-arduino',1,'']]],
-  ['arduino_20esp32_19',['Arduino ESP32',['../md_docs_2platforms.html#arduino-esp32',1,'']]],
-  ['arduinoshim_2eh_20',['ArduinoShim.h',['../ArduinoShim_8h.html',1,'']]],
-  ['at_20the_20same_20time_21',['Example: keyboard and mouse at the same time',['../md_docs_2events.html#example-keyboard-and-mouse-at-the-same-time',1,'']]],
-  ['auto_22',['Auto',['../classthid_1_1CH9350Input.html#a810b90f6a4865bd2fd65be18348a1367a06b9281e396db002010bde1de57262eb',1,'thid::CH9350Input']]],
-  ['available_23',['available',['../classStream.html#a9c98a763395005c08ce95afb2f06c7b1',1,'Stream::available()'],['../classStdioSerial.html#a7670dbf036e9d35fe1a88fb37acfffb0',1,'StdioSerial::available()'],['../classthid_1_1FdStream.html#a11ddd95469f784799c2cbc56e705fe5d',1,'thid::FdStream::available()'],['../classthid_1_1TcpClientStream.html#a89e3b36cf4fdb8ed580173089d700d5d',1,'thid::TcpClientStream::available()'],['../classthid_1_1TcpServerStream.html#a738b259ad8530d51668e55a209eea6c1',1,'thid::TcpServerStream::available()'],['../classthid_1_1LoopbackStream.html#aa70672a3da7bbb8973641496f17df109',1,'thid::LoopbackStream::available()'],['../classthid_1_1StreamPair_1_1End.html#a2406ac07d722686d19522c168a564500',1,'thid::StreamPair::End::available()']]],
-  ['availableforwrite_24',['availableForWrite',['../classPrint.html#ae278602698f895c25820f18da4e765be',1,'Print::availableForWrite()'],['../classthid_1_1FdStream.html#a7f2ad548a3d26d511b49a1b0b8ee7928',1,'thid::FdStream::availableForWrite()'],['../classthid_1_1LoopbackStream.html#a48d69e701d776139dcba4aca922689d6',1,'thid::LoopbackStream::availableForWrite()'],['../classthid_1_1StreamPair_1_1End.html#a26deea14a68828a9c9434247eff12bf3',1,'thid::StreamPair::End::availableForWrite()']]],
-  ['axes_25',['axes',['../structthid_1_1GamepadData.html#a926e785e4638293e57acc387b06f00a2',1,'thid::GamepadData']]]
+  ['2_20keyboards_20and_20mice_0',['PS/2 Keyboards and Mice',['../md_docs_2ps2.html',1,'']]]
 ];

@@ -53,7 +53,8 @@ var HIDEvent_8h =
       [ "thid::Transport::Stream", "namespacethid.html#a1017cfaff927701c264579676b5c598faeae835e83c0494a376229f254f7d3392", null ],
       [ "thid::Transport::CH9350", "namespacethid.html#a1017cfaff927701c264579676b5c598fa3931b1fab3efa49b52552ec8b6745e31", null ],
       [ "thid::Transport::Linux", "namespacethid.html#a1017cfaff927701c264579676b5c598faedc9f0a5a5d57797bf68e37364743831", null ],
-      [ "thid::Transport::Virtual", "namespacethid.html#a1017cfaff927701c264579676b5c598fa615e6f9baca5553d44683a098d342b70", null ]
+      [ "thid::Transport::Virtual", "namespacethid.html#a1017cfaff927701c264579676b5c598fa615e6f9baca5553d44683a098d342b70", null ],
+      [ "thid::Transport::PS2", "namespacethid.html#a1017cfaff927701c264579676b5c598fa0df194cb81602c4eb3f8eb4c8013f4fa", null ]
     ] ],
     [ "thid::eventMask", "namespacethid.html#ae1e6417250450c8d317eb90784e95253", null ],
     [ "thid::toString", "namespacethid.html#ab097541df01f2e23b251012014c23f1f", null ],

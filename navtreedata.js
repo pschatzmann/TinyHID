@@ -46,6 +46,16 @@ var NAVTREE =
       [ "Pico W: BTstack and TinyUSB", "md_docs_2platforms.html#pico-w-btstack-and-tinyusb", null ],
       [ "Arduino ESP32", "md_docs_2platforms.html#arduino-esp32", null ]
     ] ],
+    [ "PS/2 Keyboards and Mice", "md_docs_2ps2.html", [
+      [ "Wiring", "md_docs_2ps2.html#wiring", null ],
+      [ "Keyboard", "md_docs_2ps2.html#keyboard", null ],
+      [ "Mouse", "md_docs_2ps2.html#mouse", null ],
+      [ "Connecting and disconnecting", "md_docs_2ps2.html#connecting-and-disconnecting", null ],
+      [ "Using your own link", "md_docs_2ps2.html#using-your-own-link", null ],
+      [ "How PS2Port works", "md_docs_2ps2.html#how-ps2port-works", null ],
+      [ "Settings", "md_docs_2ps2.html#settings", null ],
+      [ "Status", "md_docs_2ps2.html#status", null ]
+    ] ],
     [ "Status", "md_docs_2status.html", null ],
     [ "Forwarding over a Stream", "md_docs_2stream.html", null ],
     [ "Namespaces", "namespaces.html", [
@@ -85,11 +95,12 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "ArduinoShim_8h.html",
-"classthid_1_1Esp32USBHIDInput.html#ae9bf3fb074fe0dd901d263cfe34278e6",
-"classthid_1_1IdfBTHIDOutput.html",
-"classthid_1_1Logger.html#a83e48652761d20b31b278b823dc8e2fd",
-"classthid_1_1TcpServerStream.html#a2d649499420cddd1d7d2d9f0536c1bea",
-"namespacethid.html#adc5dd72a64ac92fba7844772116707dfad4ce13701938e92d2fc214b29a0e3f64"
+"classthid_1_1CallbackOutput.html#a96df149ddac2468c395b79f9300a02d2",
+"classthid_1_1IdfBTHIDInput.html#a5385db20e832ef9d3e941fff641458a8",
+"classthid_1_1Logger.html#a13c5cac69106709ebd49a5038f7e8883",
+"classthid_1_1PrintOutput.html#af892f204fdc094130df232f884581ee3",
+"functions_func_i.html",
+"namespacethid_1_1reports.html#abf3b46c4b2f9deb711c7d4042b921b67"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

@@ -1,0 +1,9 @@
+<map id="thid::PS2KeyboardInput" name="thid::PS2KeyboardInput">
+<area shape="rect" id="Node000001" title="Reads a PS/2 keyboard (scan code set 2) and emits Keyboard and Consumer events." alt="" coords="40,183,212,211"/>
+<area shape="rect" id="Node000002" href="$classthid_1_1PS2Input.html" title="Base of the PS/2 inputs: owns or uses a PS2Link and keeps the device connected." alt="" coords="71,106,182,134"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="128,147,129,184,124,182,124,151"/>
+<area shape="rect" id="Node000003" href="$classthid_1_1HIDInput.html" title="Source of HID events." alt="" coords="5,5,117,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="79,43,120,105,115,106,77,48"/>
+<area shape="rect" id="Node000004" href="$classthid_1_1PS2Link.html" title="Byte level connection to one PS/2 device (clock and data line)." alt="" coords="140,5,246,33"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="178,44,137,107,133,104,174,48"/>
+</map>

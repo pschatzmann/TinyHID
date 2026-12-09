@@ -1,30 +1,4 @@
 var searchData=
 [
-  ['kallevents_0',['kAllEvents',['../namespacethid.html#afbf7621a6badd49d7aed92a33d5cf7eb',1,'thid']]],
-  ['kdescriptorchunk_1',['kDescriptorChunk',['../namespacethid.html#a5f90a1dca6292c9a0bf7f41bb98b270f',1,'thid']]],
-  ['key_2',['key',['../structthid_1_1linuxkeys_1_1ConsumerKey.html#a9014d31df555d3bbeff03b4c3d255ea1',1,'thid::linuxkeys::ConsumerKey']]],
-  ['keyboard_3',['Keyboard',['../classthid_1_1HIDReportParser.html#a20ff5767ee30fc055cf1dfbe4947fe2ca6ce4d85a628a88bbdb3ac24a8e5a9c2e',1,'thid::HIDReportParser::Keyboard'],['../namespacethid_1_1hidusage.html#af0365a89529faaf2b95ca581f7e83500',1,'thid::hidusage::Keyboard'],['../namespacethid.html#a5b7c769d63333b3763a814c4f535347ca6ce4d85a628a88bbdb3ac24a8e5a9c2e',1,'thid::Keyboard']]],
-  ['keyboard_4',['keyboard',['../structthid_1_1HIDEvent.html#a225210b84672e90fdda00da407ed1e65',1,'thid::HIDEvent::keyboard'],['../classthid_1_1InputState.html#a169744833ca3200e54fd83f8164580ec',1,'thid::InputState::keyboard()'],['../namespacethid_1_1descriptors.html#a3c3067f1a25e1b5e2dedc98ce9cfaea7',1,'thid::descriptors::keyboard'],['../namespacethid_1_1reports.html#accbca8a5c0cb7ca7808389e30def5464',1,'thid::reports::keyboard()']]],
-  ['keyboard_20and_20mouse_20at_20the_20same_20time_5',['Example: keyboard and mouse at the same time',['../md_docs_2events.html#example-keyboard-and-mouse-at-the-same-time',1,'']]],
-  ['keyboarddata_6',['KeyboardData',['../structthid_1_1KeyboardData.html',1,'thid']]],
-  ['keyboardleds_7',['keyboardLeds',['../classthid_1_1CH9350Output.html#af4bfa9e8299b291229652d8907db9853',1,'thid::CH9350Output::keyboardLeds()'],['../classthid_1_1LinuxBLEHIDOutput.html#a7ed7405770debb8c4bad589004e9fd97',1,'thid::LinuxBLEHIDOutput::keyboardLeds()']]],
-  ['keyboardreportsize_8',['KeyboardReportSize',['../namespacethid.html#afbce4c7778ef035d4cda6f5a49ed9e4ca967357f685d61fbb4c8882dfc7b09a51',1,'thid']]],
-  ['keyboardtextsink_9',['KeyboardTextSink',['../classthid_1_1KeyboardTextSink.html',1,'thid::KeyboardTextSink'],['../classthid_1_1KeyboardTextSink.html#ae0f635bf7c9629adc0b846463c3928c7',1,'thid::KeyboardTextSink::KeyboardTextSink()']]],
-  ['keyboardtextsink_2eh_10',['KeyboardTextSink.h',['../KeyboardTextSink_8h.html',1,'']]],
-  ['keyfromconsumer_11',['keyFromConsumer',['../namespacethid_1_1linuxkeys.html#a0fc211321bb122e59b071295e21aa6ae',1,'thid::linuxkeys']]],
-  ['keyfromhid_12',['keyFromHid',['../namespacethid_1_1linuxkeys.html#aa2a15c3c82d5b88c6cf25de3f4ee8ea5',1,'thid::linuxkeys']]],
-  ['keymodifier_13',['KeyModifier',['../namespacethid.html#a72001b0f541d7210c08d0fde12049c9f',1,'thid']]],
-  ['keypad_14',['Keypad',['../namespacethid_1_1hidusage.html#a1c7d95847fb92194d28ebe2af40a207e',1,'thid::hidusage']]],
-  ['keys_15',['keys',['../structthid_1_1KeyboardData.html#a7bddada3ef395fa1888029cf15a067b7',1,'thid::KeyboardData']]],
-  ['keyvalue_16',['KeyValue',['../classthid_1_1CH9350Output.html#a4557913fe3e42b45eda65856c1cf11cbacb89e84207636fa99103a0873bf81d9a',1,'thid::CH9350Output']]],
-  ['khatcentered_17',['kHatCentered',['../namespacethid.html#a4c5a655bc93e20f4ea35feebaa3ccde3',1,'thid']]],
-  ['kind_18',['Kind',['../classthid_1_1LinuxMatchInput.html#af486b20b9482d6fd8b39773962866fb3',1,'thid::LinuxMatchInput']]],
-  ['kindconsumer_19',['KindConsumer',['../namespacethid.html#ab02b7c4080a488f32adc081e3a46bb21a32e69400dda654f893c6c16281301b0f',1,'thid']]],
-  ['kindgamepad_20',['KindGamepad',['../namespacethid.html#ab02b7c4080a488f32adc081e3a46bb21aa313238b84f0b52f5ab3e9ce1b77ecbe',1,'thid']]],
-  ['kindkeyboard_21',['KindKeyboard',['../namespacethid.html#ab02b7c4080a488f32adc081e3a46bb21a0237048b18c8de0f51da3c034861ff62',1,'thid']]],
-  ['kindmouse_22',['KindMouse',['../namespacethid.html#ab02b7c4080a488f32adc081e3a46bb21a3e1d60b5ba9c007e8cb5d1d6fdb85084',1,'thid']]],
-  ['kinds_23',['kinds',['../structthid_1_1DeviceData.html#a1b6ca3e3295d38e8310ff470ec0d435f',1,'thid::DeviceData::kinds'],['../structthid_1_1LinuxDeviceInfo.html#a24fc91ca151a2f6731bb07b5df542886',1,'thid::LinuxDeviceInfo::kinds'],['../classthid_1_1HIDReportParser.html#a9a331ef69f9dfb75aa861a35b218d825',1,'thid::HIDReportParser::kinds()'],['../classthid_1_1LinuxEvdevInput.html#a46a102c4d61539d976328600a770cfbe',1,'thid::LinuxEvdevInput::kinds()']]],
-  ['kmaxreportdescriptorsize_24',['kMaxReportDescriptorSize',['../namespacethid.html#a6fb1e733b51a2d36520405b6258d522e',1,'thid']]],
-  ['knormalizedevents_25',['kNormalizedEvents',['../namespacethid.html#a9e4348653928440d8f9062bd4c255bf9',1,'thid']]],
-  ['krawevents_26',['kRawEvents',['../namespacethid.html#a38d86d421573a6d27d7a6735ab76c276',1,'thid']]]
+  ['joystick_0',['Joystick',['../namespacethid_1_1hidusage.html#ad87121feaa295a674ab97638f81fbd4c',1,'thid::hidusage']]]
 ];

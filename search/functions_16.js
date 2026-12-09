@@ -10,7 +10,8 @@ var searchData=
   ['_7elockguard_7',['~LockGuard',['../classthid_1_1LockGuard.html#ad7a562220b52ba0743d68e3c21f7e556',1,'thid::LockGuard']]],
   ['_7eposixserialstream_8',['~PosixSerialStream',['../classthid_1_1PosixSerialStream.html#a676884939617347ed8a13c6b310236a0',1,'thid::PosixSerialStream']]],
   ['_7eprint_9',['~Print',['../classPrint.html#abdb2a50751e07e995dc5fb64ef983de4',1,'Print']]],
-  ['_7etcpclientstream_10',['~TcpClientStream',['../classthid_1_1TcpClientStream.html#a218183aaaa6edbb2228d4556777a2d90',1,'thid::TcpClientStream']]],
-  ['_7etcpserverstream_11',['~TcpServerStream',['../classthid_1_1TcpServerStream.html#ad15dfc11fed4f47a022a8a2e5b343eb0',1,'thid::TcpServerStream']]],
-  ['_7euhiddevice_12',['~UHIDDevice',['../classthid_1_1UHIDDevice.html#a9342e717bf8c84b2a9feafa17bafd1f8',1,'thid::UHIDDevice']]]
+  ['_7eps2link_10',['~PS2Link',['../classthid_1_1PS2Link.html#a685237f7d9bd73e7a3311a97ef444e8a',1,'thid::PS2Link']]],
+  ['_7etcpclientstream_11',['~TcpClientStream',['../classthid_1_1TcpClientStream.html#a218183aaaa6edbb2228d4556777a2d90',1,'thid::TcpClientStream']]],
+  ['_7etcpserverstream_12',['~TcpServerStream',['../classthid_1_1TcpServerStream.html#ad15dfc11fed4f47a022a8a2e5b343eb0',1,'thid::TcpServerStream']]],
+  ['_7euhiddevice_13',['~UHIDDevice',['../classthid_1_1UHIDDevice.html#a9342e717bf8c84b2a9feafa17bafd1f8',1,'thid::UHIDDevice']]]
 ];

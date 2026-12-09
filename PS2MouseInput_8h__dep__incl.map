@@ -1,0 +1,5 @@
+<map id="src/TinyHID/ps2/PS2MouseInput.h" name="src/TinyHID/ps2/PS2MouseInput.h">
+<area shape="rect" id="Node000001" title="PS/2 mouse as input: movement, wheel and up to 5 buttons." alt="" coords="5,5,200,50"/>
+<area shape="rect" id="Node000002" href="$TinyHID_8h.html" title="Header&#45;only HID bridge: keyboard, mouse, consumer and gamepad events from BLE, Bluetooth Classic,..." alt="" coords="48,98,157,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="104,64,105,98,100,96,101,68"/>
+</map>

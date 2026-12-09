@@ -4,6 +4,7 @@ var dir_c43556580af64011e67492f1ca0b8f9b =
     [ "core", "dir_ede991f7e09b5c412de10b810f3abbc3.html", "dir_ede991f7e09b5c412de10b810f3abbc3" ],
     [ "linux", "dir_3591cb692970384a5429fc57634a829d.html", "dir_3591cb692970384a5429fc57634a829d" ],
     [ "ports", "dir_a4727a15a8c3971209984e331ee589a5.html", "dir_a4727a15a8c3971209984e331ee589a5" ],
+    [ "ps2", "dir_3bee02ae4e30f04a7703eaf1b953d431.html", "dir_3bee02ae4e30f04a7703eaf1b953d431" ],
     [ "stream", "dir_cd212bf5f0be2a00025dd048250b2162.html", "dir_cd212bf5f0be2a00025dd048250b2162" ],
     [ "TinyHIDConfig.h", "TinyHIDConfig_8h.html", "TinyHIDConfig_8h" ]
 ];

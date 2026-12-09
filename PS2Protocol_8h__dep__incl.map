@@ -1,0 +1,14 @@
+<map id="src/TinyHID/ps2/PS2Protocol.h" name="src/TinyHID/ps2/PS2Protocol.h">
+<area shape="rect" id="Node000001" title="PS/2 keyboard and mouse protocol: commands, scan code set 2 and the decoders." alt="" coords="225,5,441,33"/>
+<area shape="rect" id="Node000002" href="$PS2Input_8h.html" title="Common part of PS2KeyboardInput and PS2MouseInput: commands, connect and disconnect." alt="" coords="127,81,323,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="299,44,246,83,242,78,303,40"/>
+<area shape="rect" id="Node000006" href="$PS2Port_8h.html" title="Host side of the PS/2 bit protocol on two GPIOs (clock and data), interrupt driven." alt="" coords="348,81,537,109"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="365,39,425,80,420,81,365,45"/>
+<area shape="rect" id="Node000003" href="$PS2KeyboardInput_8h.html" title="PS/2 keyboard as input: keys, modifiers and multimedia keys." alt="" coords="5,157,218,201"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="192,120,143,158,140,154,196,116"/>
+<area shape="rect" id="Node000005" href="$PS2MouseInput_8h.html" title="PS/2 mouse as input: movement, wheel and up to 5 buttons." alt="" coords="242,157,437,201"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="256,115,312,156,306,156,255,121"/>
+<area shape="rect" id="Node000004" href="$TinyHID_8h.html" title="Header&#45;only HID bridge: keyboard, mouse, consumer and gamepad events from BLE, Bluetooth Classic,..." alt="" coords="171,249,279,277"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="154,208,209,248,204,249,153,213"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="300,210,244,251,242,246,294,211"/>
+</map>

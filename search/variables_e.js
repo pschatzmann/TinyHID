@@ -9,5 +9,8 @@ var searchData=
   ['pid_6',['pid',['../structthid_1_1DeviceData.html#aa336339419f7b8fab683f3539661d952',1,'thid::DeviceData']]],
   ['pointer_7',['Pointer',['../namespacethid_1_1hidusage.html#a7372d325ce68415388b6950abb0d8508',1,'thid::hidusage']]],
   ['pos_5f_8',['pos_',['../classthid_1_1FdStream.html#ace3fcf94f65737aca62bc01a4fb63bc4',1,'thid::FdStream']]],
-  ['product_9',['product',['../structthid_1_1LinuxDeviceInfo.html#a68f3055164643c1ceb9c07394ff380a0',1,'thid::LinuxDeviceInfo']]]
+  ['prefixbreak_9',['PrefixBreak',['../namespacethid_1_1ps2.html#a48639826b1a33c158524ee30ed2b1eff',1,'thid::ps2']]],
+  ['prefixextended_10',['PrefixExtended',['../namespacethid_1_1ps2.html#ab5f6c9bd89f00f82435e08c8179dcf62',1,'thid::ps2']]],
+  ['prefixpause_11',['PrefixPause',['../namespacethid_1_1ps2.html#a0550c87a4e4d5cd80cf19e3658350203',1,'thid::ps2']]],
+  ['product_12',['product',['../structthid_1_1LinuxDeviceInfo.html#a68f3055164643c1ceb9c07394ff380a0',1,'thid::LinuxDeviceInfo']]]
 ];
