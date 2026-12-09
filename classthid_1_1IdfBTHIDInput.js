@@ -1,6 +1,6 @@
 var classthid_1_1IdfBTHIDInput =
 [
-    [ "IdfBTHIDInput", "classthid_1_1IdfBTHIDInput.html#a1581cf618942af2494dca5dfef99851c", null ],
+    [ "IdfBTHIDInput", "classthid_1_1IdfBTHIDInput.html#af42eb54417bf3ac01939745405499d37", null ],
     [ "begin", "classthid_1_1IdfBTHIDInput.html#a6ca74e34b4ce44b534b9e63ded69adc4", null ],
     [ "instance", "classthid_1_1IdfBTHIDInput.html#a126a5f8fff38cd335311ae515fdba316", null ],
     [ "isConnected", "classthid_1_1IdfBTHIDInput.html#a5385db20e832ef9d3e941fff641458a8", null ],

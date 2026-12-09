@@ -7,6 +7,10 @@ var annotated_dup =
       [ "linuxkeys", "namespacethid_1_1linuxkeys.html", [
         [ "ConsumerKey", "structthid_1_1linuxkeys_1_1ConsumerKey.html", "structthid_1_1linuxkeys_1_1ConsumerKey" ]
       ] ],
+      [ "BLEHIDInput", "structthid_1_1BLEHIDInput.html", "structthid_1_1BLEHIDInput" ],
+      [ "BLEHIDOutput", "structthid_1_1BLEHIDOutput.html", "structthid_1_1BLEHIDOutput" ],
+      [ "BTHIDInput", "structthid_1_1BTHIDInput.html", "structthid_1_1BTHIDInput" ],
+      [ "BTHIDOutput", "structthid_1_1BTHIDOutput.html", "structthid_1_1BTHIDOutput" ],
       [ "CH9350Input", "classthid_1_1CH9350Input.html", "classthid_1_1CH9350Input" ],
       [ "CH9350Output", "classthid_1_1CH9350Output.html", "classthid_1_1CH9350Output" ],
       [ "CallbackOutput", "classthid_1_1CallbackOutput.html", "classthid_1_1CallbackOutput" ],
@@ -31,6 +35,7 @@ var annotated_dup =
       [ "Logger", "classthid_1_1Logger.html", "classthid_1_1Logger" ],
       [ "PrintOutput", "classthid_1_1PrintOutput.html", "classthid_1_1PrintOutput" ],
       [ "ReportOutput", "classthid_1_1ReportOutput.html", "classthid_1_1ReportOutput" ],
+      [ "DependentFalse", "structthid_1_1DependentFalse.html", "structthid_1_1DependentFalse" ],
       [ "LinuxBLEHIDOutput", "classthid_1_1LinuxBLEHIDOutput.html", "classthid_1_1LinuxBLEHIDOutput" ],
       [ "LinuxDeviceInfo", "structthid_1_1LinuxDeviceInfo.html", "structthid_1_1LinuxDeviceInfo" ],
       [ "LinuxDeviceFinder", "classthid_1_1LinuxDeviceFinder.html", "classthid_1_1LinuxDeviceFinder" ],
@@ -52,8 +57,12 @@ var annotated_dup =
       [ "IdfBTHIDOutput", "classthid_1_1IdfBTHIDOutput.html", "classthid_1_1IdfBTHIDOutput" ],
       [ "NimBLEHIDInput", "classthid_1_1NimBLEHIDInput.html", "classthid_1_1NimBLEHIDInput" ],
       [ "NimBLEHIDOutput", "classthid_1_1NimBLEHIDOutput.html", "classthid_1_1NimBLEHIDOutput" ],
+      [ "PicoBluetoothHIDInput", "classthid_1_1PicoBluetoothHIDInput.html", "classthid_1_1PicoBluetoothHIDInput" ],
       [ "PicoBTHIDInput", "classthid_1_1PicoBTHIDInput.html", "classthid_1_1PicoBTHIDInput" ],
+      [ "PicoBLEHIDInput", "classthid_1_1PicoBLEHIDInput.html", "classthid_1_1PicoBLEHIDInput" ],
+      [ "PicoBluetoothHIDOutput", "classthid_1_1PicoBluetoothHIDOutput.html", "classthid_1_1PicoBluetoothHIDOutput" ],
       [ "PicoBTHIDOutput", "classthid_1_1PicoBTHIDOutput.html", "classthid_1_1PicoBTHIDOutput" ],
+      [ "PicoBLEHIDOutput", "classthid_1_1PicoBLEHIDOutput.html", "classthid_1_1PicoBLEHIDOutput" ],
       [ "TinyUSBHIDInput", "classthid_1_1TinyUSBHIDInput.html", "classthid_1_1TinyUSBHIDInput" ],
       [ "TinyUSBHIDOutput", "classthid_1_1TinyUSBHIDOutput.html", "classthid_1_1TinyUSBHIDOutput" ],
       [ "PS2Input", "classthid_1_1PS2Input.html", "classthid_1_1PS2Input" ],
@@ -67,7 +76,9 @@ var annotated_dup =
       [ "LoopbackStream", "classthid_1_1LoopbackStream.html", "classthid_1_1LoopbackStream" ],
       [ "StreamPair", "classthid_1_1StreamPair.html", "classthid_1_1StreamPair" ],
       [ "StreamInput", "classthid_1_1StreamInput.html", "classthid_1_1StreamInput" ],
-      [ "StreamOutput", "classthid_1_1StreamOutput.html", "classthid_1_1StreamOutput" ]
+      [ "StreamOutput", "classthid_1_1StreamOutput.html", "classthid_1_1StreamOutput" ],
+      [ "USBHIDInput", "structthid_1_1USBHIDInput.html", "structthid_1_1USBHIDInput" ],
+      [ "USBHIDOutput", "structthid_1_1USBHIDOutput.html", "structthid_1_1USBHIDOutput" ]
     ] ],
     [ "Print", "classPrint.html", "classPrint" ],
     [ "StdioSerial", "classStdioSerial.html", "classStdioSerial" ],

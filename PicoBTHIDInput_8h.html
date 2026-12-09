@@ -93,7 +93,7 @@ $(function(){initNavTree('PicoBTHIDInput_8h.html','',''); });
 </div><!--header-->
 <div class="contents">
 
-<p>Bluetooth Classic or BLE keyboards, mice, remotes and gamepads on the Pico W / Pico 2 W via the BluetoothHIDMaster library of arduino-pico (BTstack).  
+<p>Bluetooth Classic (PicoBTHIDInput) and BLE (PicoBLEHIDInput) keyboards, mice, remotes and gamepads on the Pico W / Pico 2 W via the BluetoothHIDMaster library of arduino-pico (BTstack).  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;BluetoothHIDMaster.h&gt;</code><br />
 <code>#include &quot;<a class="el" href="HIDInput_8h_source.html">../../core/HIDInput.h</a>&quot;</code><br />
@@ -104,7 +104,7 @@ Include dependency graph for PicoBTHIDInput.h:</div>
 <div class="dyncontent">
 <div class="center"><img src="PicoBTHIDInput_8h__incl.png" border="0" usemap="#asrc_2TinyHID_2ports_2rp2040_2PicoBTHIDInput_8h" loading="lazy" alt=""/></div>
 <map name="asrc_2TinyHID_2ports_2rp2040_2PicoBTHIDInput_8h" id="asrc_2TinyHID_2ports_2rp2040_2PicoBTHIDInput_8h">
-<area shape="rect" title="Bluetooth Classic or BLE keyboards, mice, remotes and gamepads on the Pico W / Pico 2 W via the Bluet..." alt="" coords="323,5,505,50"/>
+<area shape="rect" title="Bluetooth Classic (PicoBTHIDInput) and BLE (PicoBLEHIDInput) keyboards, mice, remotes and gamepads on..." alt="" coords="323,5,505,50"/>
 <area shape="rect" title=" " alt="" coords="54,98,219,126"/>
 <area shape="poly" title=" " alt="" coords="339,53,197,96,194,91,342,49"/>
 <area shape="rect" href="HIDInput_8h.html" title="Base class of all event sources (BLE, Bluetooth, USB, Stream, CH9350, Linux ...)." alt="" coords="244,98,390,126"/>
@@ -145,13 +145,27 @@ Include dependency graph for PicoBTHIDInput.h:</div>
 <area shape="poly" title=" " alt="" coords="653,199,731,387,726,386,650,204"/>
 </map>
 </div>
+</div><div class="textblock"><div class="dynheader">
+This graph shows which files directly or indirectly include this file:</div>
+<div class="dyncontent">
+<div class="center"><img src="PicoBTHIDInput_8h__dep__incl.png" border="0" usemap="#asrc_2TinyHID_2ports_2rp2040_2PicoBTHIDInput_8hdep" loading="lazy" alt=""/></div>
+<map name="asrc_2TinyHID_2ports_2rp2040_2PicoBTHIDInput_8hdep" id="asrc_2TinyHID_2ports_2rp2040_2PicoBTHIDInput_8hdep">
+<area shape="rect" title="Bluetooth Classic (PicoBTHIDInput) and BLE (PicoBLEHIDInput) keyboards, mice, remotes and gamepads on..." alt="" coords="5,5,188,50"/>
+<area shape="rect" href="PicoBLEHIDInput_8h.html" title="PicoBLEHIDInput: BLE HID host on the Pico W / Pico 2 W (defined in PicoBTHIDInput...." alt="" coords="5,98,188,143"/>
+<area shape="poly" title=" " alt="" coords="98,64,99,99,94,97,95,68"/>
+</map>
+</div>
 </div>
 <p><a href="PicoBTHIDInput_8h_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:thid_3A_3APicoBluetoothHIDInput" id="r_thid_3A_3APicoBluetoothHIDInput"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthid_1_1PicoBluetoothHIDInput.html">thid::PicoBluetoothHIDInput</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Common implementation of <a class="el" href="classthid_1_1PicoBTHIDInput.html" title="Connects to one Bluetooth Classic keyboard, mouse, remote or gamepad.">PicoBTHIDInput</a> and <a class="el" href="classthid_1_1PicoBLEHIDInput.html" title="Connects to one BLE keyboard, mouse, remote or gamepad.">PicoBLEHIDInput</a>: use one of those.  <a href="classthid_1_1PicoBluetoothHIDInput.html#details">More...</a><br /></td></tr>
 <tr class="memitem:thid_3A_3APicoBTHIDInput" id="r_thid_3A_3APicoBTHIDInput"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthid_1_1PicoBTHIDInput.html">thid::PicoBTHIDInput</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Connects to one Bluetooth HID device and converts its callbacks into events.  <a href="classthid_1_1PicoBTHIDInput.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Connects to one Bluetooth Classic keyboard, mouse, remote or gamepad.  <a href="classthid_1_1PicoBTHIDInput.html#details">More...</a><br /></td></tr>
+<tr class="memitem:thid_3A_3APicoBLEHIDInput" id="r_thid_3A_3APicoBLEHIDInput"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthid_1_1PicoBLEHIDInput.html">thid::PicoBLEHIDInput</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Connects to one BLE keyboard, mouse, remote or gamepad.  <a href="classthid_1_1PicoBLEHIDInput.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
@@ -159,7 +173,7 @@ Namespaces</h2></td></tr>
 <tr class="memdesc:namespacethid"><td class="mdescLeft">&#160;</td><td class="mdescRight">All classes of TinyHID: the <a class="el" href="classthid_1_1HIDBridge.html" title="Collects events of all inputs in a queue and passes them to the outputs.">HIDBridge</a>, its inputs and outputs, and the event types. <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Bluetooth Classic or BLE keyboards, mice, remotes and gamepads on the Pico W / Pico 2 W via the BluetoothHIDMaster library of arduino-pico (BTstack). </p>
+<div class="textblock"><p>Bluetooth Classic (PicoBTHIDInput) and BLE (PicoBLEHIDInput) keyboards, mice, remotes and gamepads on the Pico W / Pico 2 W via the BluetoothHIDMaster library of arduino-pico (BTstack). </p>
 <p>Board setting: "IP/Bluetooth Stack: IPv4 + Bluetooth". </p>
 
 <p class="definition">Definition in file <a class="el" href="PicoBTHIDInput_8h_source.html">PicoBTHIDInput.h</a>.</p>

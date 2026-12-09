@@ -41,6 +41,7 @@ var NAVTREE =
       [ "thid-bridge command line tool", "md_docs_2linux.html#thid-bridge-command-line-tool", null ]
     ] ],
     [ "Platforms and Board Settings", "md_docs_2platforms.html", [
+      [ "Common headers", "md_docs_2platforms.html#common-headers", null ],
       [ "Supported inputs and outputs", "md_docs_2platforms.html#supported-inputs-and-outputs", null ],
       [ "Board settings", "md_docs_2platforms.html#board-settings", null ],
       [ "Pico W: BTstack and TinyUSB", "md_docs_2platforms.html#pico-w-btstack-and-tinyusb", null ],
@@ -95,12 +96,12 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "ArduinoShim_8h.html",
-"classthid_1_1CallbackOutput.html#a96df149ddac2468c395b79f9300a02d2",
-"classthid_1_1IdfBTHIDInput.html#a5385db20e832ef9d3e941fff641458a8",
-"classthid_1_1Logger.html#a13c5cac69106709ebd49a5038f7e8883",
-"classthid_1_1PrintOutput.html#af892f204fdc094130df232f884581ee3",
-"functions_func_i.html",
-"namespacethid_1_1reports.html#abf3b46c4b2f9deb711c7d4042b921b67"
+"classthid_1_1CallbackOutput.html#a08c60d3b65a2f86a09d5543abb6dd630",
+"classthid_1_1HIDReportParser.html#af10e521629b27030be597d1b1e0295a9",
+"classthid_1_1Lock.html#adb98ab709bee1cffaaf73b3970302dcd",
+"classthid_1_1PicoBluetoothHIDOutput.html#ac63c71587c1d78d9283ebc12f5e78dc7",
+"classthid_1_1ch9350proto_1_1FrameParser.html#add6ff6b0222cd9f60a0160c0184be1e8",
+"namespacethid_1_1linuxkeys.html#acdf365e57078a4bfa9625f745f739c50"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

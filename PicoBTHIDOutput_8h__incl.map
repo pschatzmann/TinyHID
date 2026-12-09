@@ -1,5 +1,5 @@
 <map id="src/TinyHID/ports/rp2040/PicoBTHIDOutput.h" name="src/TinyHID/ports/rp2040/PicoBTHIDOutput.h">
-<area shape="rect" id="Node000001" title="Bluetooth Classic or BLE HID device on the Pico W / Pico 2 W (arduino&#45;pico HID_Bluetooth)." alt="" coords="238,5,421,50"/>
+<area shape="rect" id="Node000001" title="Bluetooth Classic (PicoBTHIDOutput) and BLE (PicoBLEHIDOutput) HID device on the Pico W / Pico 2 W (a..." alt="" coords="238,5,421,50"/>
 <area shape="rect" id="Node000002" title=" " alt="" coords="5,98,177,126"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="265,53,145,95,142,90,268,48"/>
 <area shape="rect" id="Node000003" title=" " alt="" coords="201,98,349,126"/>

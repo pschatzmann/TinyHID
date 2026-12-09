@@ -141,9 +141,9 @@ Processing events in your own code</h1>
 Example: keyboard and mouse at the same time</h2>
 <p>One <span class="tt">NimBLEHIDInput</span> connects to up to 3 BLE devices, e.g. a keyboard and a mouse. A single <span class="tt">CallbackOutput</span> receives the events of both; <span class="tt">e.type</span> tells them apart and <span class="tt">e.device</span> says which device sent them:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &quot;<a class="code" href="TinyHID_8h.html">TinyHID.h</a>&quot;</span></div>
-<div class="line"><span class="preprocessor">#include &quot;<a class="code" href="NimBLEHIDInput_8h.html">TinyHID/ports/esp32/NimBLEHIDInput.h</a>&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;<a class="code" href="BLE_8h.html">TinyHID/BLE.h</a>&quot;</span></div>
 <div class="line"> </div>
-<div class="line">NimBLEHIDInput bleIn;          <span class="comment">// BLE keyboard + mouse</span></div>
+<div class="line">BLEHIDInput bleIn;             <span class="comment">// BLE keyboard + mouse</span></div>
 <div class="line">HIDBridge bridge;</div>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">void</span> onEvent(<span class="keyword">const</span> HIDEvent&amp; e, <span class="keywordtype">void</span>*) {</div>
@@ -173,13 +173,13 @@ Example: keyboard and mouse at the same time</h2>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">void</span> loop() { bridge.loop(); }</div>
 <div class="ttc" id="aArduinoShim_8h_html_a711433f47d6a5c5f489c02db80597c89"><div class="ttname"><a href="ArduinoShim_8h.html#a711433f47d6a5c5f489c02db80597c89">Serial</a></div><div class="ttdeci">StdioSerial Serial</div><div class="ttdef"><b>Definition</b> <a href="ArduinoShim_8h_source.html#l00159">ArduinoShim.h:159</a></div></div>
-<div class="ttc" id="aNimBLEHIDInput_8h_html"><div class="ttname"><a href="NimBLEHIDInput_8h.html">NimBLEHIDInput.h</a></div><div class="ttdoc">BLE HID host (central): connects to BLE keyboards, mice, remotes and gamepads.</div></div>
+<div class="ttc" id="aBLE_8h_html"><div class="ttname"><a href="BLE_8h.html">BLE.h</a></div><div class="ttdoc">BLEHIDInput and BLEHIDOutput: BLE HID host and device on every platform that has one.</div></div>
 <div class="ttc" id="aTinyHID_8h_html"><div class="ttname"><a href="TinyHID_8h.html">TinyHID.h</a></div><div class="ttdoc">Header-only HID bridge: keyboard, mouse, consumer and gamepad events from BLE, Bluetooth Classic,...</div></div>
 </div><!-- fragment --><ul>
 <li>Put the keyboard into pairing mode until it is connected, then the mouse. Bonded devices reconnect by themselves after a restart.</li>
 <li>Keyboard events carry the full state (all keys held now), not single key presses: compare <span class="tt">keys[]</span> with the previous event to detect presses and releases.</li>
 <li><p class="startli">If keyboard and mouse use different connections, add one input per connection; <span class="tt">e.source</span> is the value returned by <span class="tt">addInput()</span>:</p>
-<div class="fragment"><div class="line">NimBLEHIDInput bleIn;               <span class="comment">// e.g. BLE keyboard</span></div>
+<div class="fragment"><div class="line">BLEHIDInput bleIn;                  <span class="comment">// e.g. BLE keyboard</span></div>
 <div class="line">CH9350Input usbIn(Serial1);         <span class="comment">// e.g. USB mouse via a CH9350 module</span></div>
 <div class="line"><span class="keywordtype">int</span> ble = bridge.addInput(bleIn);   <span class="comment">// e.source == ble for its events</span></div>
 <div class="line"><span class="keywordtype">int</span> usb = bridge.addInput(usbIn);   <span class="comment">// e.source == usb</span></div>

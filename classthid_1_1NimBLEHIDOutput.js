@@ -1,6 +1,6 @@
 var classthid_1_1NimBLEHIDOutput =
 [
-    [ "NimBLEHIDOutput", "classthid_1_1NimBLEHIDOutput.html#a0de750885fa60f0b4cee84fd5b27890f", null ],
+    [ "NimBLEHIDOutput", "classthid_1_1NimBLEHIDOutput.html#a24ef78fe570923fb3b2d6a231b0c62d0", null ],
     [ "begin", "classthid_1_1NimBLEHIDOutput.html#a2792e8088a82bb95e64b9da43e7d7443", null ],
     [ "isConnected", "classthid_1_1NimBLEHIDOutput.html#a5dc2aab025e6f249d908325749e707d9", null ],
     [ "name", "classthid_1_1NimBLEHIDOutput.html#a10dc00cd6bd054e63f6689a56b00ff5e", null ],

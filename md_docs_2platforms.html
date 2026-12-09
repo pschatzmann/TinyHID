@@ -93,15 +93,41 @@ $(function(){initNavTree('md_docs_2platforms.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="platforms-and-board-settings"></a></p>
+<h1 class="doxsection"><a class="anchor" id="common-headers"></a>
+Common headers</h1>
+<p>Three headers give the same class names on every platform and select the implementation for the board:</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Header  </th><th class="markdownTableHeadNone">Classes  </th><th class="markdownTableHeadNone">Constructors  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="BLE_8h.html" title="BLEHIDInput and BLEHIDOutput: BLE HID host and device on every platform that has one.">TinyHID/BLE.h</a></span>  </td><td class="markdownTableBodyNone"><span class="tt">BLEHIDInput</span>, <span class="tt">BLEHIDOutput</span>  </td><td class="markdownTableBodyNone"><span class="tt">BLEHIDInput(name)</span>, <span class="tt">BLEHIDOutput(name, parts)</span>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="USB_8h.html" title="USBHIDInput and USBHIDOutput: USB host for keyboards and mice, and USB HID device.">TinyHID/USB.h</a></span>  </td><td class="markdownTableBodyNone"><span class="tt">USBHIDInput</span> (host), <span class="tt">USBHIDOutput</span> (device)  </td><td class="markdownTableBodyNone"><span class="tt">USBHIDInput()</span>, <span class="tt">USBHIDOutput(name, parts)</span>  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="Bluetooth_8h.html" title="BTHIDInput and BTHIDOutput: Bluetooth Classic HID host and device.">TinyHID/Bluetooth.h</a></span>  </td><td class="markdownTableBodyNone"><span class="tt">BTHIDInput</span>, <span class="tt">BTHIDOutput</span> (Bluetooth Classic)  </td><td class="markdownTableBodyNone"><span class="tt">BTHIDInput(name)</span>, <span class="tt">BTHIDOutput(name, parts)</span>  </td></tr>
+</table>
+<p><span class="tt">name</span> is the name the board shows to the host (BLE/Bluetooth name, USB product name; default "TinyHID"), <span class="tt">parts</span> selects the device types of the report descriptor (default <span class="tt">PartKeyboardMouse</span>: keyboard, mouse and consumer control).</p>
+<div class="fragment"><div class="line"><span class="preprocessor">#include &quot;<a class="code" href="TinyHID_8h.html">TinyHID.h</a>&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;<a class="code" href="BLE_8h.html">TinyHID/BLE.h</a>&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;<a class="code" href="USB_8h.html">TinyHID/USB.h</a>&quot;</span></div>
+<div class="line"> </div>
+<div class="line">BLEHIDInput bleIn;</div>
+<div class="line">USBHIDOutput usbOut(<span class="stringliteral">&quot;My Keyboard&quot;</span>, PartAll);</div>
+<div class="ttc" id="aBLE_8h_html"><div class="ttname"><a href="BLE_8h.html">BLE.h</a></div><div class="ttdoc">BLEHIDInput and BLEHIDOutput: BLE HID host and device on every platform that has one.</div></div>
+<div class="ttc" id="aTinyHID_8h_html"><div class="ttname"><a href="TinyHID_8h.html">TinyHID.h</a></div><div class="ttdoc">Header-only HID bridge: keyboard, mouse, consumer and gamepad events from BLE, Bluetooth Classic,...</div></div>
+<div class="ttc" id="aUSB_8h_html"><div class="ttname"><a href="USB_8h.html">USB.h</a></div><div class="ttdoc">USBHIDInput and USBHIDOutput: USB host for keyboards and mice, and USB HID device.</div></div>
+</div><!-- fragment --><p>If the board does not support a class, or a board setting is missing, creating an object of it stops the compilation with an explanation, e.g. on an ESP32-C3:</p>
+<div class="fragment"><div class="line">static assertion failed: USBHIDOutput: this ESP32 has no USB-OTG port: use a CH9350 module (CH9350Output)</div>
+</div><!-- fragment --><p>Including the header alone does not fail, so a sketch for several boards can include all headers and use what the board has. The platform classes (table below) can still be used directly, e.g. for features only one of them has (<span class="tt">NimBLEHIDInput::setNameFilter()</span>, <span class="tt">TinyUSBHIDInput::setPioPins()</span>).</p>
 <h1 class="doxsection"><a class="anchor" id="supported-inputs-and-outputs"></a>
 Supported inputs and outputs</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone"></th><th class="markdownTableHeadNone">ESP32 (Arduino)  </th><th class="markdownTableHeadNone">ESP32-S2/S3/P4  </th><th class="markdownTableHeadNone">RP2040 / RP2350  </th><th class="markdownTableHeadNone">Linux  </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">BLE input (host)  </td><td class="markdownTableBodyNone"><span class="tt">NimBLEHIDInput</span>  </td><td class="markdownTableBodyNone"><span class="tt">NimBLEHIDInput</span> (S3)  </td><td class="markdownTableBodyNone"><span class="tt">PicoBTHIDInput(true)</span> (Pico W)  </td><td class="markdownTableBodyNone">devices paired with BlueZ: <span class="tt">LinuxMatchInput</span>  </td></tr>
+<td class="markdownTableBodyNone">BLE input (host)  </td><td class="markdownTableBodyNone"><span class="tt">NimBLEHIDInput</span>  </td><td class="markdownTableBodyNone"><span class="tt">NimBLEHIDInput</span> (S3)  </td><td class="markdownTableBodyNone"><span class="tt">PicoBLEHIDInput</span> (Pico W)  </td><td class="markdownTableBodyNone">devices paired with BlueZ: <span class="tt">LinuxMatchInput</span>  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">BLE output (device)  </td><td class="markdownTableBodyNone"><span class="tt">NimBLEHIDOutput</span>  </td><td class="markdownTableBodyNone"><span class="tt">NimBLEHIDOutput</span> (S3)  </td><td class="markdownTableBodyNone"><span class="tt">PicoBTHIDOutput(true)</span> (Pico W)  </td><td class="markdownTableBodyNone"><span class="tt">LinuxBLEHIDOutput</span> (BlueZ)  </td></tr>
+<td class="markdownTableBodyNone">BLE output (device)  </td><td class="markdownTableBodyNone"><span class="tt">NimBLEHIDOutput</span>  </td><td class="markdownTableBodyNone"><span class="tt">NimBLEHIDOutput</span> (S3)  </td><td class="markdownTableBodyNone"><span class="tt">PicoBLEHIDOutput</span> (Pico W)  </td><td class="markdownTableBodyNone"><span class="tt">LinuxBLEHIDOutput</span> (BlueZ)  </td></tr>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">Bluetooth Classic input  </td><td class="markdownTableBodyNone"><span class="tt">IdfBTHIDInput</span> (ESP-IDF build)  </td><td class="markdownTableBodyNone">–  </td><td class="markdownTableBodyNone"><span class="tt">PicoBTHIDInput</span> (Pico W)  </td><td class="markdownTableBodyNone">devices paired with BlueZ: <span class="tt">LinuxMatchInput</span>  </td></tr>
 <tr class="markdownTableRowEven">
@@ -109,7 +135,7 @@ Supported inputs and outputs</h1>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">USB input (host)  </td><td class="markdownTableBodyNone">via CH9350  </td><td class="markdownTableBodyNone"><span class="tt">Esp32USBHIDInput</span>  </td><td class="markdownTableBodyNone"><span class="tt">TinyUSBHIDInput</span> (native or PIO-USB)  </td><td class="markdownTableBodyNone"><span class="tt">LinuxEvdevInput</span>, <span class="tt">LinuxHidrawInput</span>, <span class="tt">LinuxMatchInput</span>  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">USB output (device)  </td><td class="markdownTableBodyNone">via CH9350  </td><td class="markdownTableBodyNone"><span class="tt">Esp32USBHIDOutput</span>  </td><td class="markdownTableBodyNone"><span class="tt">TinyUSBHIDOutput</span>  </td><td class="markdownTableBodyNone"><span class="tt">LinuxUInputOutput</span>, <span class="tt">LinuxUHIDOutput</span>  </td></tr>
+<td class="markdownTableBodyNone">USB output (device)  </td><td class="markdownTableBodyNone">via CH9350  </td><td class="markdownTableBodyNone"><span class="tt">Esp32USBHIDOutput</span>  </td><td class="markdownTableBodyNone"><span class="tt">TinyUSBHIDOutput</span>  </td><td class="markdownTableBodyNone"><span class="tt">LinuxUHIDOutput</span>, <span class="tt">LinuxUInputOutput</span>  </td></tr>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">CH9350 module  </td><td class="markdownTableBodyNone"><span class="tt">CH9350Input</span>, <span class="tt">CH9350Output</span>  </td><td class="markdownTableBodyNone">same  </td><td class="markdownTableBodyNone">same  </td><td class="markdownTableBodyNone">same (serial adapter)  </td></tr>
 <tr class="markdownTableRowEven">
@@ -131,12 +157,12 @@ Board settings</h1>
 <li><b>BLE on ESP32:</b> install <a href="https://github.com/h2zero/NimBLE-Arduino">NimBLE-Arduino</a> 2.x</li>
 <li><b>RP2040/RP2350 USB device:</b> "USB Stack: Adafruit TinyUSB"</li>
 <li><b>RP2040/RP2350 USB host:</b> "USB Stack: Adafruit TinyUSB Host (native)", or a second port with the <a href="https://github.com/sekigon-gonnoc/Pico-PIO-USB">Pico-PIO-USB</a> library (<span class="tt">setPioPins()</span>, see <span class="tt">usb-host-to-usb</span>)</li>
-<li><b>Pico W / Pico 2 W Bluetooth:</b> "IP/Bluetooth Stack: IPv4 + Bluetooth". <span class="tt">PicoBTHIDInput</span> connects to one device and needs it in pairing mode at each start (limitation of the core's BluetoothHIDMaster); it cannot be combined with <span class="tt">PicoBTHIDOutput</span></li>
+<li><b>Pico W / Pico 2 W Bluetooth:</b> "IP/Bluetooth Stack: IPv4 + Bluetooth". <span class="tt">PicoBTHIDInput</span>/<span class="tt">PicoBLEHIDInput</span> connect to one device and need it in pairing mode at each start (limitation of the core's BluetoothHIDMaster); an input cannot be combined with an output (<span class="tt">PicoBTHIDOutput</span>, <span class="tt">PicoBLEHIDOutput</span>)</li>
 <li><b>Bluetooth Classic on the ESP32:</b> needs an ESP-IDF build, see <a class="el" href="#arduino-esp32">Arduino ESP32</a></li>
 </ul>
 <h1 class="doxsection"><a class="anchor" id="pico-w-btstack-and-tinyusb"></a>
 Pico W: BTstack and TinyUSB</h1>
-<p>Note for the Pico W: the headers of BTstack and Adafruit TinyUSB cannot be included in the same <span class="tt">.cpp</span> file (both define <span class="tt">hid_report_type_t</span>). If a sketch uses a Bluetooth port together with <span class="tt">TinyUSBHIDOutput</span>/<span class="tt">TinyUSBHIDInput</span>, put the Bluetooth object in its own <span class="tt">.cpp</span> file and use it through <span class="tt">HIDInput&amp;</span>/<span class="tt">HIDOutput&amp;</span> (see <a href="../examples/bt-to-usb">examples/bt-to-usb</a>).</p>
+<p>Note for the Pico W: the headers of BTstack and Adafruit TinyUSB cannot be included in the same <span class="tt">.cpp</span> file (both define <span class="tt">hid_report_type_t</span>). If a sketch uses Bluetooth or BLE together with USB, put the Bluetooth object (<span class="tt"><a class="el" href="BLE_8h.html" title="BLEHIDInput and BLEHIDOutput: BLE HID host and device on every platform that has one.">TinyHID/BLE.h</a></span> or <span class="tt"><a class="el" href="Bluetooth_8h.html" title="BTHIDInput and BTHIDOutput: Bluetooth Classic HID host and device.">TinyHID/Bluetooth.h</a></span>) in its own <span class="tt">.cpp</span> file and use it through <span class="tt">HIDInput&amp;</span>/<span class="tt">HIDOutput&amp;</span> (see <a href="../examples/bt-to-usb">examples/bt-to-usb</a>); including both in one file stops with an <span class="tt">#error</span> that says so. <span class="tt"><a class="el" href="USB_8h.html" title="USBHIDInput and USBHIDOutput: USB host for keyboards and mice, and USB HID device.">TinyHID/USB.h</a></span> defines the TinyUSB host callbacks on RP2040, so include it in only one file.</p>
 <h1 class="doxsection"><a class="anchor" id="arduino-esp32"></a>
 Arduino ESP32</h1>
 <p>The precompiled libraries of the Arduino core (arduino-esp32 3.x) fix the Bluetooth and USB configuration, so not everything the chips can do is available in an Arduino sketch:</p>

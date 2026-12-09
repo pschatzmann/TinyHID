@@ -14,5 +14,6 @@ var dir_ede991f7e09b5c412de10b810f3abbc3 =
     [ "Logger.h", "Logger_8h.html", "Logger_8h" ],
     [ "Platform.h", "Platform_8h.html", null ],
     [ "PrintOutput.h", "PrintOutput_8h.html", "PrintOutput_8h" ],
-    [ "ReportOutput.h", "ReportOutput_8h.html", "ReportOutput_8h" ]
+    [ "ReportOutput.h", "ReportOutput_8h.html", "ReportOutput_8h" ],
+    [ "Unsupported.h", "Unsupported_8h.html", "Unsupported_8h" ]
 ];

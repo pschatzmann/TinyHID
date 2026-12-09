@@ -1,6 +1,6 @@
 var classthid_1_1NimBLEHIDInput =
 [
-    [ "NimBLEHIDInput", "classthid_1_1NimBLEHIDInput.html#a125746c764a57ae9dd2531b263e3d44b", null ],
+    [ "NimBLEHIDInput", "classthid_1_1NimBLEHIDInput.html#a330464c79c2f4f4824293b3a7f17a38e", null ],
     [ "begin", "classthid_1_1NimBLEHIDInput.html#a2d12fad9d07233afb28c1a2bb7b764bb", null ],
     [ "end", "classthid_1_1NimBLEHIDInput.html#a0ccacc4965ac4f05b8ff66655263a428", null ],
     [ "isConnected", "classthid_1_1NimBLEHIDInput.html#abe290f95982547201a189dffbc3f39b1", null ],

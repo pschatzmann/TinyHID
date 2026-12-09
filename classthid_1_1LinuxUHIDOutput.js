@@ -1,6 +1,6 @@
 var classthid_1_1LinuxUHIDOutput =
 [
-    [ "LinuxUHIDOutput", "classthid_1_1LinuxUHIDOutput.html#aa6f4eec4914bff22b0a65c59561bb962", null ],
+    [ "LinuxUHIDOutput", "classthid_1_1LinuxUHIDOutput.html#a430799457a22793755bae70f1eba5a31", null ],
     [ "begin", "classthid_1_1LinuxUHIDOutput.html#ac4e146e5ffefb62045bd8e33afc4bf2c", null ],
     [ "end", "classthid_1_1LinuxUHIDOutput.html#a455640e0d991ba3c5a0e868cff071839", null ],
     [ "isConnected", "classthid_1_1LinuxUHIDOutput.html#a5ac2d4fa6928fb5311719afdbbfffb55", null ],

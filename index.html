@@ -114,11 +114,11 @@ $(function(){initNavTree('index.html','',''); });
 <h1 class="doxsection"><a class="anchor" id="example"></a>
 Example</h1>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &quot;<a class="code" href="TinyHID_8h.html">TinyHID.h</a>&quot;</span></div>
-<div class="line"><span class="preprocessor">#include &quot;<a class="code" href="NimBLEHIDInput_8h.html">TinyHID/ports/esp32/NimBLEHIDInput.h</a>&quot;</span></div>
-<div class="line"><span class="preprocessor">#include &quot;<a class="code" href="Esp32USBHIDOutput_8h.html">TinyHID/ports/esp32/Esp32USBHIDOutput.h</a>&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;<a class="code" href="BLE_8h.html">TinyHID/BLE.h</a>&quot;</span>       <span class="comment">// BLEHIDInput, BLEHIDOutput</span></div>
+<div class="line"><span class="preprocessor">#include &quot;<a class="code" href="USB_8h.html">TinyHID/USB.h</a>&quot;</span>       <span class="comment">// USBHIDInput, USBHIDOutput</span></div>
 <div class="line"> </div>
-<div class="line">NimBLEHIDInput bleIn;          <span class="comment">// BLE keyboard, mouse, remote ...</span></div>
-<div class="line">Esp32USBHIDOutput usbOut;      <span class="comment">// appears as USB keyboard/mouse on the PC</span></div>
+<div class="line">BLEHIDInput bleIn;             <span class="comment">// BLE keyboard, mouse, remote ...</span></div>
+<div class="line">USBHIDOutput usbOut;           <span class="comment">// appears as USB keyboard/mouse on the PC</span></div>
 <div class="line">HIDBridge bridge;</div>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">void</span> setup() {</div>
@@ -130,11 +130,12 @@ Example</h1>
 <div class="line">}</div>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">void</span> loop() { bridge.loop(); }</div>
-<div class="ttc" id="aEsp32USBHIDOutput_8h_html"><div class="ttname"><a href="Esp32USBHIDOutput_8h.html">Esp32USBHIDOutput.h</a></div><div class="ttdoc">USB HID device on ESP32-S2/S3/P4 with the USB library of arduino-esp32.</div></div>
+<div class="ttc" id="aBLE_8h_html"><div class="ttname"><a href="BLE_8h.html">BLE.h</a></div><div class="ttdoc">BLEHIDInput and BLEHIDOutput: BLE HID host and device on every platform that has one.</div></div>
 <div class="ttc" id="aLogger_8h_html_a3a7b3348c6236c8ddf46e03f85d31d90"><div class="ttname"><a href="Logger_8h.html#a3a7b3348c6236c8ddf46e03f85d31d90">THID_LOGGER</a></div><div class="ttdeci">thid::Logger THID_LOGGER</div><div class="ttdoc">The global logger: THID_LOGGER.begin(Serial, thid::Logger::LogLevel::Debug);.</div><div class="ttdef"><b>Definition</b> <a href="Logger_8h_source.html#l00095">Logger.h:95</a></div></div>
-<div class="ttc" id="aNimBLEHIDInput_8h_html"><div class="ttname"><a href="NimBLEHIDInput_8h.html">NimBLEHIDInput.h</a></div><div class="ttdoc">BLE HID host (central): connects to BLE keyboards, mice, remotes and gamepads.</div></div>
 <div class="ttc" id="aTinyHID_8h_html"><div class="ttname"><a href="TinyHID_8h.html">TinyHID.h</a></div><div class="ttdoc">Header-only HID bridge: keyboard, mouse, consumer and gamepad events from BLE, Bluetooth Classic,...</div></div>
-</div><!-- fragment --><p>More in [examples](examples).</p>
+<div class="ttc" id="aUSB_8h_html"><div class="ttname"><a href="USB_8h.html">USB.h</a></div><div class="ttdoc">USBHIDInput and USBHIDOutput: USB host for keyboards and mice, and USB HID device.</div></div>
+</div><!-- fragment --><p><span class="tt"><a class="el" href="BLE_8h.html" title="BLEHIDInput and BLEHIDOutput: BLE HID host and device on every platform that has one.">TinyHID/BLE.h</a></span>, <span class="tt"><a class="el" href="USB_8h.html" title="USBHIDInput and USBHIDOutput: USB host for keyboards and mice, and USB HID device.">TinyHID/USB.h</a></span> and <span class="tt"><a class="el" href="Bluetooth_8h.html" title="BTHIDInput and BTHIDOutput: Bluetooth Classic HID host and device.">TinyHID/Bluetooth.h</a></span> select the implementation for the board, e.g. on an ESP32-S3 <span class="tt">BLEHIDInput</span> is <span class="tt">NimBLEHIDInput</span> and <span class="tt">USBHIDOutput</span> is <span class="tt">Esp32USBHIDOutput</span>. On a board without the feature, the compiler explains what is missing (see <a class="el" href="md_docs_2platforms.html#common-headers">Platforms</a>).</p>
+<p>More in [examples](examples).</p>
 <h1 class="doxsection"><a class="anchor" id="documentation"></a>
 Documentation</h1>
 <ul>

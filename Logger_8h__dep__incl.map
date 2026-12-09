@@ -1,60 +1,71 @@
 <map id="src/TinyHID/core/Logger.h" name="src/TinyHID/core/Logger.h">
-<area shape="rect" id="Node000001" title="Printf&#45;style logging through the global THID_LOGGER object." alt="" coords="1967,5,2154,33"/>
-<area shape="rect" id="Node000002" href="$TinyHID_8h.html" title="Header&#45;only HID bridge: keyboard, mouse, consumer and gamepad events from BLE, Bluetooth Classic,..." alt="" coords="3337,266,3446,294"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1949,21,1496,25,884,33,588,41,334,51,150,65,94,74,65,83,32,113,12,147,8,165,10,182,16,200,29,216,42,221,70,227,170,236,510,251,988,262,1544,269,2647,276,3340,279,3334,279,2647,281,1544,275,988,267,510,257,169,241,69,232,40,226,26,220,12,202,5,184,3,165,7,145,28,110,62,79,92,69,150,60,334,46,588,35,884,28,1496,20,1954,20"/>
-<area shape="rect" id="Node000003" href="$CH9350Input_8h.html" title="USB keyboards, mice and barcode scanners via a CH9350L module in lower computer mode." alt="" coords="39,174,186,218"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="1949,22,1491,31,874,43,328,61,153,72,102,77,81,83,75,92,72,103,74,126,85,150,98,173,93,174,80,153,69,128,66,102,70,90,78,79,101,72,152,66,328,56,874,38,1491,26,1954,21"/>
-<area shape="rect" id="Node000004" href="$HIDBridge_8h.html" title="Connects inputs with outputs." alt="" coords="268,182,478,210"/>
-<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="1949,22,1494,31,885,43,345,61,172,72,122,77,101,83,88,103,89,120,102,134,125,148,191,168,270,183,265,185,190,173,123,153,99,139,85,122,83,101,98,79,121,72,171,66,345,56,884,38,1494,26,1954,21"/>
-<area shape="rect" id="Node000005" href="$LinuxBLEHIDOutput_8h.html" title="BLE HID peripheral (HID over GATT) on Linux with BlueZ over D&#45;Bus." alt="" coords="111,90,386,117"/>
-<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="1949,21,1679,26,1295,35,851,53,623,66,400,84,333,91,331,86,399,78,623,61,851,47,1295,29,1679,21,1955,20"/>
-<area shape="rect" id="Node000006" href="$LinuxEvdevInput_8h.html" title="Linux input device (/dev/input/eventN) as event source." alt="" coords="411,81,622,126"/>
-<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="1949,20,1714,25,1387,33,1014,52,823,66,636,84,623,85,622,80,635,78,822,60,1013,46,1387,28,1713,20,1954,20"/>
-<area shape="rect" id="Node000008" href="$LinuxHidrawInput_8h.html" title="Linux hidraw device (/dev/hidrawN): report descriptor + raw reports." alt="" coords="647,81,864,126"/>
-<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="1949,22,1750,29,1483,39,1182,56,877,84,865,85,864,80,876,78,1181,51,1483,33,1750,23,1954,21"/>
-<area shape="rect" id="Node000009" href="$LinuxUHIDOutput_8h.html" title="Virtual HID devices via /dev/uhid: the composite device, or exact copies (raw passthrough)." alt="" coords="889,90,1150,117"/>
-<area shape="poly" id="edge11_Node000001_Node000009" title=" " alt="" coords="1949,25,1600,47,1382,63,1162,84,1102,91,1101,86,1162,78,1381,58,1600,42,1954,25"/>
-<area shape="rect" id="Node000010" href="$LinuxUInputOutput_8h.html" title="Creates virtual Linux input devices (/dev/uinput) from the events." alt="" coords="1174,81,1388,126"/>
-<area shape="poly" id="edge12_Node000001_Node000010" title=" " alt="" coords="1949,28,1699,51,1400,84,1388,85,1388,80,1399,78,1699,45,1954,27"/>
-<area shape="rect" id="Node000011" href="$PosixStreams_8h.html" title="Arduino Streams on Linux file descriptors: serial ports, TCP client/server, stdin/stdout." alt="" coords="1411,90,1649,117"/>
-<area shape="poly" id="edge13_Node000001_Node000011" title=" " alt="" coords="1960,36,1661,84,1611,92,1611,86,1660,78,1954,36"/>
-<area shape="rect" id="Node000012" href="$Esp32USBHIDInput_8h.html" title="USB host for keyboards, mice and gamepads on ESP32&#45;S2/S3/P4 (arduino&#45;esp32 3.3 USB host)." alt="" coords="1673,81,1849,126"/>
-<area shape="poly" id="edge14_Node000001_Node000012" title=" " alt="" coords="2001,37,1841,83,1840,78,1996,38"/>
-<area shape="rect" id="Node000013" href="$Esp32USBHIDOutput_8h.html" title="USB HID device on ESP32&#45;S2/S3/P4 with the USB library of arduino&#45;esp32." alt="" coords="1873,81,2049,126"/>
-<area shape="poly" id="edge15_Node000001_Node000013" title=" " alt="" coords="2036,42,1988,83,1986,78,2031,44"/>
-<area shape="rect" id="Node000014" href="$IdfBTHIDInput_8h.html" title="Bluetooth Classic HID host on the original ESP32 with ESP&#45;IDF&#39;s esp_hidh (Bluedroid)." alt="" coords="2073,81,2249,126"/>
-<area shape="poly" id="edge16_Node000001_Node000014" title=" " alt="" coords="2089,41,2137,81,2132,80,2088,46"/>
-<area shape="rect" id="Node000015" href="$IdfBTHIDOutput_8h.html" title="Bluetooth Classic HID device on the original ESP32 with ESP&#45;IDF&#39;s esp_bt_hid_device API." alt="" coords="2273,81,2449,126"/>
-<area shape="poly" id="edge17_Node000001_Node000015" title=" " alt="" coords="2123,35,2284,81,2278,80,2123,40"/>
-<area shape="rect" id="Node000016" href="$NimBLEHIDInput_8h.html" title="BLE HID host (central): connects to BLE keyboards, mice, remotes and gamepads." alt="" coords="2473,81,2649,126"/>
-<area shape="poly" id="edge18_Node000001_Node000016" title=" " alt="" coords="2170,33,2461,78,2475,83,2469,83,2460,84,2170,38"/>
-<area shape="rect" id="Node000017" href="$NimBLEHIDOutput_8h.html" title="BLE HID peripheral (keyboard/mouse/consumer/gamepad) with NimBLE&#45;Arduino." alt="" coords="2673,81,2849,126"/>
-<area shape="poly" id="edge19_Node000001_Node000017" title=" " alt="" coords="2170,25,2397,45,2661,78,2675,83,2669,83,2660,84,2396,51,2170,31"/>
-<area shape="rect" id="Node000018" href="$PicoBTHIDInput_8h.html" title="Bluetooth Classic or BLE keyboards, mice, remotes and gamepads on the Pico W / Pico 2 W via the Bluet..." alt="" coords="2874,81,3056,126"/>
-<area shape="poly" id="edge20_Node000001_Node000018" title=" " alt="" coords="2170,22,2481,40,2671,56,2861,78,2876,83,2870,83,2860,84,2671,61,2481,45,2170,27"/>
-<area shape="rect" id="Node000019" href="$PicoBTHIDOutput_8h.html" title="Bluetooth Classic or BLE HID device on the Pico W / Pico 2 W (arduino&#45;pico HID_Bluetooth)." alt="" coords="3080,81,3263,126"/>
-<area shape="poly" id="edge21_Node000001_Node000019" title=" " alt="" coords="2170,19,2343,24,2567,34,2816,52,3068,78,3082,83,3077,83,3067,84,2816,57,2566,40,2343,30,2170,25"/>
-<area shape="rect" id="Node000020" href="$TinyUSBHIDInput_8h.html" title="USB host for keyboards, mice and gamepads with Adafruit TinyUSB (RP2040/RP2350)." alt="" coords="3287,81,3469,126"/>
-<area shape="poly" id="edge22_Node000001_Node000020" title=" " alt="" coords="2169,18,2375,21,2650,30,2961,48,3119,61,3274,78,3289,83,3284,83,3274,84,3119,67,2960,53,2650,35,2375,26,2170,23"/>
-<area shape="rect" id="Node000021" href="$TinyUSBHIDOutput_8h.html" title="USB HID device with Adafruit TinyUSB (RP2040/RP2350; also other Adafruit TinyUSB targets)." alt="" coords="3494,81,3676,126"/>
-<area shape="poly" id="edge23_Node000001_Node000021" title=" " alt="" coords="2170,20,2838,40,3210,57,3364,67,3481,78,3496,83,3490,83,3480,84,3363,73,3209,63,2838,46,2170,26"/>
-<area shape="rect" id="Node000022" href="$PS2Input_8h.html" title="Common part of PS2KeyboardInput and PS2MouseInput: commands, connect and disconnect." alt="" coords="3700,90,3896,117"/>
-<area shape="poly" id="edge24_Node000001_Node000022" title=" " alt="" coords="2170,20,2936,39,3370,56,3551,67,3688,78,3741,89,3735,89,3687,84,3550,72,3370,61,2936,44,2170,25"/>
-<area shape="rect" id="Node000025" href="$StreamInput_8h.html" title="Receives events written by a StreamOutput from any Arduino Stream." alt="" coords="3741,174,3887,218"/>
-<area shape="poly" id="edge29_Node000001_Node000025" title=" " alt="" coords="2169,17,2596,17,3162,24,3434,31,3666,42,3833,58,3884,67,3910,79,3919,92,3920,105,3916,118,3908,131,3883,155,3854,176,3852,171,3880,151,3904,128,3912,116,3915,105,3914,94,3907,83,3883,73,3832,63,3666,47,3434,36,3162,29,2596,23,2170,23"/>
-<area shape="rect" id="Node000026" href="$StreamOutput_8h.html" title="Sends events as frames to any Arduino Print/Stream (Serial, WiFiClient, ...)." alt="" coords="3912,174,4058,218"/>
-<area shape="poly" id="edge31_Node000001_Node000026" title=" " alt="" coords="2170,18,2599,22,3169,31,3444,38,3680,49,3851,62,3904,70,3933,79,3954,99,3969,124,3984,175,3979,172,3964,126,3950,102,3930,83,3903,75,3850,67,3680,54,3444,44,3169,36,2599,27,2170,24"/>
-<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="201,210,256,216,555,233,953,247,1897,265,2791,274,3340,279,3334,279,2791,279,1897,271,953,252,555,239,255,221,202,215"/>
-<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="467,210,520,216,792,232,1154,245,2015,263,2832,272,3339,279,3334,279,2832,278,2015,268,1154,250,792,237,519,221,467,215"/>
-<area shape="rect" id="Node000007" href="$LinuxDeviceFinder_8h.html" title="Finds evdev and hidraw devices by name, Bluetooth address or vendor/product id (from sysfs,..." alt="" coords="531,174,748,218"/>
-<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="558,132,613,174,607,173,557,137"/>
-<area shape="poly" id="edge10_Node000008_Node000007" title=" " alt="" coords="719,134,668,176,666,171,714,136"/>
-<area shape="rect" id="Node000023" href="$PS2KeyboardInput_8h.html" title="PS/2 keyboard as input: keys, modifiers and multimedia keys." alt="" coords="3285,174,3498,218"/>
-<area shape="poly" id="edge25_Node000022_Node000023" title=" " alt="" coords="3727,121,3490,176,3489,170,3721,121"/>
-<area shape="rect" id="Node000024" href="$PS2MouseInput_8h.html" title="PS/2 mouse as input: movement, wheel and up to 5 buttons." alt="" coords="3522,174,3717,218"/>
-<area shape="poly" id="edge27_Node000022_Node000024" title=" " alt="" coords="3761,124,3663,176,3662,170,3756,125"/>
-<area shape="poly" id="edge26_Node000023_Node000002" title=" " alt="" coords="3393,232,3393,268,3389,264,3390,236"/>
-<area shape="poly" id="edge28_Node000024_Node000002" title=" " alt="" coords="3547,224,3428,268,3427,263,3542,224"/>
-<area shape="poly" id="edge30_Node000025_Node000002" title=" " alt="" coords="3728,219,3570,252,3446,273,3446,267,3569,246,3723,219"/>
-<area shape="poly" id="edge32_Node000026_Node000002" title=" " alt="" coords="3899,218,3767,242,3641,258,3446,277,3446,272,3641,253,3766,237,3894,219"/>
+<area shape="rect" id="Node000001" title="Printf&#45;style logging through the global THID_LOGGER object." alt="" coords="2006,5,2194,33"/>
+<area shape="rect" id="Node000002" href="$TinyHID_8h.html" title="Header&#45;only HID bridge: keyboard, mouse, consumer and gamepad events from BLE, Bluetooth Classic,..." alt="" coords="2842,266,2950,294"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="2209,18,2592,20,3089,27,3327,35,3529,46,3674,60,3719,69,3742,79,3755,102,3754,113,3749,124,3729,144,3695,162,3650,178,3595,193,3465,220,3321,241,3176,258,2951,278,2950,272,3176,253,3320,236,3464,214,3594,188,3648,173,3693,157,3726,140,3745,121,3749,112,3750,103,3738,83,3717,74,3673,65,3529,51,3327,40,3089,33,2592,25,2209,23"/>
+<area shape="rect" id="Node000006" href="$Esp32USBHIDOutput_8h.html" title="USB HID device on ESP32&#45;S2/S3/P4 with the USB library of arduino&#45;esp32." alt="" coords="1305,418,1482,462"/>
+<area shape="poly" id="edge19_Node000001_Node000006" title=" " alt="" coords="1989,22,1537,29,927,40,376,57,191,69,133,76,102,84,63,104,33,126,14,154,8,195,8,281,11,292,18,303,50,323,100,342,166,358,336,385,541,405,760,419,973,428,1308,438,1302,438,973,433,759,424,540,410,336,390,165,363,98,347,47,328,15,307,6,295,3,282,3,194,9,152,29,122,60,99,100,78,132,71,190,64,376,52,926,34,1537,24,1994,21"/>
+<area shape="rect" id="Node000007" href="$CH9350Input_8h.html" title="USB keyboards, mice and barcode scanners via a CH9350L module in lower computer mode." alt="" coords="3742,174,3890,218"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="2209,18,2600,22,3109,31,3354,38,3563,49,3714,62,3761,70,3786,79,3803,99,3813,125,3819,175,3815,171,3808,126,3799,102,3782,83,3759,75,3713,67,3563,54,3354,44,3109,36,2599,27,2209,24"/>
+<area shape="rect" id="Node000008" href="$HIDBridge_8h.html" title="Connects inputs with outputs." alt="" coords="3914,182,4124,210"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="2209,19,2588,23,3088,34,3550,51,3718,64,3817,78,3873,100,3926,128,4005,182,3999,181,3923,132,3871,105,3815,84,3717,69,3550,57,3088,39,2588,29,2210,24"/>
+<area shape="rect" id="Node000009" href="$LinuxBLEHIDOutput_8h.html" title="BLE HID peripheral (HID over GATT) on Linux with BlueZ over D&#45;Bus." alt="" coords="386,90,662,117"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="1988,22,1753,29,1427,38,1053,56,675,84,609,91,607,86,674,78,1053,51,1427,33,1753,23,1993,21"/>
+<area shape="rect" id="Node000010" href="$LinuxEvdevInput_8h.html" title="Linux input device (/dev/input/eventN) as event source." alt="" coords="686,81,898,126"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="1988,22,1789,28,1521,38,1217,56,911,84,899,85,897,80,910,78,1217,51,1520,33,1789,23,1993,21"/>
+<area shape="rect" id="Node000012" href="$LinuxHidrawInput_8h.html" title="Linux hidraw device (/dev/hidrawN): report descriptor + raw reports." alt="" coords="145,81,362,126"/>
+<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="1989,23,1178,44,714,62,521,72,375,84,364,85,361,80,374,78,521,67,714,56,1178,39,1993,21"/>
+<area shape="rect" id="Node000013" href="$LinuxUHIDOutput_8h.html" title="Virtual HID devices via /dev/uhid: the composite device, or exact copies (raw passthrough)." alt="" coords="1128,90,1389,117"/>
+<area shape="poly" id="edge15_Node000001_Node000013" title=" " alt="" coords="1988,28,1723,52,1402,84,1343,91,1342,86,1401,78,1722,46,1994,27"/>
+<area shape="rect" id="Node000014" href="$LinuxUInputOutput_8h.html" title="Creates virtual Linux input devices (/dev/uinput) from the events." alt="" coords="1413,81,1627,126"/>
+<area shape="poly" id="edge16_Node000001_Node000014" title=" " alt="" coords="1988,34,1639,84,1628,85,1627,80,1638,78,1993,33"/>
+<area shape="rect" id="Node000015" href="$PosixStreams_8h.html" title="Arduino Streams on Linux file descriptors: serial ports, TCP client/server, stdin/stdout." alt="" coords="1651,90,1888,117"/>
+<area shape="poly" id="edge17_Node000001_Node000015" title=" " alt="" coords="2035,37,1823,92,1822,86,2030,38"/>
+<area shape="rect" id="Node000016" href="$Esp32USBHIDInput_8h.html" title="USB host for keyboards, mice and gamepads on ESP32&#45;S2/S3/P4 (arduino&#45;esp32 3.3 USB host)." alt="" coords="1912,81,2088,126"/>
+<area shape="poly" id="edge18_Node000001_Node000016" title=" " alt="" coords="2075,42,2028,83,2025,78,2070,44"/>
+<area shape="rect" id="Node000017" href="$IdfBTHIDInput_8h.html" title="Bluetooth Classic HID host on the original ESP32 with ESP&#45;IDF&#39;s esp_hidh (Bluedroid)." alt="" coords="2112,81,2288,126"/>
+<area shape="poly" id="edge20_Node000001_Node000017" title=" " alt="" coords="2128,40,2176,81,2171,80,2127,46"/>
+<area shape="rect" id="Node000018" href="$IdfBTHIDOutput_8h.html" title="Bluetooth Classic HID device on the original ESP32 with ESP&#45;IDF&#39;s esp_bt_hid_device API." alt="" coords="2312,81,2488,126"/>
+<area shape="poly" id="edge21_Node000001_Node000018" title=" " alt="" coords="2163,35,2323,80,2318,80,2162,40"/>
+<area shape="rect" id="Node000019" href="$NimBLEHIDInput_8h.html" title="BLE HID host (central): connects to BLE keyboards, mice, remotes and gamepads." alt="" coords="2512,81,2688,126"/>
+<area shape="poly" id="edge22_Node000001_Node000019" title=" " alt="" coords="2209,33,2500,78,2514,83,2509,83,2500,84,2209,38"/>
+<area shape="rect" id="Node000020" href="$NimBLEHIDOutput_8h.html" title="BLE HID peripheral (keyboard/mouse/consumer/gamepad) with NimBLE&#45;Arduino." alt="" coords="2712,81,2888,126"/>
+<area shape="poly" id="edge23_Node000001_Node000020" title=" " alt="" coords="2209,25,2436,45,2700,78,2714,83,2709,83,2700,84,2435,51,2209,31"/>
+<area shape="rect" id="Node000021" href="$PicoBTHIDInput_8h.html" title="Bluetooth Classic (PicoBTHIDInput) and BLE (PicoBLEHIDInput) keyboards, mice, remotes and gamepads on..." alt="" coords="922,81,1104,126"/>
+<area shape="poly" id="edge24_Node000001_Node000021" title=" " alt="" coords="1988,23,1822,30,1604,40,1361,57,1116,84,1106,85,1104,80,1116,78,1360,52,1604,35,1822,25,1994,22"/>
+<area shape="rect" id="Node000023" href="$PicoBTHIDOutput_8h.html" title="Bluetooth Classic (PicoBTHIDOutput) and BLE (PicoBLEHIDOutput) HID device on the Pico W / Pico 2 W (a..." alt="" coords="3133,81,3315,126"/>
+<area shape="poly" id="edge26_Node000001_Node000023" title=" " alt="" coords="2209,19,2385,24,2612,34,2866,51,3122,78,3135,83,3130,83,3121,84,2866,57,2612,39,2384,29,2210,25"/>
+<area shape="rect" id="Node000025" href="$TinyUSBHIDInput_8h.html" title="USB host for keyboards, mice and gamepads with Adafruit TinyUSB (RP2040/RP2350)." alt="" coords="3340,81,3522,126"/>
+<area shape="poly" id="edge28_Node000001_Node000025" title=" " alt="" coords="2209,18,2417,20,2695,29,3009,47,3170,61,3327,78,3342,83,3336,83,3326,84,3169,66,3009,53,2695,35,2417,26,2209,23"/>
+<area shape="rect" id="Node000026" href="$TinyUSBHIDOutput_8h.html" title="USB HID device with Adafruit TinyUSB (RP2040/RP2350; also other Adafruit TinyUSB targets)." alt="" coords="3546,81,3728,126"/>
+<area shape="poly" id="edge29_Node000001_Node000026" title=" " alt="" coords="2209,20,2884,40,3259,57,3415,67,3534,78,3548,83,3543,83,3533,84,3415,73,3259,62,2883,45,2209,26"/>
+<area shape="rect" id="Node000027" href="$PS2Input_8h.html" title="Common part of PS2KeyboardInput and PS2MouseInput: commands, connect and disconnect." alt="" coords="2912,90,3109,117"/>
+<area shape="poly" id="edge30_Node000001_Node000027" title=" " alt="" coords="2209,22,2520,41,2710,57,2900,78,2951,89,2946,89,2900,84,2710,62,2520,46,2209,28"/>
+<area shape="rect" id="Node000030" href="$StreamInput_8h.html" title="Receives events written by a StreamOutput from any Arduino Stream." alt="" coords="80,174,226,218"/>
+<area shape="poly" id="edge35_Node000001_Node000030" title=" " alt="" coords="1988,22,1529,31,912,43,366,61,191,72,140,77,119,83,113,92,110,103,113,126,124,151,138,173,133,174,119,153,108,128,105,102,108,90,116,79,139,72,190,66,366,56,912,38,1529,26,1993,21"/>
+<area shape="rect" id="Node000031" href="$StreamOutput_8h.html" title="Sends events as frames to any Arduino Print/Stream (Serial, WiFiClient, ...)." alt="" coords="399,174,545,218"/>
+<area shape="poly" id="edge37_Node000001_Node000031" title=" " alt="" coords="1988,22,1533,31,921,43,379,61,205,72,154,77,134,83,127,93,125,103,127,113,134,124,151,137,176,149,244,168,324,180,401,189,396,191,323,186,243,173,174,154,148,142,130,127,122,115,119,103,122,91,130,79,153,72,204,66,379,56,920,38,1533,26,1994,21"/>
+<area shape="rect" id="Node000003" href="$BLE_8h.html" title="BLEHIDInput and BLEHIDOutput: BLE HID host and device on every platform that has one." alt="" coords="2909,342,3046,370"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="2923,302,2965,342,2960,341,2921,307"/>
+<area shape="rect" id="Node000004" href="$Bluetooth_8h.html" title="BTHIDInput and BTHIDOutput: Bluetooth Classic HID host and device." alt="" coords="2547,342,2722,370"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="2837,298,2682,344,2681,339,2832,299"/>
+<area shape="rect" id="Node000005" href="$USB_8h.html" title="USBHIDInput and USBHIDOutput: USB host for keyboards and mice, and USB HID device." alt="" coords="2746,342,2886,370"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="2873,304,2831,344,2829,339,2868,306"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="2733,370,2364,403,2007,423,1700,434,1482,440,1482,435,1699,429,2007,417,2363,398,2728,370"/>
+<area shape="poly" id="edge7_Node000007_Node000002" title=" " alt="" coords="3730,218,3724,221,3500,248,3279,266,3087,276,2951,280,2950,275,3087,270,3278,260,3500,243,3724,216,3725,218"/>
+<area shape="poly" id="edge9_Node000008_Node000002" title=" " alt="" coords="3941,213,3902,221,3622,248,3348,266,2951,280,2951,275,3347,260,3622,243,3901,216,3936,213"/>
+<area shape="rect" id="Node000011" href="$LinuxDeviceFinder_8h.html" title="Finds evdev and hidraw devices by name, Bluetooth address or vendor/product id (from sysfs,..." alt="" coords="644,174,860,218"/>
+<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="778,138,763,175,760,172,774,142"/>
+<area shape="poly" id="edge14_Node000012_Node000011" title=" " alt="" coords="377,124,646,174,641,176,377,130"/>
+<area shape="rect" id="Node000022" href="$PicoBLEHIDInput_8h.html" title="PicoBLEHIDInput: BLE HID host on the Pico W / Pico 2 W (defined in PicoBTHIDInput...." alt="" coords="922,174,1104,218"/>
+<area shape="poly" id="edge25_Node000021_Node000022" title=" " alt="" coords="1015,139,1016,175,1011,172,1012,143"/>
+<area shape="rect" id="Node000024" href="$PicoBLEHIDOutput_8h.html" title="PicoBLEHIDOutput: BLE HID device on the Pico W / Pico 2 W (defined in PicoBTHIDOutput...." alt="" coords="3133,174,3315,218"/>
+<area shape="poly" id="edge27_Node000023_Node000024" title=" " alt="" coords="3226,139,3226,175,3222,172,3222,143"/>
+<area shape="rect" id="Node000028" href="$PS2KeyboardInput_8h.html" title="PS/2 keyboard as input: keys, modifiers and multimedia keys." alt="" coords="2676,174,2889,218"/>
+<area shape="poly" id="edge31_Node000027_Node000028" title=" " alt="" coords="2966,123,2838,176,2837,170,2961,124"/>
+<area shape="rect" id="Node000029" href="$PS2MouseInput_8h.html" title="PS/2 mouse as input: movement, wheel and up to 5 buttons." alt="" coords="2914,174,3108,218"/>
+<area shape="poly" id="edge33_Node000027_Node000029" title=" " alt="" coords="3012,131,3013,175,3009,171,3009,134"/>
+<area shape="poly" id="edge32_Node000028_Node000002" title=" " alt="" coords="2825,225,2880,266,2875,265,2824,230"/>
+<area shape="poly" id="edge34_Node000029_Node000002" title=" " alt="" coords="2971,227,2915,268,2914,263,2966,228"/>
+<area shape="poly" id="edge36_Node000030_Node000002" title=" " alt="" coords="241,204,387,216,764,234,1147,249,1882,267,2483,275,2844,279,2839,279,2483,280,1882,272,1147,254,763,240,386,221,242,209"/>
+<area shape="poly" id="edge38_Node000031_Node000002" title=" " alt="" coords="560,208,632,216,844,228,1124,239,1792,257,2844,278,2839,279,1792,263,1124,245,843,234,632,221,561,213"/>
 </map>

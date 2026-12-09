@@ -93,13 +93,13 @@ $(function(){initNavTree('md_docs_2ps2.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="ps2-keyboards-and-mice"></a></p>
-<p><span class="tt">PS2KeyboardInput</span> and <span class="tt">PS2MouseInput</span> read a PS/2 keyboard or mouse connected to two GPIOs. Their events work with every output: a PS/2 keyboard becomes a BLE keyboard (<span class="tt">NimBLEHIDOutput</span>), a USB keyboard (<span class="tt">TinyUSBHIDOutput</span>, <span class="tt">Esp32USBHIDOutput</span>), or is forwarded over a <span class="tt"><a class="el" href="classStream.html" title="Byte input/output like Arduino&#39;s Stream.">Stream</a></span>.</p>
+<p><span class="tt">PS2KeyboardInput</span> and <span class="tt">PS2MouseInput</span> read a PS/2 keyboard or mouse connected to two GPIOs. Their events work with every output: a PS/2 keyboard becomes a BLE keyboard (<span class="tt">BLEHIDOutput</span>), a USB keyboard (<span class="tt">USBHIDOutput</span>), or is forwarded over a <span class="tt"><a class="el" href="classStream.html" title="Byte input/output like Arduino&#39;s Stream.">Stream</a></span>.</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &quot;<a class="code" href="TinyHID_8h.html">TinyHID.h</a>&quot;</span></div>
-<div class="line"><span class="preprocessor">#include &quot;<a class="code" href="NimBLEHIDOutput_8h.html">TinyHID/ports/esp32/NimBLEHIDOutput.h</a>&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;<a class="code" href="BLE_8h.html">TinyHID/BLE.h</a>&quot;</span></div>
 <div class="line"> </div>
 <div class="line">PS2KeyboardInput keyboard(4, 5);  <span class="comment">// clock GPIO, data GPIO</span></div>
 <div class="line">PS2MouseInput mouse(6, 7);</div>
-<div class="line">NimBLEHIDOutput bleOut(<span class="stringliteral">&quot;TinyHID PS/2&quot;</span>);</div>
+<div class="line">BLEHIDOutput bleOut(<span class="stringliteral">&quot;TinyHID PS/2&quot;</span>);</div>
 <div class="line">HIDBridge bridge;</div>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">void</span> setup() {</div>
@@ -110,7 +110,7 @@ $(function(){initNavTree('md_docs_2ps2.html','',''); });
 <div class="line">}</div>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">void</span> loop() { bridge.loop(); }</div>
-<div class="ttc" id="aNimBLEHIDOutput_8h_html"><div class="ttname"><a href="NimBLEHIDOutput_8h.html">NimBLEHIDOutput.h</a></div><div class="ttdoc">BLE HID peripheral (keyboard/mouse/consumer/gamepad) with NimBLE-Arduino.</div></div>
+<div class="ttc" id="aBLE_8h_html"><div class="ttname"><a href="BLE_8h.html">BLE.h</a></div><div class="ttdoc">BLEHIDInput and BLEHIDOutput: BLE HID host and device on every platform that has one.</div></div>
 <div class="ttc" id="aTinyHID_8h_html"><div class="ttname"><a href="TinyHID_8h.html">TinyHID.h</a></div><div class="ttdoc">Header-only HID bridge: keyboard, mouse, consumer and gamepad events from BLE, Bluetooth Classic,...</div></div>
 </div><!-- fragment --><p>Examples: <a href="../examples/ps2-to-ble">ps2-to-ble</a> (ESP32), <a href="../examples/ps2-to-usb">ps2-to-usb</a> (Raspberry Pi Pico as PS/2 to USB adapter).</p>
 <p>Only the host side is supported: the board reads PS/2 devices, but it cannot act as a PS/2 keyboard or mouse towards a PC.</p>

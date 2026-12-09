@@ -1,6 +1,6 @@
 var classthid_1_1LinuxBLEHIDOutput =
 [
-    [ "LinuxBLEHIDOutput", "classthid_1_1LinuxBLEHIDOutput.html#a5d74967ec39fa2dcd81efe8f7d679ee9", null ],
+    [ "LinuxBLEHIDOutput", "classthid_1_1LinuxBLEHIDOutput.html#aa7fcae6192b76a66f6fbfb8960b6cd7a", null ],
     [ "~LinuxBLEHIDOutput", "classthid_1_1LinuxBLEHIDOutput.html#a976a9df8d3d37d711029d42dd1e5ad2e", null ],
     [ "begin", "classthid_1_1LinuxBLEHIDOutput.html#abe9b70f554cd8c1a7e0eaffd8880035a", null ],
     [ "end", "classthid_1_1LinuxBLEHIDOutput.html#a3f1739b2d6d2429c80927876e2507332", null ],

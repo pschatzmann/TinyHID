@@ -1,0 +1,11 @@
+<map id="thid::PicoBluetoothHIDOutput" name="thid::PicoBluetoothHIDOutput">
+<area shape="rect" id="Node000001" title="Common implementation of PicoBTHIDOutput and PicoBLEHIDOutput: use one of those." alt="" coords="82,157,294,184"/>
+<area shape="rect" id="Node000004" href="$classthid_1_1PicoBLEHIDOutput.html" title="The Pico W appears as a BLE keyboard/mouse/consumer/gamepad device." alt="" coords="5,232,179,260"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="161,193,110,234,108,230,156,195"/>
+<area shape="rect" id="Node000005" href="$classthid_1_1PicoBTHIDOutput.html" title="The Pico W appears as a Bluetooth Classic keyboard/mouse/consumer/gamepad device." alt="" coords="202,232,368,260"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="218,191,271,232,265,232,216,196"/>
+<area shape="rect" id="Node000002" href="$classthid_1_1ReportOutput.html" title="Turns normalized events into reports of the composite descriptor." alt="" coords="117,81,259,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="190,122,190,157,186,155,186,127"/>
+<area shape="rect" id="Node000003" href="$classthid_1_1HIDOutput.html" title="Destination of HID events (USB device, BLE peripheral, Stream, uinput ...)." alt="" coords="127,5,249,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="189,46,191,81,185,80,187,51"/>
+</map>

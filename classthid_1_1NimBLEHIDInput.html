@@ -128,7 +128,7 @@ Collaboration diagram for thid::NimBLEHIDInput:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a125746c764a57ae9dd2531b263e3d44b" id="r_a125746c764a57ae9dd2531b263e3d44b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a125746c764a57ae9dd2531b263e3d44b">NimBLEHIDInput</a> (const char *deviceName=&quot;TinyHID&quot;)</td></tr>
+<tr class="memitem:a330464c79c2f4f4824293b3a7f17a38e" id="r_a330464c79c2f4f4824293b3a7f17a38e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a330464c79c2f4f4824293b3a7f17a38e">NimBLEHIDInput</a> (const char *<a class="el" href="#a2a2081bcdc78a1ba44cf0eb29632b9ae">name</a>=&quot;TinyHID&quot;)</td></tr>
 <tr class="memitem:a867d52f7c90c475f8c59f18d6b17f1db" id="r_a867d52f7c90c475f8c59f18d6b17f1db"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a867d52f7c90c475f8c59f18d6b17f1db">setNameFilter</a> (const char *filter)</td></tr>
 <tr class="memitem:a6da7f0a944aae7e5f3aa7b55e6676e4b" id="r_a6da7f0a944aae7e5f3aa7b55e6676e4b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6da7f0a944aae7e5f3aa7b55e6676e4b">setRawEvents</a> (bool on)</td></tr>
 <tr class="memdesc:a6da7f0a944aae7e5f3aa7b55e6676e4b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Also emit the report map (Descriptor events) and the original reports (Raw events).  <br /></td></tr>
@@ -167,10 +167,10 @@ Additional Inherited Members</h2></td></tr>
 <li>On disconnect it emits DeviceRemoved (the bridge then releases the keys of this device) and scans again.</li>
 </ol>
 <p>Several devices: up to THID_BLE_MAX_DEVICES (default 3) at the same time; <a class="el" href="structthid_1_1HIDEvent.html#a0044c1eb39c55303c2c2f79197448d77">HIDEvent::device</a> is the slot index (0, 1, 2), so events of different devices can be told apart. NimBLE-Arduino also limits the connections (CONFIG_BT_NIMBLE_MAX_CONNECTIONS, default 3), shared with a <a class="el" href="classthid_1_1NimBLEHIDOutput.html" title="Advertises as a BLE HID device and sends the events as reports to the connected host.">NimBLEHIDOutput</a> in the same sketch.</p>
-<p>Usage: </p><div class="fragment"><div class="line"><a class="code hl_function" href="#a125746c764a57ae9dd2531b263e3d44b">NimBLEHIDInput</a> bleIn;               <span class="comment">// any HID device</span></div>
+<p>Usage: </p><div class="fragment"><div class="line"><a class="code hl_function" href="#a330464c79c2f4f4824293b3a7f17a38e">NimBLEHIDInput</a> bleIn;               <span class="comment">// any HID device</span></div>
 <div class="line">bleIn.<a class="code hl_function" href="#a867d52f7c90c475f8c59f18d6b17f1db">setNameFilter</a>(<span class="stringliteral">&quot;Keyboard K380&quot;</span>); <span class="comment">// optional</span></div>
 <div class="line">bridge.addInput(bleIn);</div>
-<div class="ttc" id="aclassthid_1_1NimBLEHIDInput_html_a125746c764a57ae9dd2531b263e3d44b"><div class="ttname"><a href="#a125746c764a57ae9dd2531b263e3d44b">thid::NimBLEHIDInput::NimBLEHIDInput</a></div><div class="ttdeci">NimBLEHIDInput(const char *deviceName=&quot;TinyHID&quot;)</div><div class="ttdef"><b>Definition</b> <a href="NimBLEHIDInput_8h_source.html#l00064">NimBLEHIDInput.h:64</a></div></div>
+<div class="ttc" id="aclassthid_1_1NimBLEHIDInput_html_a330464c79c2f4f4824293b3a7f17a38e"><div class="ttname"><a href="#a330464c79c2f4f4824293b3a7f17a38e">thid::NimBLEHIDInput::NimBLEHIDInput</a></div><div class="ttdeci">NimBLEHIDInput(const char *name=&quot;TinyHID&quot;)</div><div class="ttdef"><b>Definition</b> <a href="NimBLEHIDInput_8h_source.html#l00064">NimBLEHIDInput.h:64</a></div></div>
 <div class="ttc" id="aclassthid_1_1NimBLEHIDInput_html_a867d52f7c90c475f8c59f18d6b17f1db"><div class="ttname"><a href="#a867d52f7c90c475f8c59f18d6b17f1db">thid::NimBLEHIDInput::setNameFilter</a></div><div class="ttdeci">void setNameFilter(const char *filter)</div><div class="ttdef"><b>Definition</b> <a href="NimBLEHIDInput_8h_source.html#l00068">NimBLEHIDInput.h:68</a></div></div>
 </div><!-- fragment --><p> Put the device into pairing mode the first time. To forget all paired devices call <span class="tt">NimBLEDevice::deleteAllBonds()</span> (after <a class="el" href="#a2d12fad9d07233afb28c1a2bb7b764bb" title="Initializes NimBLE and starts scanning for devices.">begin()</a>).</p>
 <p>Threading: scan and report callbacks run in the NimBLE task; the connection setup runs in <a class="el" href="#a109ddcc188085b6b4a738eb72a0f8dde" title="Connects found devices and emits connect and disconnect events.">loop()</a> (<a class="el" href="classthid_1_1HIDBridge.html#ac5ff0fb1c209c9504f905c715e67214f" title="Polls inputs and outputs and dispatches the queued events. Call it often from loop().">HIDBridge::loop()</a>), and events are queued by the bridge.</p>
@@ -178,8 +178,8 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="NimBLEHIDInput_8h_source.html#l00061">61</a> of file <a class="el" href="NimBLEHIDInput_8h_source.html">NimBLEHIDInput.h</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a125746c764a57ae9dd2531b263e3d44b" name="a125746c764a57ae9dd2531b263e3d44b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a125746c764a57ae9dd2531b263e3d44b">&#9670;&#160;</a></span>NimBLEHIDInput()</h2>
+<a id="a330464c79c2f4f4824293b3a7f17a38e" name="a330464c79c2f4f4824293b3a7f17a38e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a330464c79c2f4f4824293b3a7f17a38e">&#9670;&#160;</a></span>NimBLEHIDInput()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -190,7 +190,7 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="memname">thid::NimBLEHIDInput::NimBLEHIDInput </td>
           <td>(</td>
-          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>deviceName</em></span><span class="paramdefsep"> = </span><span class="paramdefval">&quot;TinyHID&quot;</span></td><td>)</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>name</em></span><span class="paramdefsep"> = </span><span class="paramdefval">&quot;TinyHID&quot;</span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -202,7 +202,7 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">deviceName</td><td>BLE name of this board (used only if NimBLE is not initialized yet) </td></tr>
+    <tr><td class="paramname">name</td><td>BLE name of this board (used only if NimBLE is not initialized yet) </td></tr>
   </table>
   </dd>
 </dl>

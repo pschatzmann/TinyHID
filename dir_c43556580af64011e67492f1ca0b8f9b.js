@@ -6,5 +6,8 @@ var dir_c43556580af64011e67492f1ca0b8f9b =
     [ "ports", "dir_a4727a15a8c3971209984e331ee589a5.html", "dir_a4727a15a8c3971209984e331ee589a5" ],
     [ "ps2", "dir_3bee02ae4e30f04a7703eaf1b953d431.html", "dir_3bee02ae4e30f04a7703eaf1b953d431" ],
     [ "stream", "dir_cd212bf5f0be2a00025dd048250b2162.html", "dir_cd212bf5f0be2a00025dd048250b2162" ],
-    [ "TinyHIDConfig.h", "TinyHIDConfig_8h.html", "TinyHIDConfig_8h" ]
+    [ "BLE.h", "BLE_8h.html", "BLE_8h" ],
+    [ "Bluetooth.h", "Bluetooth_8h.html", "Bluetooth_8h" ],
+    [ "TinyHIDConfig.h", "TinyHIDConfig_8h.html", "TinyHIDConfig_8h" ],
+    [ "USB.h", "USB_8h.html", "USB_8h" ]
 ];

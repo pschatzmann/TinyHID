@@ -128,10 +128,10 @@ Collaboration diagram for thid::Esp32USBHIDOutput:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:af5b126140d86a823ec865b2e56eb7d3f" id="r_af5b126140d86a823ec865b2e56eb7d3f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af5b126140d86a823ec865b2e56eb7d3f">Esp32USBHIDOutput</a> (uint8_t <a class="el" href="classthid_1_1ReportOutput.html#a09eb79bb1d13e9b93f3348dc967ab636">parts</a>=<a class="el" href="namespacethid.html#adc5dd72a64ac92fba7844772116707dfafba31abfaf7bc644e3517bbeb3849276">PartKeyboardMouse</a>)</td></tr>
-<tr class="memdesc:af5b126140d86a823ec865b2e56eb7d3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">USB HID device with the selected descriptor parts.  <br /></td></tr>
-<tr class="memitem:ac98eaf65b457b5fd264855ab855e8a80" id="r_ac98eaf65b457b5fd264855ab855e8a80"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac98eaf65b457b5fd264855ab855e8a80">setProductName</a> (const char *<a class="el" href="#a57f7e55b278c4cc67e23181d27b2231f">name</a>)</td></tr>
-<tr class="memdesc:ac98eaf65b457b5fd264855ab855e8a80"><td class="mdescLeft">&#160;</td><td class="mdescRight">Product name shown on the PC (call before <a class="el" href="#a4e811c240af09c308cf47484409a0d1f" title="Registers the HID device and starts USB.">begin()</a>).  <br /></td></tr>
+<tr class="memitem:a3f7007bd5d37144693c9ecb9f1a6145c" id="r_a3f7007bd5d37144693c9ecb9f1a6145c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3f7007bd5d37144693c9ecb9f1a6145c">Esp32USBHIDOutput</a> (const char *<a class="el" href="#a57f7e55b278c4cc67e23181d27b2231f">name</a>=&quot;TinyHID&quot;, uint8_t <a class="el" href="classthid_1_1ReportOutput.html#a09eb79bb1d13e9b93f3348dc967ab636">parts</a>=<a class="el" href="namespacethid.html#adc5dd72a64ac92fba7844772116707dfafba31abfaf7bc644e3517bbeb3849276">PartKeyboardMouse</a>)</td></tr>
+<tr class="memdesc:a3f7007bd5d37144693c9ecb9f1a6145c"><td class="mdescLeft">&#160;</td><td class="mdescRight">USB HID device with the product name <span class="tt"><a class="el" href="#a57f7e55b278c4cc67e23181d27b2231f" title="Returns &quot;usb-hid&quot;.">name</a></span> and the selected descriptor parts.  <br /></td></tr>
+<tr class="memitem:a144289dacc5a45658e42f338a80d7492" id="r_a144289dacc5a45658e42f338a80d7492"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a144289dacc5a45658e42f338a80d7492">setVidPid</a> (uint16_t vid, uint16_t pid)</td></tr>
+<tr class="memdesc:a144289dacc5a45658e42f338a80d7492"><td class="mdescLeft">&#160;</td><td class="mdescRight">USB vendor and product id (call before <a class="el" href="#a4e811c240af09c308cf47484409a0d1f" title="Registers the HID device and starts USB.">begin()</a>; default: those of the board).  <br /></td></tr>
 <tr class="memitem:a4e811c240af09c308cf47484409a0d1f" id="r_a4e811c240af09c308cf47484409a0d1f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4e811c240af09c308cf47484409a0d1f">begin</a> () override</td></tr>
 <tr class="memdesc:a4e811c240af09c308cf47484409a0d1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registers the HID device and starts USB.  <br /></td></tr>
 <tr class="memitem:a2f2684d54f9f154847af9f3b01d78088" id="r_a2f2684d54f9f154847af9f3b01d78088"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f2684d54f9f154847af9f3b01d78088">isConnected</a> () const override</td></tr>
@@ -176,8 +176,8 @@ Protected Member Functions</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="Esp32USBHIDOutput_8h_source.html#l00022">22</a> of file <a class="el" href="Esp32USBHIDOutput_8h_source.html">Esp32USBHIDOutput.h</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="af5b126140d86a823ec865b2e56eb7d3f" name="af5b126140d86a823ec865b2e56eb7d3f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af5b126140d86a823ec865b2e56eb7d3f">&#9670;&#160;</a></span>Esp32USBHIDOutput()</h2>
+<a id="a3f7007bd5d37144693c9ecb9f1a6145c" name="a3f7007bd5d37144693c9ecb9f1a6145c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f7007bd5d37144693c9ecb9f1a6145c">&#9670;&#160;</a></span>Esp32USBHIDOutput()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -188,8 +188,12 @@ Protected Member Functions</h2></td></tr>
         <tr>
           <td class="memname">thid::Esp32USBHIDOutput::Esp32USBHIDOutput </td>
           <td>(</td>
-          <td class="paramtype">uint8_t</td>          <td class="paramname"><span class="paramname"><em>parts</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="namespacethid.html#adc5dd72a64ac92fba7844772116707dfafba31abfaf7bc644e3517bbeb3849276">PartKeyboardMouse</a></span></td><td>)</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>name</em></span><span class="paramdefsep"> = </span><span class="paramdefval">&quot;TinyHID&quot;</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">uint8_t</td>          <td class="paramname"><span class="paramname"><em>parts</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="namespacethid.html#adc5dd72a64ac92fba7844772116707dfafba31abfaf7bc644e3517bbeb3849276">PartKeyboardMouse</a></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -199,7 +203,7 @@ Protected Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>USB HID device with the selected descriptor parts. </p>
+<p>USB HID device with the product name <span class="tt"><a class="el" href="#a57f7e55b278c4cc67e23181d27b2231f" title="Returns &quot;usb-hid&quot;.">name</a></span> and the selected descriptor parts. </p>
 
 <p class="definition">Definition at line <a class="el" href="Esp32USBHIDOutput_8h_source.html#l00025">25</a> of file <a class="el" href="Esp32USBHIDOutput_8h_source.html">Esp32USBHIDOutput.h</a>.</p>
 
@@ -233,7 +237,7 @@ Protected Member Functions</h2></td></tr>
 
 <p>Implements <a class="el" href="classthid_1_1HIDOutput.html#a1a942a6ba5fb28395d2ae669ed04c86b">thid::HIDOutput</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="Esp32USBHIDOutput_8h_source.html#l00031">31</a> of file <a class="el" href="Esp32USBHIDOutput_8h_source.html">Esp32USBHIDOutput.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="Esp32USBHIDOutput_8h_source.html#l00036">36</a> of file <a class="el" href="Esp32USBHIDOutput_8h_source.html">Esp32USBHIDOutput.h</a>.</p>
 
 </div>
 </div>
@@ -264,7 +268,7 @@ Protected Member Functions</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="classthid_1_1HIDOutput.html#ab4fb43a9f74b728c568bf44a88d11839">thid::HIDOutput</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="Esp32USBHIDOutput_8h_source.html#l00043">43</a> of file <a class="el" href="Esp32USBHIDOutput_8h_source.html">Esp32USBHIDOutput.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="Esp32USBHIDOutput_8h_source.html#l00052">52</a> of file <a class="el" href="Esp32USBHIDOutput_8h_source.html">Esp32USBHIDOutput.h</a>.</p>
 
 </div>
 </div>
@@ -295,7 +299,7 @@ Protected Member Functions</h2></td></tr>
 
 <p>Implements <a class="el" href="classthid_1_1HIDOutput.html#a3cf4a82226116bde323068e235b34cbf">thid::HIDOutput</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="Esp32USBHIDOutput_8h_source.html#l00045">45</a> of file <a class="el" href="Esp32USBHIDOutput_8h_source.html">Esp32USBHIDOutput.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="Esp32USBHIDOutput_8h_source.html#l00054">54</a> of file <a class="el" href="Esp32USBHIDOutput_8h_source.html">Esp32USBHIDOutput.h</a>.</p>
 
 </div>
 </div>
@@ -335,12 +339,12 @@ Protected Member Functions</h2></td></tr>
 
 <p>Implements <a class="el" href="classthid_1_1ReportOutput.html#a7b2e39fedbec29699f1a6c7e61c696f1">thid::ReportOutput</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="Esp32USBHIDOutput_8h_source.html#l00048">48</a> of file <a class="el" href="Esp32USBHIDOutput_8h_source.html">Esp32USBHIDOutput.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="Esp32USBHIDOutput_8h_source.html#l00057">57</a> of file <a class="el" href="Esp32USBHIDOutput_8h_source.html">Esp32USBHIDOutput.h</a>.</p>
 
 </div>
 </div>
-<a id="ac98eaf65b457b5fd264855ab855e8a80" name="ac98eaf65b457b5fd264855ab855e8a80"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac98eaf65b457b5fd264855ab855e8a80">&#9670;&#160;</a></span>setProductName()</h2>
+<a id="a144289dacc5a45658e42f338a80d7492" name="a144289dacc5a45658e42f338a80d7492"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a144289dacc5a45658e42f338a80d7492">&#9670;&#160;</a></span>setVidPid()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -349,10 +353,14 @@ Protected Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void thid::Esp32USBHIDOutput::setProductName </td>
+          <td class="memname">void thid::Esp32USBHIDOutput::setVidPid </td>
           <td>(</td>
-          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>name</em></span></td><td>)</td>
+          <td class="paramtype">uint16_t</td>          <td class="paramname"><span class="paramname"><em>vid</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">uint16_t</td>          <td class="paramname"><span class="paramname"><em>pid</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -362,9 +370,9 @@ Protected Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Product name shown on the PC (call before <a class="el" href="#a4e811c240af09c308cf47484409a0d1f" title="Registers the HID device and starts USB.">begin()</a>). </p>
+<p>USB vendor and product id (call before <a class="el" href="#a4e811c240af09c308cf47484409a0d1f" title="Registers the HID device and starts USB.">begin()</a>; default: those of the board). </p>
 
-<p class="definition">Definition at line <a class="el" href="Esp32USBHIDOutput_8h_source.html#l00028">28</a> of file <a class="el" href="Esp32USBHIDOutput_8h_source.html">Esp32USBHIDOutput.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="Esp32USBHIDOutput_8h_source.html#l00030">30</a> of file <a class="el" href="Esp32USBHIDOutput_8h_source.html">Esp32USBHIDOutput.h</a>.</p>
 
 </div>
 </div>
