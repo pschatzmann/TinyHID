@@ -96,10 +96,137 @@ $(function(){initNavTree('md_docs_2stream.html','',''); });
 <p><span class="tt">StreamOutput</span> writes the events to any <span class="tt"><a class="el" href="classPrint.html" title="Byte output like Arduino&#39;s Print.">Print</a></span>, <span class="tt">StreamInput</span> reads them from any <span class="tt"><a class="el" href="classStream.html" title="Byte input/output like Arduino&#39;s Stream.">Stream</a></span>:</p>
 <div class="fragment"><div class="line">StreamOutput toOtherBoard(Serial1);   <span class="comment">// board A</span></div>
 <div class="line">StreamInput fromOtherBoard(Serial1);  <span class="comment">// board B</span></div>
-</div><!-- fragment --><p>Each event is one frame: COBS encoded with a 0x00 delimiter, little endian, with sequence number and CRC-16 (format in <a href="../src/TinyHID/stream/FrameCodec.h">FrameCodec.h</a>). Broken frames are skipped. The sender writes a hello frame at start and a heartbeat every second; if the receiver gets nothing for 3.5 s it releases all keys. <span class="tt">LoopbackStream</span> connects a <span class="tt">StreamOutput</span> and a <span class="tt">StreamInput</span> on the same board. </p>
+</div><!-- fragment --><p>Any byte stream works: a UART, a <span class="tt">WiFiClient</span> (see the <span class="tt">ble-to-tcp</span> and <span class="tt">tcp-to-usb</span> examples), the USB serial port to a PC running <span class="tt">thid-bridge</span>, or <span class="tt">LoopbackStream</span>, which connects a <span class="tt">StreamOutput</span> and a <span class="tt">StreamInput</span> on the same board. For packet based transports (UDP, ESP-NOW ...) pass the received bytes to <span class="tt">StreamInput::feed()</span>.</p>
+<h1 class="doxsection"><a class="anchor" id="behavior"></a>
+Behavior</h1>
+<ul>
+<li><b>Hello:</b> <span class="tt">StreamOutput::begin()</span> sends a hello frame. The receiver then releases everything the sender had pressed before, e.g. after the sender restarted.</li>
+<li><b>Heartbeat:</b> when the sender has sent nothing for <span class="tt"><a class="el" href="TinyHIDConfig_8h.html#ab2b59eff484446b1b7270c8137b8b03a" title="Default interval (ms) of the heartbeat frames written by StreamOutput (0 = off).">THID_STREAM_HEARTBEAT_MS</a></span> (1 s, <span class="tt">setHeartbeat()</span>), it sends a heartbeat frame.</li>
+<li><b>Link loss:</b> when the receiver gets no frame for <span class="tt"><a class="el" href="TinyHIDConfig_8h.html#a2ec3a2e1f569b39617833cc9721f7364" title="Default time (ms) without frames after which a StreamInput releases all keys (0 = off).">THID_STREAM_TIMEOUT_MS</a></span> (3.5 s, <span class="tt">setTimeout()</span>), it emits <span class="tt">ReleaseAll</span>, so no key stays pressed, and <span class="tt">isConnected()</span> returns false until the next frame.</li>
+<li><b>Errors:</b> frames with a wrong CRC, version or length are skipped; the next frame is found at the next 0x00 byte. <span class="tt">StreamInput::errors()</span> counts them, <span class="tt">lost()</span> counts frames missing according to the sequence numbers, <span class="tt">frames()</span> the valid ones. A frame the sender could not write completely is cut off with a 0x00, so the receiver drops it (<span class="tt">StreamOutput::errors()</span>).</li>
+<li><b>Devices:</b> the receiver emits the events with <span class="tt">device = remote source &lt;&lt; 4 | remote device</span>, so devices of different inputs on the sender stay apart. Both values must therefore be below 16.</li>
+<li><b>Filter:</b> <span class="tt">StreamOutput::setMask()</span> selects the forwarded event types, e.g. <span class="tt">kNormalizedEvents</span> to leave out the raw passthrough.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="protocol"></a>
+Protocol</h1>
+<p>Each event is sent as one frame. The format is the same on all platforms, so boards and PCs can be mixed.</p>
+<h2 class="doxsection"><a class="anchor" id="framing"></a>
+Framing</h2>
+<p>A frame is <a href="https://en.wikipedia.org/wiki/Consistent_Overhead_Byte_Stuffing">COBS</a> encoded and followed by a 0x00 byte. COBS removes all 0x00 bytes from the data, so 0x00 only appears as delimiter: a receiver that starts in the middle of a frame, or loses bytes, is in sync again after the next 0x00.</p>
+<p>Before encoding, a frame looks like this (all multi byte values little endian):</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Offset  </th><th class="markdownTableHeadNone">Size  </th><th class="markdownTableHeadNone">Content  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0  </td><td class="markdownTableBodyNone">1  </td><td class="markdownTableBodyNone">protocol version: 1  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">1  </td><td class="markdownTableBodyNone">1  </td><td class="markdownTableBodyNone">frame type: event type (table below), 0x40 hello or 0x41 heartbeat  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">2  </td><td class="markdownTableBodyNone">1  </td><td class="markdownTableBodyNone">source: index of the input on the sender (0 for hello and heartbeat)  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">3  </td><td class="markdownTableBodyNone">1  </td><td class="markdownTableBodyNone">device: device of that input (0 for hello and heartbeat)  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">4  </td><td class="markdownTableBodyNone">1  </td><td class="markdownTableBodyNone">sequence number: +1 for every frame (also hello and heartbeat), wraps at 255  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">5  </td><td class="markdownTableBodyNone">n  </td><td class="markdownTableBodyNone">payload, depends on the frame type  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">5 + n  </td><td class="markdownTableBodyNone">2  </td><td class="markdownTableBodyNone">CRC-16/CCITT-FALSE of bytes 0 .. 4 + n  </td></tr>
+</table>
+<p>CRC-16/CCITT-FALSE: polynomial 0x1021, initial value 0xFFFF, no reflection, no final XOR (check value of "123456789": 0x29B1).</p>
+<h2 class="doxsection"><a class="anchor" id="payloads"></a>
+Payloads</h2>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Type  </th><th class="markdownTableHeadNone">Event  </th><th class="markdownTableHeadNone">Payload  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">1  </td><td class="markdownTableBodyNone">Keyboard  </td><td class="markdownTableBodyNone">modifiers (1), keys (6): the full key state, HID usages of page 0x07  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">2  </td><td class="markdownTableBodyNone">Mouse  </td><td class="markdownTableBodyNone">buttons (1), absolute (1: 0 or 1), x (2), y (2), wheel (2), pan (2), signed; absolute x/y: 0..32767  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">3  </td><td class="markdownTableBodyNone">Consumer  </td><td class="markdownTableBodyNone">usage (2): page 0x0C usage, 0 = released  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">4  </td><td class="markdownTableBodyNone">Gamepad  </td><td class="markdownTableBodyNone">axes X, Y, Z, Rx, Ry, Rz (6 × 2, signed, -32767..32767), hat (1: 0..7, 8 = centered), buttons (4: bit 0 = button 1)  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">5  </td><td class="markdownTableBodyNone">Raw  </td><td class="markdownTableBodyNone">report id (1), length (1, at most 64), report (length bytes)  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">6  </td><td class="markdownTableBodyNone">Descriptor  </td><td class="markdownTableBodyNone">offset (2), total size (2), length (1, at most 48), descriptor bytes (length)  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">7  </td><td class="markdownTableBodyNone">DeviceAdded  </td><td class="markdownTableBodyNone">transport (1), kinds (1), vid (2), pid (2), name length (1, at most 23), name (without 0)  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">8  </td><td class="markdownTableBodyNone">DeviceRemoved  </td><td class="markdownTableBodyNone">–  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">9  </td><td class="markdownTableBodyNone">ReleaseAll  </td><td class="markdownTableBodyNone">–  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x40  </td><td class="markdownTableBodyNone">hello  </td><td class="markdownTableBodyNone">optional text (the sender writes "TinyHID")  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x41  </td><td class="markdownTableBodyNone">heartbeat  </td><td class="markdownTableBodyNone">–  </td></tr>
+</table>
+<ul>
+<li>Modifier bits: 0 left Ctrl, 1 left Shift, 2 left Alt, 3 left GUI, 4 right Ctrl, 5 right Shift, 6 right Alt, 7 right GUI.</li>
+<li>Mouse buttons: bit 0 left, 1 right, 2 middle, 3 back, 4 forward. Relative y is positive downwards, wheel positive upwards.</li>
+<li>Transport: 0 unknown, 1 USB, 2 BLE, 3 Bluetooth Classic, 4 <a class="el" href="classStream.html" title="Byte input/output like Arduino&#39;s Stream.">Stream</a>, 5 CH9350, 6 Linux, 7 virtual, 8 PS/2. Kinds (bits): 1 keyboard, 2 mouse, 4 consumer, 8 gamepad.</li>
+<li>Raw and Descriptor carry the original reports and report descriptor of a device for raw passthrough. A descriptor is sent in chunks of up to 48 bytes, in order.</li>
+<li>A receiver ignores bytes after the defined payload, so later versions can append fields.</li>
+</ul>
+<p>The largest frame is 73 bytes before and 75 bytes after encoding (with the default <span class="tt"><a class="el" href="TinyHIDConfig_8h.html#a83019c6cb047936cfe5ba0ccb75e3412" title="Largest raw HID report that is forwarded (bytes, without report id).">THID_RAW_MAX</a></span> of 64).</p>
+<h2 class="doxsection"><a class="anchor" id="example-1"></a>
+Example</h2>
+<p>Left Shift + A pressed on device 0 of input 0, sequence number 5:</p>
+<div class="fragment"><div class="line">frame   01 01 00 00 05 | 02 04 00 00 00 00 00 | 39 71</div>
+<div class="line">        version, type Keyboard, source, device, seq | modifiers, keys | CRC 0x7139</div>
+<div class="line"> </div>
+<div class="line">wire    03 01 01 01 04 05 02 04 01 01 01 01 03 39 71 00</div>
+</div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="other-languages"></a>
+Other languages</h2>
+<p>The protocol is simple to implement elsewhere. A Python receiver for a serial port (pyserial):</p>
+<div class="fragment"><div class="line"><span class="keyword">import</span> serial, struct</div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">def </span>crc16(data):</div>
+<div class="line">    crc = 0xFFFF</div>
+<div class="line">    <span class="keywordflow">for</span> b <span class="keywordflow">in</span> data:</div>
+<div class="line">        crc ^= b &lt;&lt; 8</div>
+<div class="line">        <span class="keywordflow">for</span> _ <span class="keywordflow">in</span> range(8):</div>
+<div class="line">            crc = ((crc &lt;&lt; 1) ^ 0x1021) &amp; 0xFFFF <span class="keywordflow">if</span> crc &amp; 0x8000 <span class="keywordflow">else</span> (crc &lt;&lt; 1) &amp; 0xFFFF</div>
+<div class="line">    <span class="keywordflow">return</span> crc</div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">def </span>cobs_decode(data):</div>
+<div class="line">    out, i = bytearray(), 0</div>
+<div class="line">    <span class="keywordflow">while</span> i &lt; len(data):</div>
+<div class="line">        code = data[i]</div>
+<div class="line">        out += data[i + 1:i + code]</div>
+<div class="line">        i += code</div>
+<div class="line">        <span class="keywordflow">if</span> code != 0xFF <span class="keywordflow">and</span> i &lt; len(data):</div>
+<div class="line">            out.append(0)</div>
+<div class="line">    <span class="keywordflow">return</span> bytes(out)</div>
+<div class="line"> </div>
+<div class="line">port = serial.Serial(<span class="stringliteral">&quot;/dev/ttyUSB0&quot;</span>, 921600)</div>
+<div class="line">buf = bytearray()</div>
+<div class="line"><span class="keywordflow">while</span> <span class="keyword">True</span>:</div>
+<div class="line">    b = port.read(1)</div>
+<div class="line">    <span class="keywordflow">if</span> b != b<span class="stringliteral">&quot;\x00&quot;</span>:</div>
+<div class="line">        buf += b</div>
+<div class="line">        <span class="keywordflow">continue</span></div>
+<div class="line">    frame, buf = cobs_decode(bytes(buf)), bytearray()</div>
+<div class="line">    <span class="keywordflow">if</span> len(frame) &lt; 7 <span class="keywordflow">or</span> frame[0] != 1 <span class="keywordflow">or</span> crc16(frame[:-2]) != struct.unpack(<span class="stringliteral">&quot;&lt;H&quot;</span>, frame[-2:])[0]:</div>
+<div class="line">        <span class="keywordflow">continue</span>  <span class="comment"># broken frame</span></div>
+<div class="line">    ftype, source, device, seq = frame[1:5]</div>
+<div class="line">    payload = frame[5:-2]</div>
+<div class="line">    <span class="keywordflow">if</span> ftype == 1:</div>
+<div class="line">        print(<span class="stringliteral">&quot;keyboard&quot;</span>, hex(payload[0]), list(payload[1:7]))</div>
+<div class="line">    <span class="keywordflow">elif</span> ftype == 2:</div>
+<div class="line">        buttons, absolute, x, y, wheel, pan = struct.unpack(<span class="stringliteral">&quot;&lt;BBhhhh&quot;</span>, payload[:10])</div>
+<div class="line">        print(<span class="stringliteral">&quot;mouse&quot;</span>, buttons, x, y, wheel)</div>
+</div><!-- fragment --><p>On a PC, <span class="tt">thid-bridge</span> reads and writes the protocol on serial ports, TCP and stdin/stdout (see <a class="el" href="md_docs_2linux.html">Linux</a>), e.g. <span class="tt">thid-bridge --in serial:/dev/ttyUSB0:921600 --out console</span> prints the received events. </p>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
 </div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->

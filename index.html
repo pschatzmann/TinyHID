@@ -126,8 +126,8 @@ Why another HID library</h1>
 <h1 class="doxsection"><a class="anchor" id="example"></a>
 Example</h1>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &quot;<a class="code" href="TinyHID_8h.html">TinyHID.h</a>&quot;</span></div>
-<div class="line"><span class="preprocessor">#include &quot;<a class="code" href="BLE_8h.html">TinyHID/BLE.h</a>&quot;</span>       <span class="comment">// BLEHIDInput, BLEHIDOutput</span></div>
-<div class="line"><span class="preprocessor">#include &quot;<a class="code" href="USB_8h.html">TinyHID/USB.h</a>&quot;</span>       <span class="comment">// USBHIDInput, USBHIDOutput</span></div>
+<div class="line"><span class="preprocessor">#include &quot;<a class="code" href="BLEHIDInput_8h.html">TinyHID/BLEHIDInput.h</a>&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;<a class="code" href="USBHIDOutput_8h.html">TinyHID/USBHIDOutput.h</a>&quot;</span></div>
 <div class="line"> </div>
 <div class="line">BLEHIDInput bleIn;             <span class="comment">// BLE keyboard, mouse, remote ...</span></div>
 <div class="line">USBHIDOutput usbOut;           <span class="comment">// appears as USB keyboard/mouse on the PC</span></div>
@@ -142,11 +142,11 @@ Example</h1>
 <div class="line">}</div>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">void</span> loop() { bridge.loop(); }</div>
-<div class="ttc" id="aBLE_8h_html"><div class="ttname"><a href="BLE_8h.html">BLE.h</a></div><div class="ttdoc">BLEHIDInput and BLEHIDOutput: BLE HID host and device on every platform that has one.</div></div>
+<div class="ttc" id="aBLEHIDInput_8h_html"><div class="ttname"><a href="BLEHIDInput_8h.html">BLEHIDInput.h</a></div><div class="ttdoc">BLEHIDInput: BLE HID host (connects to BLE keyboards, mice ...), with the implementation for the curr...</div></div>
 <div class="ttc" id="aLogger_8h_html_a3a7b3348c6236c8ddf46e03f85d31d90"><div class="ttname"><a href="Logger_8h.html#a3a7b3348c6236c8ddf46e03f85d31d90">THID_LOGGER</a></div><div class="ttdeci">thid::Logger THID_LOGGER</div><div class="ttdoc">The global logger: THID_LOGGER.begin(Serial, thid::Logger::LogLevel::Debug);.</div><div class="ttdef"><b>Definition</b> <a href="Logger_8h_source.html#l00095">Logger.h:95</a></div></div>
 <div class="ttc" id="aTinyHID_8h_html"><div class="ttname"><a href="TinyHID_8h.html">TinyHID.h</a></div><div class="ttdoc">Header-only HID bridge: keyboard, mouse, consumer and gamepad events from BLE, Bluetooth Classic,...</div></div>
-<div class="ttc" id="aUSB_8h_html"><div class="ttname"><a href="USB_8h.html">USB.h</a></div><div class="ttdoc">USBHIDInput and USBHIDOutput: USB host for keyboards and mice, and USB HID device.</div></div>
-</div><!-- fragment --><p><span class="tt"><a class="el" href="BLE_8h.html" title="BLEHIDInput and BLEHIDOutput: BLE HID host and device on every platform that has one.">TinyHID/BLE.h</a></span>, <span class="tt"><a class="el" href="USB_8h.html" title="USBHIDInput and USBHIDOutput: USB host for keyboards and mice, and USB HID device.">TinyHID/USB.h</a></span> and <span class="tt"><a class="el" href="Bluetooth_8h.html" title="BTHIDInput and BTHIDOutput: Bluetooth Classic HID host and device.">TinyHID/Bluetooth.h</a></span> select the implementation for the board, e.g. on an ESP32-S3 <span class="tt">BLEHIDInput</span> is <span class="tt">NimBLEHIDInput</span> and <span class="tt">USBHIDOutput</span> is <span class="tt">Esp32USBHIDOutput</span>. On a board without the feature, the compiler explains what is missing (see <a class="el" href="md_docs_2platforms.html#common-headers">Platforms</a>).</p>
+<div class="ttc" id="aUSBHIDOutput_8h_html"><div class="ttname"><a href="USBHIDOutput_8h.html">USBHIDOutput.h</a></div><div class="ttdoc">USBHIDOutput: USB HID device (the board appears as USB keyboard/mouse), with the implementation for t...</div></div>
+</div><!-- fragment --><p>The headers <span class="tt"><a class="el" href="BLEHIDInput_8h.html" title="BLEHIDInput: BLE HID host (connects to BLE keyboards, mice ...), with the implementation for the curr...">TinyHID/BLEHIDInput.h</a></span>, <span class="tt"><a class="el" href="USBHIDOutput_8h.html" title="USBHIDOutput: USB HID device (the board appears as USB keyboard/mouse), with the implementation for t...">TinyHID/USBHIDOutput.h</a></span> ... select the implementation for the board, e.g. on an ESP32-S3 <span class="tt">BLEHIDInput</span> is <span class="tt">NimBLEHIDInput</span> and <span class="tt">USBHIDOutput</span> is <span class="tt">Esp32USBHIDOutput</span>. On a board without the feature, the compiler explains what is missing (see <a class="el" href="md_docs_2platforms.html#common-headers">Platforms</a>).</p>
 <p>More in [examples](examples).</p>
 <h1 class="doxsection"><a class="anchor" id="documentation"></a>
 Documentation</h1>
@@ -154,7 +154,7 @@ Documentation</h1>
 <li><a class="el" href="md_docs_2platforms.html">Platforms and board settings</a>: supported inputs and outputs per platform, Arduino IDE board settings, Arduino ESP32 restrictions</li>
 <li><a class="el" href="md_docs_2ble-input.html">BLE input</a>: using BLE keyboards, mice and remotes with <span class="tt">BLEHIDInput</span> on the ESP32</li>
 <li><a class="el" href="md_docs_2events.html">Routing and processing events</a>: <span class="tt">route()</span>, <span class="tt">CallbackOutput</span>, custom inputs and outputs</li>
-<li><a class="el" href="md_docs_2stream.html">Forwarding over a Stream</a>: sending events between boards via Serial or TCP</li>
+<li><a class="el" href="md_docs_2stream.html">Forwarding over a Stream</a>: sending events between boards via Serial or TCP, and the frame protocol</li>
 <li><a class="el" href="md_docs_2ch9350.html">CH9350 modules</a>: USB input and output via a CH9350 module</li>
 <li><a class="el" href="md_docs_2ps2.html">PS/2 keyboards and mice</a>: wiring, <span class="tt">PS2KeyboardInput</span>, <span class="tt">PS2MouseInput</span> and how the PS/2 port works</li>
 <li><a class="el" href="md_docs_2linux.html">Linux</a>: CMake build, tests and the <span class="tt">thid-bridge</span> command line tool</li>

@@ -1,9 +1,5 @@
 var hierarchy =
 [
-    [ "thid::BLEHIDInput", "structthid_1_1BLEHIDInput.html", null ],
-    [ "thid::BLEHIDOutput", "structthid_1_1BLEHIDOutput.html", null ],
-    [ "thid::BTHIDInput", "structthid_1_1BTHIDInput.html", null ],
-    [ "thid::BTHIDOutput", "structthid_1_1BTHIDOutput.html", null ],
     [ "thid::ConsumerData", "structthid_1_1ConsumerData.html", null ],
     [ "thid::linuxkeys::ConsumerKey", "structthid_1_1linuxkeys_1_1ConsumerKey.html", null ],
     [ "thid::DependentFalse&lt; T &gt;", "structthid_1_1DependentFalse.html", null ],
@@ -20,6 +16,8 @@ var hierarchy =
       [ "thid::LinuxMatchInput", "classthid_1_1LinuxMatchInput.html", null ]
     ] ],
     [ "thid::HIDInput", "classthid_1_1HIDInput.html", [
+      [ "thid::BLEHIDInput", "structthid_1_1BLEHIDInput.html", null ],
+      [ "thid::BTHIDInput", "structthid_1_1BTHIDInput.html", null ],
       [ "thid::CH9350Input", "classthid_1_1CH9350Input.html", null ],
       [ "thid::Esp32USBHIDInput", "classthid_1_1Esp32USBHIDInput.html", null ],
       [ "thid::IdfBTHIDInput", "classthid_1_1IdfBTHIDInput.html", null ],
@@ -36,9 +34,12 @@ var hierarchy =
         [ "thid::PicoBTHIDInput", "classthid_1_1PicoBTHIDInput.html", null ]
       ] ],
       [ "thid::StreamInput", "classthid_1_1StreamInput.html", null ],
-      [ "thid::TinyUSBHIDInput", "classthid_1_1TinyUSBHIDInput.html", null ]
+      [ "thid::TinyUSBHIDInput", "classthid_1_1TinyUSBHIDInput.html", null ],
+      [ "thid::USBHIDInput", "structthid_1_1USBHIDInput.html", null ]
     ] ],
     [ "thid::HIDOutput", "classthid_1_1HIDOutput.html", [
+      [ "thid::BLEHIDOutput", "structthid_1_1BLEHIDOutput.html", null ],
+      [ "thid::BTHIDOutput", "structthid_1_1BTHIDOutput.html", null ],
       [ "thid::CH9350Output", "classthid_1_1CH9350Output.html", null ],
       [ "thid::CallbackOutput", "classthid_1_1CallbackOutput.html", null ],
       [ "thid::KeyboardTextSink", "classthid_1_1KeyboardTextSink.html", null ],
@@ -57,7 +58,8 @@ var hierarchy =
         ] ],
         [ "thid::TinyUSBHIDOutput", "classthid_1_1TinyUSBHIDOutput.html", null ]
       ] ],
-      [ "thid::StreamOutput", "classthid_1_1StreamOutput.html", null ]
+      [ "thid::StreamOutput", "classthid_1_1StreamOutput.html", null ],
+      [ "thid::USBHIDOutput", "structthid_1_1USBHIDOutput.html", null ]
     ] ],
     [ "thid::HIDReportParser", "classthid_1_1HIDReportParser.html", null ],
     [ "thid::InputState", "classthid_1_1InputState.html", null ],
@@ -100,7 +102,5 @@ var hierarchy =
     [ "thid::UHIDDevice", "classthid_1_1UHIDDevice.html", null ],
     [ "USBHIDDevice", null, [
       [ "thid::Esp32USBHIDOutput", "classthid_1_1Esp32USBHIDOutput.html", null ]
-    ] ],
-    [ "thid::USBHIDInput", "structthid_1_1USBHIDInput.html", null ],
-    [ "thid::USBHIDOutput", "structthid_1_1USBHIDOutput.html", null ]
+    ] ]
 ];

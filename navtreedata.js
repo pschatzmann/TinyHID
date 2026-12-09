@@ -59,7 +59,15 @@ var NAVTREE =
       [ "Status", "md_docs_2ps2.html#status", null ]
     ] ],
     [ "Status", "md_docs_2status.html", null ],
-    [ "Forwarding over a Stream", "md_docs_2stream.html", null ],
+    [ "Forwarding over a Stream", "md_docs_2stream.html", [
+      [ "Behavior", "md_docs_2stream.html#behavior", null ],
+      [ "Protocol", "md_docs_2stream.html#protocol", [
+        [ "Framing", "md_docs_2stream.html#framing", null ],
+        [ "Payloads", "md_docs_2stream.html#payloads", null ],
+        [ "Example", "md_docs_2stream.html#example-1", null ],
+        [ "Other languages", "md_docs_2stream.html#other-languages", null ]
+      ] ]
+    ] ],
     [ "Namespaces", "namespaces.html", [
       [ "Namespace List", "namespaces.html", "namespaces_dup" ],
       [ "Namespace Members", "namespacemembers.html", [
@@ -97,12 +105,12 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "ArduinoShim_8h.html",
-"classthid_1_1CallbackOutput.html#a08c60d3b65a2f86a09d5543abb6dd630",
-"classthid_1_1HIDReportParser.html#af10e521629b27030be597d1b1e0295a9",
-"classthid_1_1Lock.html#adb98ab709bee1cffaaf73b3970302dcd",
-"classthid_1_1PicoBluetoothHIDOutput.html#ac63c71587c1d78d9283ebc12f5e78dc7",
-"classthid_1_1ch9350proto_1_1FrameParser.html#add6ff6b0222cd9f60a0160c0184be1e8",
-"namespacethid_1_1linuxkeys.html#aa2a15c3c82d5b88c6cf25de3f4ee8ea5"
+"classthid_1_1CH9350Output.html#ad47bf8b0ef02bb7e1c5a333364c4ce8f",
+"classthid_1_1HIDReportParser.html#a9a331ef69f9dfb75aa861a35b218d825",
+"classthid_1_1Lock.html",
+"classthid_1_1PicoBluetoothHIDInput.html#adce9df8f29f75a838904b66358fc470a",
+"classthid_1_1ch9350proto_1_1FrameParser.html#a56548469f60e6232a767897e50822eff",
+"namespacethid_1_1hidusage.html#a879eaf265e8550fa7b2edd4e6e36eae5"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

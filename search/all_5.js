@@ -27,7 +27,7 @@ var searchData=
   ['events_20in_20your_20own_20code_24',['Processing events in your own code',['../md_docs_2events.html#processing-events-in-your-own-code',1,'']]],
   ['events_2emd_25',['events.md',['../events_8md.html',1,'']]],
   ['eventtype_26',['EventType',['../namespacethid.html#a5b7c769d63333b3763a814c4f535347c',1,'thid']]],
-  ['example_27',['Example',['../index.html#example',1,'']]],
+  ['example_27',['Example',['../index.html#example',1,'Example'],['../md_docs_2stream.html#example-1',1,'Example']]],
   ['example_3a_20keyboard_20and_20mouse_20at_20the_20same_20time_28',['Example: keyboard and mouse at the same time',['../md_docs_2events.html#example-keyboard-and-mouse-at-the-same-time',1,'']]],
   ['extendedconsumer_29',['extendedConsumer',['../namespacethid_1_1ps2.html#a9dce5e90ba43d0cdff1a8f73f3ac2501',1,'thid::ps2']]],
   ['extendedusage_30',['extendedUsage',['../namespacethid_1_1ps2.html#a6e2b9424ffaa804036a532dfb51d4d24',1,'thid::ps2']]]

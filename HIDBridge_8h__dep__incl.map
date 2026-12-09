@@ -1,13 +1,17 @@
 <map id="src/TinyHID/core/HIDBridge.h" name="src/TinyHID/core/HIDBridge.h">
-<area shape="rect" id="Node000001" title="Connects inputs with outputs." alt="" coords="148,5,359,33"/>
-<area shape="rect" id="Node000002" href="$TinyHID_8h.html" title="Header&#45;only HID bridge: keyboard, mouse, consumer and gamepad events from BLE, Bluetooth Classic,..." alt="" coords="199,81,308,109"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="255,46,256,82,251,80,252,51"/>
-<area shape="rect" id="Node000003" href="$BLE_8h.html" title="BLEHIDInput and BLEHIDOutput: BLE HID host and device on every platform that has one." alt="" coords="5,157,142,184"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="206,117,107,159,104,154,209,113"/>
-<area shape="rect" id="Node000004" href="$Bluetooth_8h.html" title="BTHIDInput and BTHIDOutput: Bluetooth Classic HID host and device." alt="" coords="166,157,341,184"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="255,122,256,157,251,155,252,127"/>
-<area shape="rect" id="Node000005" href="$USB_8h.html" title="USBHIDInput and USBHIDOutput: USB host for keyboards and mice, and USB HID device." alt="" coords="365,157,504,184"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="300,112,405,156,400,157,300,118"/>
-<area shape="rect" id="Node000006" href="$Esp32USBHIDOutput_8h.html" title="USB HID device on ESP32&#45;S2/S3/P4 with the USB library of arduino&#45;esp32." alt="" coords="347,232,523,277"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="437,198,437,233,433,230,433,202"/>
+<area shape="rect" id="Node000001" title="Connects inputs with outputs." alt="" coords="548,5,758,33"/>
+<area shape="rect" id="Node000002" href="$TinyHID_8h.html" title="Header&#45;only HID bridge: keyboard, mouse, consumer and gamepad events from BLE, Bluetooth Classic,..." alt="" coords="598,81,707,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="654,47,655,82,651,79,651,51"/>
+<area shape="rect" id="Node000003" href="$BLEHIDInput_8h.html" title="BLEHIDInput: BLE HID host (connects to BLE keyboards, mice ...), with the implementation for the curr..." alt="" coords="5,157,199,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="583,108,199,159,199,154,583,103"/>
+<area shape="rect" id="Node000004" href="$BLEHIDOutput_8h.html" title="BLEHIDOutput: BLE HID device (the board appears as BLE keyboard/mouse), with the implementation for t..." alt="" coords="222,157,427,184"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="586,111,384,159,383,153,581,112"/>
+<area shape="rect" id="Node000005" href="$BTHIDInput_8h.html" title="BTHIDInput: Bluetooth Classic HID host, with the implementation for the current board." alt="" coords="452,157,638,184"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="623,117,565,159,563,154,618,118"/>
+<area shape="rect" id="Node000006" href="$BTHIDOutput_8h.html" title="BTHIDOutput: Bluetooth Classic HID device, with the implementation for the current board." alt="" coords="662,157,859,184"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="685,115,744,157,739,156,684,120"/>
+<area shape="rect" id="Node000007" href="$USBHIDInput_8h.html" title="USBHIDInput: USB host for keyboards, mice and gamepads, with the implementation for the current board..." alt="" coords="884,157,1080,184"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="723,109,925,156,920,156,722,114"/>
+<area shape="rect" id="Node000008" href="$USBHIDOutput_8h.html" title="USBHIDOutput: USB HID device (the board appears as USB keyboard/mouse), with the implementation for t..." alt="" coords="1104,157,1311,184"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="722,103,1110,156,1105,156,722,108"/>
 </map>

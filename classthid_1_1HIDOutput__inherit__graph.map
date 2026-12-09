@@ -1,37 +1,43 @@
 <map id="thid::HIDOutput" name="thid::HIDOutput">
-<area shape="rect" id="Node000001" title="Destination of HID events (USB device, BLE peripheral, Stream, uinput ...)." alt="" coords="5,200,128,228"/>
-<area shape="rect" id="Node000002" href="$classthid_1_1CH9350Output.html" title="Drives a CH9350L in upper computer mode (SEL low); its USB port goes to the PC." alt="" coords="202,5,352,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="76,184,91,151,112,113,140,76,174,44,203,30,200,34,177,48,144,79,117,116,96,154,81,186"/>
-<area shape="rect" id="Node000003" href="$classthid_1_1CallbackOutput.html" title="Calls a function for every event routed to it, so events can be processed in the sketch without writi..." alt="" coords="200,57,354,85"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="83,186,122,139,147,116,174,96,204,84,200,88,177,100,150,120,126,143,88,188"/>
-<area shape="rect" id="Node000004" href="$classthid_1_1KeyboardTextSink.html" title="Collects the characters typed on keyboards and calls a callback for each line." alt="" coords="192,109,362,137"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="98,189,134,166,175,146,209,136,206,139,177,151,137,171,102,193"/>
-<area shape="rect" id="Node000005" href="$classthid_1_1LinuxUHIDPassthroughOutput.html" title="Raw passthrough: recreates every forwarded device from its Descriptor events and sends its Raw report..." alt="" coords="176,161,378,206"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="141,201,177,196,173,200,144,205"/>
-<area shape="rect" id="Node000006" href="$classthid_1_1LinuxUInputOutput.html" title="Virtual keyboard/mouse, absolute pointer and gamepad via uinput." alt="" coords="189,229,365,257"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="142,222,190,229,186,232,144,227"/>
-<area shape="rect" id="Node000007" href="$classthid_1_1PrintOutput.html" title="Writes one text line per event to a Print, e.g. Serial." alt="" coords="213,281,341,309"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="105,233,177,266,216,280,211,282,175,271,106,238"/>
-<area shape="rect" id="Node000008" href="$classthid_1_1ReportOutput.html" title="Turns normalized events into reports of the composite descriptor." alt="" coords="206,333,348,361"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="88,238,128,280,151,301,177,318,209,333,203,334,174,323,148,305,124,284,88,243"/>
-<area shape="rect" id="Node000018" href="$classthid_1_1StreamOutput.html" title="Writes every event as a COBS frame (see FrameCodec.h) to a Print." alt="" coords="204,385,350,413"/>
-<area shape="poly" id="edge17_Node000001_Node000018" title=" " alt="" coords="80,239,118,307,145,341,177,370,207,386,201,387,174,375,141,345,114,309,79,244"/>
-<area shape="rect" id="Node000009" href="$classthid_1_1Esp32USBHIDOutput.html" title="The board appears to the PC as a USB keyboard/mouse/consumer/gamepad device." alt="" coords="438,177,626,205"/>
-<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="361,329,376,318,387,307,394,294,399,269,405,242,412,229,424,216,448,204,444,207,428,220,417,232,410,244,405,270,399,296,392,310,380,323,363,333"/>
-<area shape="rect" id="Node000010" href="$classthid_1_1IdfBTHIDOutput.html" title="The ESP32 appears as a Bluetooth Classic keyboard/mouse/consumer/gamepad device. Discoverable while n..." alt="" coords="454,229,610,257"/>
-<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="361,326,377,318,391,306,400,294,409,280,425,268,456,256,451,259,427,272,413,284,404,297,395,310,379,323,363,331"/>
-<area shape="rect" id="Node000011" href="$classthid_1_1LinuxBLEHIDOutput.html" title="Makes the Linux PC a BLE keyboard / mouse / consumer control / gamepad." alt="" coords="442,281,623,309"/>
-<area shape="poly" id="edge10_Node000008_Node000011" title=" " alt="" coords="362,327,463,309,458,311,363,332"/>
-<area shape="rect" id="Node000012" href="$classthid_1_1LinuxUHIDOutput.html" title="Creates one virtual HID device with the composite descriptor (see HIDDescriptors.h) and sends the nor..." alt="" coords="448,333,616,361"/>
-<area shape="poly" id="edge11_Node000008_Node000012" title=" " alt="" coords="363,345,450,346,445,348,364,350"/>
-<area shape="rect" id="Node000013" href="$classthid_1_1NimBLEHIDOutput.html" title="Advertises as a BLE HID device and sends the events as reports to the connected host." alt="" coords="446,385,619,413"/>
-<area shape="poly" id="edge12_Node000008_Node000013" title=" " alt="" coords="363,362,463,384,458,385,363,367"/>
-<area shape="rect" id="Node000014" href="$classthid_1_1PicoBluetoothHIDOutput.html" title="Common implementation of PicoBTHIDOutput and PicoBLEHIDOutput: use one of those." alt="" coords="426,437,638,465"/>
-<area shape="poly" id="edge13_Node000008_Node000014" title=" " alt="" coords="362,363,379,372,395,384,404,398,413,410,427,422,456,437,451,437,425,427,409,414,400,401,391,388,377,376,362,368"/>
-<area shape="rect" id="Node000017" href="$classthid_1_1TinyUSBHIDOutput.html" title="The board appears to the PC as a USB keyboard/mouse/consumer/gamepad device. Select the descriptor pa..." alt="" coords="444,489,621,517"/>
-<area shape="poly" id="edge16_Node000008_Node000017" title=" " alt="" coords="362,361,380,372,392,385,399,398,405,425,410,451,417,463,428,474,448,489,443,488,424,479,412,466,405,452,399,426,394,400,387,388,376,376,362,366"/>
-<area shape="rect" id="Node000015" href="$classthid_1_1PicoBLEHIDOutput.html" title="The Pico W appears as a BLE keyboard/mouse/consumer/gamepad device." alt="" coords="686,412,860,440"/>
-<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="653,436,689,435,683,435,654,441"/>
-<area shape="rect" id="Node000016" href="$classthid_1_1PicoBTHIDOutput.html" title="The Pico W appears as a Bluetooth Classic keyboard/mouse/consumer/gamepad device." alt="" coords="690,464,856,492"/>
-<area shape="poly" id="edge15_Node000014_Node000016" title=" " alt="" coords="654,462,692,469,687,469,654,467"/>
+<area shape="rect" id="Node000001" title="Destination of HID events (USB device, BLE peripheral, Stream, uinput ...)." alt="" coords="5,273,128,301"/>
+<area shape="rect" id="Node000002" href="$structthid_1_1BLEHIDOutput.html" title=" " alt="" coords="204,5,350,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="70,258,81,211,100,153,131,94,151,67,174,44,205,28,202,32,177,48,155,71,135,97,105,155,86,212,75,259"/>
+<area shape="rect" id="Node000003" href="$structthid_1_1BTHIDOutput.html" title=" " alt="" coords="207,57,346,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="74,258,88,221,108,177,137,133,174,96,208,80,205,84,177,100,141,136,113,180,92,223,79,259"/>
+<area shape="rect" id="Node000004" href="$classthid_1_1CH9350Output.html" title="Drives a CH9350L in upper computer mode (SEL low); its USB port goes to the PC." alt="" coords="202,109,352,137"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="80,259,117,202,144,173,174,148,203,135,200,139,177,152,147,176,122,205,85,261"/>
+<area shape="rect" id="Node000005" href="$classthid_1_1CallbackOutput.html" title="Calls a function for every event routed to it, so events can be processed in the sketch without writi..." alt="" coords="200,161,354,189"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="91,261,129,229,174,199,208,188,205,192,177,204,132,233,95,264"/>
+<area shape="rect" id="Node000006" href="$classthid_1_1KeyboardTextSink.html" title="Collects the characters typed on keyboards and calls a callback for each line." alt="" coords="192,213,362,241"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="123,266,175,250,218,240,214,243,176,255,127,270"/>
+<area shape="rect" id="Node000007" href="$classthid_1_1LinuxUHIDPassthroughOutput.html" title="Raw passthrough: recreates every forwarded device from its Descriptor events and sends its Raw report..." alt="" coords="176,265,378,310"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="142,285,177,286,173,289,144,289"/>
+<area shape="rect" id="Node000008" href="$classthid_1_1LinuxUInputOutput.html" title="Virtual keyboard/mouse, absolute pointer and gamepad via uinput." alt="" coords="189,333,365,361"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="124,304,176,319,219,332,214,334,175,324,126,309"/>
+<area shape="rect" id="Node000009" href="$classthid_1_1PrintOutput.html" title="Writes one text line per event to a Print, e.g. Serial." alt="" coords="213,385,341,413"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="92,309,132,341,177,370,215,386,210,387,174,375,129,346,93,314"/>
+<area shape="rect" id="Node000010" href="$classthid_1_1ReportOutput.html" title="Turns normalized events into reports of the composite descriptor." alt="" coords="206,437,348,465"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="82,312,122,369,147,398,177,422,208,438,203,440,174,427,144,402,117,372,82,317"/>
+<area shape="rect" id="Node000020" href="$classthid_1_1StreamOutput.html" title="Writes every event as a COBS frame (see FrameCodec.h) to a Print." alt="" coords="204,489,350,517"/>
+<area shape="poly" id="edge19_Node000001_Node000020" title=" " alt="" coords="76,313,92,352,113,395,141,438,177,474,206,491,201,492,174,479,137,441,108,397,88,354,76,318"/>
+<area shape="rect" id="Node000021" href="$structthid_1_1USBHIDOutput.html" title=" " alt="" coords="202,541,352,569"/>
+<area shape="poly" id="edge20_Node000001_Node000021" title=" " alt="" coords="73,313,86,362,105,419,135,477,155,504,177,526,205,544,199,544,174,531,151,507,131,480,100,421,81,364,72,319"/>
+<area shape="rect" id="Node000011" href="$classthid_1_1Esp32USBHIDOutput.html" title="The board appears to the PC as a USB keyboard/mouse/consumer/gamepad device." alt="" coords="438,281,626,309"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="361,433,376,422,387,411,394,398,399,373,405,346,412,333,424,320,448,308,444,311,428,324,417,336,410,348,405,374,399,400,392,414,380,427,363,437"/>
+<area shape="rect" id="Node000012" href="$classthid_1_1IdfBTHIDOutput.html" title="The ESP32 appears as a Bluetooth Classic keyboard/mouse/consumer/gamepad device. Discoverable while n..." alt="" coords="454,333,610,361"/>
+<area shape="poly" id="edge11_Node000010_Node000012" title=" " alt="" coords="361,430,377,422,391,410,400,398,409,384,425,372,456,360,451,363,427,376,413,388,404,401,395,414,379,427,363,435"/>
+<area shape="rect" id="Node000013" href="$classthid_1_1LinuxBLEHIDOutput.html" title="Makes the Linux PC a BLE keyboard / mouse / consumer control / gamepad." alt="" coords="442,385,623,413"/>
+<area shape="poly" id="edge12_Node000010_Node000013" title=" " alt="" coords="362,431,463,413,458,415,363,436"/>
+<area shape="rect" id="Node000014" href="$classthid_1_1LinuxUHIDOutput.html" title="Creates one virtual HID device with the composite descriptor (see HIDDescriptors.h) and sends the nor..." alt="" coords="448,437,616,465"/>
+<area shape="poly" id="edge13_Node000010_Node000014" title=" " alt="" coords="363,449,450,450,445,452,364,454"/>
+<area shape="rect" id="Node000015" href="$classthid_1_1NimBLEHIDOutput.html" title="Advertises as a BLE HID device and sends the events as reports to the connected host." alt="" coords="446,489,619,517"/>
+<area shape="poly" id="edge14_Node000010_Node000015" title=" " alt="" coords="363,466,463,488,458,489,363,471"/>
+<area shape="rect" id="Node000016" href="$classthid_1_1PicoBluetoothHIDOutput.html" title="Common implementation of PicoBTHIDOutput and PicoBLEHIDOutput: use one of those." alt="" coords="426,541,638,569"/>
+<area shape="poly" id="edge15_Node000010_Node000016" title=" " alt="" coords="362,467,379,476,395,488,404,502,413,514,427,526,456,541,451,541,425,531,409,518,400,505,391,492,377,480,362,472"/>
+<area shape="rect" id="Node000019" href="$classthid_1_1TinyUSBHIDOutput.html" title="The board appears to the PC as a USB keyboard/mouse/consumer/gamepad device. Select the descriptor pa..." alt="" coords="444,593,621,621"/>
+<area shape="poly" id="edge18_Node000010_Node000019" title=" " alt="" coords="362,465,380,476,392,489,399,502,405,529,410,555,417,567,428,578,448,593,443,592,424,583,412,570,405,556,399,530,394,504,387,492,376,480,362,470"/>
+<area shape="rect" id="Node000017" href="$classthid_1_1PicoBLEHIDOutput.html" title="The Pico W appears as a BLE keyboard/mouse/consumer/gamepad device." alt="" coords="686,516,860,544"/>
+<area shape="poly" id="edge16_Node000016_Node000017" title=" " alt="" coords="653,540,689,539,683,539,654,545"/>
+<area shape="rect" id="Node000018" href="$classthid_1_1PicoBTHIDOutput.html" title="The Pico W appears as a Bluetooth Classic keyboard/mouse/consumer/gamepad device." alt="" coords="690,568,856,596"/>
+<area shape="poly" id="edge17_Node000016_Node000018" title=" " alt="" coords="654,566,692,573,687,573,654,571"/>
 </map>

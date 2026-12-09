@@ -19,6 +19,7 @@ var searchData=
   ['thid_5fstream_5fheartbeat_5fms_16',['THID_STREAM_HEARTBEAT_MS',['../TinyHIDConfig_8h.html#ab2b59eff484446b1b7270c8137b8b03a',1,'TinyHIDConfig.h']]],
   ['thid_5fstream_5fread_5fchunk_17',['THID_STREAM_READ_CHUNK',['../TinyHIDConfig_8h.html#a47ecf33e22cef129871b7e8604a9a2b4',1,'TinyHIDConfig.h']]],
   ['thid_5fstream_5ftimeout_5fms_18',['THID_STREAM_TIMEOUT_MS',['../TinyHIDConfig_8h.html#a2ec3a2e1f569b39617833cc9721f7364',1,'TinyHIDConfig.h']]],
-  ['thid_5funsupported_19',['THID_UNSUPPORTED',['../Unsupported_8h.html#aed7a32850fab38ad28b5739f49caf4fe',1,'Unsupported.h']]],
-  ['thid_5fusb_5fhost_5finterfaces_20',['THID_USB_HOST_INTERFACES',['../Esp32USBHIDInput_8h.html#ab3accc08cf683d99698952c633bbb62c',1,'THID_USB_HOST_INTERFACES:&#160;Esp32USBHIDInput.h'],['../TinyUSBHIDInput_8h.html#ab3accc08cf683d99698952c633bbb62c',1,'THID_USB_HOST_INTERFACES:&#160;TinyUSBHIDInput.h']]]
+  ['thid_5funsupported_5finput_19',['THID_UNSUPPORTED_INPUT',['../Unsupported_8h.html#a727db2fcc1c7107a15bc6dcb8d8fc4b0',1,'Unsupported.h']]],
+  ['thid_5funsupported_5foutput_20',['THID_UNSUPPORTED_OUTPUT',['../Unsupported_8h.html#a931e191590e74ed0102b661f9076e58d',1,'Unsupported.h']]],
+  ['thid_5fusb_5fhost_5finterfaces_21',['THID_USB_HOST_INTERFACES',['../Esp32USBHIDInput_8h.html#ab3accc08cf683d99698952c633bbb62c',1,'THID_USB_HOST_INTERFACES:&#160;Esp32USBHIDInput.h'],['../TinyUSBHIDInput_8h.html#ab3accc08cf683d99698952c633bbb62c',1,'THID_USB_HOST_INTERFACES:&#160;TinyUSBHIDInput.h']]]
 ];

@@ -141,7 +141,7 @@ Processing events in your own code</h1>
 Example: keyboard and mouse at the same time</h2>
 <p>On the ESP32, one <span class="tt">BLEHIDInput</span> connects to up to 3 BLE devices, e.g. a keyboard and a mouse (on the Pico W to one). A single <span class="tt">CallbackOutput</span> receives the events of both; <span class="tt">e.type</span> tells them apart and <span class="tt">e.device</span> says which device sent them:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &quot;<a class="code" href="TinyHID_8h.html">TinyHID.h</a>&quot;</span></div>
-<div class="line"><span class="preprocessor">#include &quot;<a class="code" href="BLE_8h.html">TinyHID/BLE.h</a>&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &quot;<a class="code" href="BLEHIDInput_8h.html">TinyHID/BLEHIDInput.h</a>&quot;</span></div>
 <div class="line"> </div>
 <div class="line">BLEHIDInput bleIn;             <span class="comment">// BLE keyboard + mouse</span></div>
 <div class="line">HIDBridge bridge;</div>
@@ -173,7 +173,7 @@ Example: keyboard and mouse at the same time</h2>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">void</span> loop() { bridge.loop(); }</div>
 <div class="ttc" id="aArduinoShim_8h_html_a711433f47d6a5c5f489c02db80597c89"><div class="ttname"><a href="ArduinoShim_8h.html#a711433f47d6a5c5f489c02db80597c89">Serial</a></div><div class="ttdeci">StdioSerial Serial</div><div class="ttdef"><b>Definition</b> <a href="ArduinoShim_8h_source.html#l00159">ArduinoShim.h:159</a></div></div>
-<div class="ttc" id="aBLE_8h_html"><div class="ttname"><a href="BLE_8h.html">BLE.h</a></div><div class="ttdoc">BLEHIDInput and BLEHIDOutput: BLE HID host and device on every platform that has one.</div></div>
+<div class="ttc" id="aBLEHIDInput_8h_html"><div class="ttname"><a href="BLEHIDInput_8h.html">BLEHIDInput.h</a></div><div class="ttdoc">BLEHIDInput: BLE HID host (connects to BLE keyboards, mice ...), with the implementation for the curr...</div></div>
 <div class="ttc" id="aTinyHID_8h_html"><div class="ttname"><a href="TinyHID_8h.html">TinyHID.h</a></div><div class="ttdoc">Header-only HID bridge: keyboard, mouse, consumer and gamepad events from BLE, Bluetooth Classic,...</div></div>
 </div><!-- fragment --><ul>
 <li>Put the keyboard into pairing mode until it is connected, then the mouse. Bonded devices reconnect by themselves after a restart.</li>

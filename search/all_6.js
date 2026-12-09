@@ -26,5 +26,6 @@ var searchData=
   ['frameparser_23',['FrameParser',['../classthid_1_1ch9350proto_1_1FrameParser.html',1,'thid::ch9350proto']]],
   ['framereader_24',['FrameReader',['../classthid_1_1FrameReader.html',1,'thid']]],
   ['frames_25',['frames',['../classthid_1_1StreamInput.html#aca08e2f5d95b567f46199c818eab1e0f',1,'thid::StreamInput']]],
-  ['framesize_26',['frameSize',['../classthid_1_1FrameReader.html#a0fcd581af6ccccb1828c873a45f7a228',1,'thid::FrameReader']]]
+  ['framesize_26',['frameSize',['../classthid_1_1FrameReader.html#a0fcd581af6ccccb1828c873a45f7a228',1,'thid::FrameReader']]],
+  ['framing_27',['Framing',['../md_docs_2stream.html#framing',1,'']]]
 ];

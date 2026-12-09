@@ -1,13 +1,17 @@
 <map id="src/TinyHID/stream/StreamOutput.h" name="src/TinyHID/stream/StreamOutput.h">
-<area shape="rect" id="Node000001" title="Sends events as frames to any Arduino Print/Stream (Serial, WiFiClient, ...)." alt="" coords="180,5,327,50"/>
-<area shape="rect" id="Node000002" href="$TinyHID_8h.html" title="Header&#45;only HID bridge: keyboard, mouse, consumer and gamepad events from BLE, Bluetooth Classic,..." alt="" coords="199,98,308,126"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="255,63,256,98,251,96,252,68"/>
-<area shape="rect" id="Node000003" href="$BLE_8h.html" title="BLEHIDInput and BLEHIDOutput: BLE HID host and device on every platform that has one." alt="" coords="5,174,142,201"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="206,134,107,176,104,171,209,130"/>
-<area shape="rect" id="Node000004" href="$Bluetooth_8h.html" title="BTHIDInput and BTHIDOutput: Bluetooth Classic HID host and device." alt="" coords="166,174,341,201"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="255,139,256,174,251,172,252,144"/>
-<area shape="rect" id="Node000005" href="$USB_8h.html" title="USBHIDInput and USBHIDOutput: USB host for keyboards and mice, and USB HID device." alt="" coords="365,174,504,201"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="300,129,405,173,400,174,300,135"/>
-<area shape="rect" id="Node000006" href="$Esp32USBHIDOutput_8h.html" title="USB HID device on ESP32&#45;S2/S3/P4 with the USB library of arduino&#45;esp32." alt="" coords="347,249,523,294"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="437,215,437,250,433,247,433,219"/>
+<area shape="rect" id="Node000001" title="Sends events as frames to any Arduino Print/Stream (Serial, WiFiClient, ...)." alt="" coords="580,5,726,50"/>
+<area shape="rect" id="Node000002" href="$TinyHID_8h.html" title="Header&#45;only HID bridge: keyboard, mouse, consumer and gamepad events from BLE, Bluetooth Classic,..." alt="" coords="598,98,707,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="654,64,655,99,651,96,651,68"/>
+<area shape="rect" id="Node000003" href="$BLEHIDInput_8h.html" title="BLEHIDInput: BLE HID host (connects to BLE keyboards, mice ...), with the implementation for the curr..." alt="" coords="5,174,199,201"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="583,125,199,176,199,171,583,120"/>
+<area shape="rect" id="Node000004" href="$BLEHIDOutput_8h.html" title="BLEHIDOutput: BLE HID device (the board appears as BLE keyboard/mouse), with the implementation for t..." alt="" coords="222,174,427,201"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="586,128,384,176,383,170,581,129"/>
+<area shape="rect" id="Node000005" href="$BTHIDInput_8h.html" title="BTHIDInput: Bluetooth Classic HID host, with the implementation for the current board." alt="" coords="452,174,638,201"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="623,134,565,176,563,171,618,135"/>
+<area shape="rect" id="Node000006" href="$BTHIDOutput_8h.html" title="BTHIDOutput: Bluetooth Classic HID device, with the implementation for the current board." alt="" coords="662,174,859,201"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="685,132,744,174,739,173,684,137"/>
+<area shape="rect" id="Node000007" href="$USBHIDInput_8h.html" title="USBHIDInput: USB host for keyboards, mice and gamepads, with the implementation for the current board..." alt="" coords="884,174,1080,201"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="723,126,925,173,920,173,722,131"/>
+<area shape="rect" id="Node000008" href="$USBHIDOutput_8h.html" title="USBHIDOutput: USB HID device (the board appears as USB keyboard/mouse), with the implementation for t..." alt="" coords="1104,174,1311,201"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="722,120,1110,173,1105,173,722,125"/>
 </map>

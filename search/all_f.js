@@ -12,10 +12,11 @@ var searchData=
   ['operator_20bool_9',['operator bool',['../classStdioSerial.html#af069071fbb8b19632041cfe2b4739cec',1,'StdioSerial']]],
   ['operator_3d_10',['operator=',['../classthid_1_1Lock.html#a660acd3eb82c21ea0073c99c24b7e3a8',1,'thid::Lock']]],
   ['other_11',['Other',['../classthid_1_1HIDReportParser.html#a20ff5767ee30fc055cf1dfbe4947fe2ca6311ae17c1ee52b36e68aaf4ad066387',1,'thid::HIDReportParser']]],
-  ['output_12',['output',['../classthid_1_1HIDBridge.html#a20f0b662c18ff46963f08ca90f2ed2a0',1,'thid::HIDBridge']]],
-  ['outputcount_13',['outputCount',['../classthid_1_1HIDBridge.html#aa69878ecd679350a342079e480f2530d',1,'thid::HIDBridge']]],
-  ['outputs_14',['Supported inputs and outputs',['../md_docs_2platforms.html#supported-inputs-and-outputs',1,'']]],
-  ['over_20a_20stream_15',['Forwarding over a Stream',['../md_docs_2stream.html',1,'']]],
-  ['own_20code_16',['Processing events in your own code',['../md_docs_2events.html#processing-events-in-your-own-code',1,'']]],
-  ['own_20link_17',['Using your own link',['../md_docs_2ps2.html#using-your-own-link',1,'']]]
+  ['other_20languages_12',['Other languages',['../md_docs_2stream.html#other-languages',1,'']]],
+  ['output_13',['output',['../classthid_1_1HIDBridge.html#a20f0b662c18ff46963f08ca90f2ed2a0',1,'thid::HIDBridge']]],
+  ['outputcount_14',['outputCount',['../classthid_1_1HIDBridge.html#aa69878ecd679350a342079e480f2530d',1,'thid::HIDBridge']]],
+  ['outputs_15',['Supported inputs and outputs',['../md_docs_2platforms.html#supported-inputs-and-outputs',1,'']]],
+  ['over_20a_20stream_16',['Forwarding over a Stream',['../md_docs_2stream.html',1,'']]],
+  ['own_20code_17',['Processing events in your own code',['../md_docs_2events.html#processing-events-in-your-own-code',1,'']]],
+  ['own_20link_18',['Using your own link',['../md_docs_2ps2.html#using-your-own-link',1,'']]]
 ];

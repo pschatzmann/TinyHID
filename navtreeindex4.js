@@ -1,5 +1,12 @@
 var NAVTREEINDEX4 =
 {
+"classthid_1_1PicoBluetoothHIDInput.html#adce9df8f29f75a838904b66358fc470a":[14,0,0,52,0],
+"classthid_1_1PicoBluetoothHIDOutput.html":[13,0,0,60],
+"classthid_1_1PicoBluetoothHIDOutput.html":[14,0,0,55],
+"classthid_1_1PicoBluetoothHIDOutput.html#a338f7acfbdda0e0154a9828f2d8052f6":[13,0,0,60,4],
+"classthid_1_1PicoBluetoothHIDOutput.html#a338f7acfbdda0e0154a9828f2d8052f6":[14,0,0,55,4],
+"classthid_1_1PicoBluetoothHIDOutput.html#a880667b3bde5e7e1ef5a9cff5ce81d4f":[13,0,0,60,0],
+"classthid_1_1PicoBluetoothHIDOutput.html#a880667b3bde5e7e1ef5a9cff5ce81d4f":[14,0,0,55,0],
 "classthid_1_1PicoBluetoothHIDOutput.html#ac63c71587c1d78d9283ebc12f5e78dc7":[13,0,0,60,2],
 "classthid_1_1PicoBluetoothHIDOutput.html#ac63c71587c1d78d9283ebc12f5e78dc7":[14,0,0,55,2],
 "classthid_1_1PicoBluetoothHIDOutput.html#ac8006ef90d0ade42ca3d6053cc7993eb":[13,0,0,60,3],
@@ -242,12 +249,5 @@ var NAVTREEINDEX4 =
 "classthid_1_1ch9350proto_1_1FrameParser.html#a0ae956fd58066fc06681311d4f8182c6":[14,0,0,0,0,4],
 "classthid_1_1ch9350proto_1_1FrameParser.html#a0c8ea4282c368c274a120728ac11a494":[13,0,0,0,0,0],
 "classthid_1_1ch9350proto_1_1FrameParser.html#a0c8ea4282c368c274a120728ac11a494":[14,0,0,0,0,0],
-"classthid_1_1ch9350proto_1_1FrameParser.html#a56548469f60e6232a767897e50822eff":[13,0,0,0,0,2],
-"classthid_1_1ch9350proto_1_1FrameParser.html#a56548469f60e6232a767897e50822eff":[14,0,0,0,0,2],
-"classthid_1_1ch9350proto_1_1FrameParser.html#a7b2f4a68dc38ed9e842c34b43d13de3e":[13,0,0,0,0,3],
-"classthid_1_1ch9350proto_1_1FrameParser.html#a7b2f4a68dc38ed9e842c34b43d13de3e":[14,0,0,0,0,3],
-"classthid_1_1ch9350proto_1_1FrameParser.html#ac791eecf93e20a9b6d30e9a93d8d117a":[13,0,0,0,0,1],
-"classthid_1_1ch9350proto_1_1FrameParser.html#ac791eecf93e20a9b6d30e9a93d8d117a":[14,0,0,0,0,1],
-"classthid_1_1ch9350proto_1_1FrameParser.html#acb17328727f94ec3caf4b3bf8ea7a165":[13,0,0,0,0,5],
-"classthid_1_1ch9350proto_1_1FrameParser.html#acb17328727f94ec3caf4b3bf8ea7a165":[14,0,0,0,0,5]
+"classthid_1_1ch9350proto_1_1FrameParser.html#a56548469f60e6232a767897e50822eff":[13,0,0,0,0,2]
 };

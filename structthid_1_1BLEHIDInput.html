@@ -93,16 +93,60 @@ $(function(){initNavTree('structthid_1_1BLEHIDInput.html','','structthid_1_1BLEH
 </div><!--header-->
 <div class="contents">
 
-<p><code>#include &lt;<a class="el" href="BLE_8h_source.html">BLE.h</a>&gt;</code></p>
+<p><code>#include &lt;<a class="el" href="BLEHIDInput_8h_source.html">BLEHIDInput.h</a>&gt;</code></p>
+<div class="dynheader">
+Inheritance diagram for thid::BLEHIDInput:</div>
+<div class="dyncontent">
+<div class="center"><img src="structthid_1_1BLEHIDInput__inherit__graph.png" border="0" usemap="#athid_1_1BLEHIDInput_inherit__map" loading="lazy" alt="Inheritance graph"/></div>
+<map name="athid_1_1BLEHIDInput_inherit__map" id="athid_1_1BLEHIDInput_inherit__map">
+<area shape="rect" title=" " alt="" coords="5,81,141,109"/>
+<area shape="rect" href="classthid_1_1HIDInput.html" title="Source of HID events." alt="" coords="17,5,129,33"/>
+<area shape="poly" title=" " alt="" coords="75,47,76,81,70,80,71,51"/>
+</map>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
+<div class="dynheader">
+Collaboration diagram for thid::BLEHIDInput:</div>
+<div class="dyncontent">
+<div class="center"><img src="structthid_1_1BLEHIDInput__coll__graph.png" border="0" usemap="#athid_1_1BLEHIDInput_coll__map" loading="lazy" alt="Collaboration graph"/></div>
+<map name="athid_1_1BLEHIDInput_coll__map" id="athid_1_1BLEHIDInput_coll__map">
+<area shape="rect" title=" " alt="" coords="5,81,141,109"/>
+<area shape="rect" href="classthid_1_1HIDInput.html" title="Source of HID events." alt="" coords="17,5,129,33"/>
+<area shape="poly" title=" " alt="" coords="75,47,76,81,70,80,71,51"/>
+</map>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a38c1699bae528432b269b2de4f2cb4f7" id="r_a38c1699bae528432b269b2de4f2cb4f7"><td class="memTemplParams" colspan="2">template&lt;typename... Args&gt; </td></tr>
 <tr class="memitem:a38c1699bae528432b269b2de4f2cb4f7 template"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a38c1699bae528432b269b2de4f2cb4f7">BLEHIDInput</a> (Args &amp;&amp;...)</td></tr>
+<tr class="memitem:ab2921c242966f003e7d21a968e954d16" id="r_ab2921c242966f003e7d21a968e954d16"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab2921c242966f003e7d21a968e954d16">begin</a> () override</td></tr>
+<tr class="memdesc:ab2921c242966f003e7d21a968e954d16"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts the input; returns false if it could not be started.  <br /></td></tr>
+<tr class="memitem:af4cf301286a08468a01b72436234d671" id="r_af4cf301286a08468a01b72436234d671"><td class="memItemLeft" align="right" valign="top">const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af4cf301286a08468a01b72436234d671">name</a> () const override</td></tr>
+<tr class="memdesc:af4cf301286a08468a01b72436234d671"><td class="mdescLeft">&#160;</td><td class="mdescRight">Short name for logging.  <br /></td></tr>
+<tr class="inherit_header pub_methods_classthid_1_1HIDInput"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classthid_1_1HIDInput')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classthid_1_1HIDInput.html">thid::HIDInput</a></td></tr>
+<tr class="memitem:a1c626944ef0269a8c8b2becf74db7697 inherit pub_methods_classthid_1_1HIDInput" id="r_a1c626944ef0269a8c8b2becf74db7697"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthid_1_1HIDInput.html#a1c626944ef0269a8c8b2becf74db7697">~HIDInput</a> ()=default</td></tr>
+<tr class="memitem:ad5bc6fb38075711371c1c303e1c569b5 inherit pub_methods_classthid_1_1HIDInput" id="r_ad5bc6fb38075711371c1c303e1c569b5"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthid_1_1HIDInput.html#ad5bc6fb38075711371c1c303e1c569b5">end</a> ()</td></tr>
+<tr class="memdesc:ad5bc6fb38075711371c1c303e1c569b5 inherit pub_methods_classthid_1_1HIDInput"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stops the input.  <br /></td></tr>
+<tr class="memitem:ac1e0ae35d59ef6f2ebb14d47ef9729b8 inherit pub_methods_classthid_1_1HIDInput" id="r_ac1e0ae35d59ef6f2ebb14d47ef9729b8"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthid_1_1HIDInput.html#ac1e0ae35d59ef6f2ebb14d47ef9729b8">loop</a> ()</td></tr>
+<tr class="memdesc:ac1e0ae35d59ef6f2ebb14d47ef9729b8 inherit pub_methods_classthid_1_1HIDInput"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called from <a class="el" href="classthid_1_1HIDBridge.html#ac5ff0fb1c209c9504f905c715e67214f" title="Polls inputs and outputs and dispatches the queued events. Call it often from loop().">HIDBridge::loop()</a>: poll devices here if needed.  <br /></td></tr>
+<tr class="memitem:a3532bc05ad8975b2cf18255e6de2ce05 inherit pub_methods_classthid_1_1HIDInput" id="r_a3532bc05ad8975b2cf18255e6de2ce05"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthid_1_1HIDInput.html#a3532bc05ad8975b2cf18255e6de2ce05">isConnected</a> () const</td></tr>
+<tr class="memdesc:a3532bc05ad8975b2cf18255e6de2ce05 inherit pub_methods_classthid_1_1HIDInput"><td class="mdescLeft">&#160;</td><td class="mdescRight">True while at least one device (or the peer) is connected.  <br /></td></tr>
+<tr class="memitem:a6e8601c03f4b2d64a2b30d9f97a32947 inherit pub_methods_classthid_1_1HIDInput" id="r_a6e8601c03f4b2d64a2b30d9f97a32947"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthid_1_1HIDInput.html#a6e8601c03f4b2d64a2b30d9f97a32947">setSink</a> (<a class="el" href="classthid_1_1HIDEventSink.html">HIDEventSink</a> *sink, uint8_t <a class="el" href="classthid_1_1HIDInput.html#aa04f73b000c21e47cdadda47a0abf48b">id</a>)</td></tr>
+<tr class="memdesc:a6e8601c03f4b2d64a2b30d9f97a32947 inherit pub_methods_classthid_1_1HIDInput"><td class="mdescLeft">&#160;</td><td class="mdescRight">Connects the input to a sink (done by <a class="el" href="classthid_1_1HIDBridge.html#a800bef2aca8186ea5337ffca8fcd5b94" title="Adds an input; returns its id (used in route()) or -1 if there is no space.">HIDBridge::addInput()</a>); <span class="tt"><a class="el" href="classthid_1_1HIDInput.html#aa04f73b000c21e47cdadda47a0abf48b" title="Index of this input in the bridge.">id</a></span> becomes <a class="el" href="structthid_1_1HIDEvent.html#a7096bbf6ac9307c788d9c583488b1648">HIDEvent::source</a>.  <br /></td></tr>
+<tr class="memitem:aa04f73b000c21e47cdadda47a0abf48b inherit pub_methods_classthid_1_1HIDInput" id="r_aa04f73b000c21e47cdadda47a0abf48b"><td class="memItemLeft" align="right" valign="top">uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthid_1_1HIDInput.html#aa04f73b000c21e47cdadda47a0abf48b">id</a> () const</td></tr>
+<tr class="memdesc:aa04f73b000c21e47cdadda47a0abf48b inherit pub_methods_classthid_1_1HIDInput"><td class="mdescLeft">&#160;</td><td class="mdescRight">Index of this input in the bridge.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
+Additional Inherited Members</h2></td></tr>
+<tr class="inherit_header pro_methods_classthid_1_1HIDInput"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_methods_classthid_1_1HIDInput')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Protected Member Functions inherited from <a class="el" href="classthid_1_1HIDInput.html">thid::HIDInput</a></td></tr>
+<tr class="memitem:a2fd4d030015043d21f6abc625c5d1ec9 inherit pro_methods_classthid_1_1HIDInput" id="r_a2fd4d030015043d21f6abc625c5d1ec9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthid_1_1HIDInput.html#a2fd4d030015043d21f6abc625c5d1ec9">emit</a> (<a class="el" href="structthid_1_1HIDEvent.html">HIDEvent</a> event)</td></tr>
+<tr class="memdesc:a2fd4d030015043d21f6abc625c5d1ec9 inherit pro_methods_classthid_1_1HIDInput"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hands an event to the sink; <span class="tt">source</span> is set to the id of this input.  <br /></td></tr>
+<tr class="memitem:ab5627a89acf6e9aeb9de2def6b71580d inherit pro_methods_classthid_1_1HIDInput" id="r_ab5627a89acf6e9aeb9de2def6b71580d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classthid_1_1HIDInput.html#ab5627a89acf6e9aeb9de2def6b71580d">emitDescriptor</a> (const uint8_t *desc, size_t len, uint8_t device)</td></tr>
+<tr class="memdesc:ab5627a89acf6e9aeb9de2def6b71580d inherit pro_methods_classthid_1_1HIDInput"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sends the descriptor of a device as Descriptor events (for raw passthrough).  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="BLE_8h_source.html#l00080">80</a> of file <a class="el" href="BLE_8h_source.html">BLE.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="BLEHIDInput_8h_source.html#l00060">60</a> of file <a class="el" href="BLEHIDInput_8h_source.html">BLEHIDInput.h</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a38c1699bae528432b269b2de4f2cb4f7" name="a38c1699bae528432b269b2de4f2cb4f7"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a38c1699bae528432b269b2de4f2cb4f7">&#9670;&#160;</a></span>BLEHIDInput()</h2>
@@ -129,12 +173,75 @@ template&lt;typename... Args&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="BLE_8h_source.html#l00080">80</a> of file <a class="el" href="BLE_8h_source.html">BLE.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="BLEHIDInput_8h_source.html#l00060">60</a> of file <a class="el" href="BLEHIDInput_8h_source.html">BLEHIDInput.h</a>.</p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="ab2921c242966f003e7d21a968e954d16" name="ab2921c242966f003e7d21a968e954d16"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2921c242966f003e7d21a968e954d16">&#9670;&#160;</a></span>begin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool thid::BLEHIDInput::begin </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Starts the input; returns false if it could not be started. </p>
+
+<p>Implements <a class="el" href="classthid_1_1HIDInput.html#a39b9cd67b4c6220e1ed7979bb559e9a2">thid::HIDInput</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="BLEHIDInput_8h_source.html#l00060">60</a> of file <a class="el" href="BLEHIDInput_8h_source.html">BLEHIDInput.h</a>.</p>
+
+</div>
+</div>
+<a id="af4cf301286a08468a01b72436234d671" name="af4cf301286a08468a01b72436234d671"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af4cf301286a08468a01b72436234d671">&#9670;&#160;</a></span>name()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const char * thid::BLEHIDInput::name </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Short name for logging. </p>
+
+<p>Implements <a class="el" href="classthid_1_1HIDInput.html#a43ee687f5931db67eb218b0669195284">thid::HIDInput</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="BLEHIDInput_8h_source.html#l00060">60</a> of file <a class="el" href="BLEHIDInput_8h_source.html">BLEHIDInput.h</a>.</p>
 
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>src/TinyHID/<a class="el" href="BLE_8h_source.html">BLE.h</a></li>
+<li>src/TinyHID/<a class="el" href="BLEHIDInput_8h_source.html">BLEHIDInput.h</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

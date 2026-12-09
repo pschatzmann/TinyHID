@@ -93,30 +93,49 @@ $(function(){initNavTree('Unsupported_8h_source.html','',''); });
 </div><!--header-->
 <div class="contents">
 <a href="Unsupported_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span><span class="preprocessor"></span></div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacethid.html">thid</a> {</div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span></div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span>... T&gt;</div>
-<div class="foldopen" id="foldopen00011" data-start="{" data-end="};">
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="structthid_1_1DependentFalse.html">   11</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structthid_1_1DependentFalse.html">DependentFalse</a> {</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="structthid_1_1DependentFalse.html#a20bb674a91dfa5d8d0c296bc53690107">   12</a></span>  <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_variable" href="structthid_1_1DependentFalse.html#a20bb674a91dfa5d8d0c296bc53690107">value</a> = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>};</div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="HIDInput_8h.html">HIDInput.h</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="HIDOutput_8h.html">HIDOutput.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacethid.html">thid</a> {</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span>... T&gt;</div>
+<div class="foldopen" id="foldopen00013" data-start="{" data-end="};">
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="structthid_1_1DependentFalse.html">   13</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structthid_1_1DependentFalse.html">DependentFalse</a> {</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="structthid_1_1DependentFalse.html#a20bb674a91dfa5d8d0c296bc53690107">   14</a></span>  <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_variable" href="structthid_1_1DependentFalse.html#a20bb674a91dfa5d8d0c296bc53690107">value</a> = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>};</div>
 </div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>}  <span class="comment">// namespace thid</span></div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span></div>
-<div class="foldopen" id="foldopen00021" data-start="" data-end="">
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="Unsupported_8h.html#aed7a32850fab38ad28b5739f49caf4fe">   21</a></span><span class="preprocessor">#define THID_UNSUPPORTED(Name, Message)                                        \</span></div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="preprocessor">  struct Name {                                                                \</span></div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="preprocessor">    template &lt;typename... Args&gt;                                                \</span></div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="preprocessor">    explicit Name(Args&amp;&amp;...) {                                                 \</span></div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="preprocessor">      static_assert(::thid::DependentFalse&lt;Args...&gt;::value, #Name &quot;: &quot; Message); \</span></div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="preprocessor">    }                                                                          \</span></div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="preprocessor">  }</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span> </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>}  <span class="comment">// namespace thid</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span></div>
+<div class="foldopen" id="foldopen00023" data-start="" data-end="">
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="Unsupported_8h.html#a727db2fcc1c7107a15bc6dcb8d8fc4b0">   23</a></span><span class="preprocessor">#define THID_UNSUPPORTED_INPUT(Name, Message)                                    \</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="preprocessor">  struct Name : public ::thid::HIDInput {                                        \</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="preprocessor">    template &lt;typename... Args&gt;                                                  \</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="preprocessor">    explicit Name(Args&amp;&amp;...) {                                                   \</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="preprocessor">      static_assert(::thid::DependentFalse&lt;Args...&gt;::value, #Name &quot;: &quot; Message); \</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor">    }                                                                            \</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="preprocessor">    bool begin() override { return false; }                                      \</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="preprocessor">    const char* name() const override { return #Name; }                          \</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">  }</span></div>
 </div>
-<div class="ttc" id="anamespacethid_html"><div class="ttname"><a href="namespacethid.html">thid</a></div><div class="ttdoc">All classes of TinyHID: the HIDBridge, its inputs and outputs, and the event types.</div><div class="ttdef"><b>Definition</b> <a href="BLE_8h_source.html#l00079">BLE.h:79</a></div></div>
-<div class="ttc" id="astructthid_1_1DependentFalse_html"><div class="ttname"><a href="structthid_1_1DependentFalse.html">thid::DependentFalse</a></div><div class="ttdoc">Always false, but only known when the template is instantiated (for static_assert).</div><div class="ttdef"><b>Definition</b> <a href="#l00011">Unsupported.h:11</a></div></div>
-<div class="ttc" id="astructthid_1_1DependentFalse_html_a20bb674a91dfa5d8d0c296bc53690107"><div class="ttname"><a href="structthid_1_1DependentFalse.html#a20bb674a91dfa5d8d0c296bc53690107">thid::DependentFalse::value</a></div><div class="ttdeci">static constexpr bool value</div><div class="ttdef"><b>Definition</b> <a href="#l00012">Unsupported.h:12</a></div></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span></div>
+<div class="foldopen" id="foldopen00034" data-start="" data-end="">
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="Unsupported_8h.html#a931e191590e74ed0102b661f9076e58d">   34</a></span><span class="preprocessor">#define THID_UNSUPPORTED_OUTPUT(Name, Message)                                   \</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="preprocessor">  struct Name : public ::thid::HIDOutput {                                       \</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="preprocessor">    template &lt;typename... Args&gt;                                                  \</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="preprocessor">    explicit Name(Args&amp;&amp;...) {                                                   \</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="preprocessor">      static_assert(::thid::DependentFalse&lt;Args...&gt;::value, #Name &quot;: &quot; Message); \</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="preprocessor">    }                                                                            \</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="preprocessor">    bool begin() override { return false; }                                      \</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="preprocessor">    const char* name() const override { return #Name; }                          \</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="preprocessor">    bool write(const ::thid::HIDEvent&amp;) override { return false; }               \</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="preprocessor">  }</span></div>
+</div>
+<div class="ttc" id="aHIDInput_8h_html"><div class="ttname"><a href="HIDInput_8h.html">HIDInput.h</a></div><div class="ttdoc">Base class of all event sources (BLE, Bluetooth, USB, Stream, CH9350, Linux ...).</div></div>
+<div class="ttc" id="aHIDOutput_8h_html"><div class="ttname"><a href="HIDOutput_8h.html">HIDOutput.h</a></div><div class="ttdoc">Base class of all event destinations.</div></div>
+<div class="ttc" id="anamespacethid_html"><div class="ttname"><a href="namespacethid.html">thid</a></div><div class="ttdoc">All classes of TinyHID: the HIDBridge, its inputs and outputs, and the event types.</div><div class="ttdef"><b>Definition</b> <a href="BLEHIDInput_8h_source.html#l00059">BLEHIDInput.h:59</a></div></div>
+<div class="ttc" id="astructthid_1_1DependentFalse_html"><div class="ttname"><a href="structthid_1_1DependentFalse.html">thid::DependentFalse</a></div><div class="ttdoc">Always false, but only known when the template is instantiated (for static_assert).</div><div class="ttdef"><b>Definition</b> <a href="#l00013">Unsupported.h:13</a></div></div>
+<div class="ttc" id="astructthid_1_1DependentFalse_html_a20bb674a91dfa5d8d0c296bc53690107"><div class="ttname"><a href="structthid_1_1DependentFalse.html#a20bb674a91dfa5d8d0c296bc53690107">thid::DependentFalse::value</a></div><div class="ttdeci">static constexpr bool value</div><div class="ttdef"><b>Definition</b> <a href="#l00014">Unsupported.h:14</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

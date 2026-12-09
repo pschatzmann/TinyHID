@@ -1,5 +1,12 @@
 var NAVTREEINDEX2 =
 {
+"classthid_1_1HIDReportParser.html#a9a331ef69f9dfb75aa861a35b218d825":[14,0,0,22,5],
+"classthid_1_1HIDReportParser.html#aaa2817fabdf44ab200e865c64e516510":[13,0,0,27,4],
+"classthid_1_1HIDReportParser.html#aaa2817fabdf44ab200e865c64e516510":[14,0,0,22,4],
+"classthid_1_1HIDReportParser.html#ab5d970e89091f1c3807b78590610b8a3":[13,0,0,27,11],
+"classthid_1_1HIDReportParser.html#ab5d970e89091f1c3807b78590610b8a3":[14,0,0,22,11],
+"classthid_1_1HIDReportParser.html#ad72104a6ecb4bb08a643d8007cce4d8d":[13,0,0,27,1],
+"classthid_1_1HIDReportParser.html#ad72104a6ecb4bb08a643d8007cce4d8d":[14,0,0,22,1],
 "classthid_1_1HIDReportParser.html#af10e521629b27030be597d1b1e0295a9":[13,0,0,27,12],
 "classthid_1_1HIDReportParser.html#af10e521629b27030be597d1b1e0295a9":[14,0,0,22,12],
 "classthid_1_1HIDReportParser.html#af966f41c47c3d4e0b66fdf31db677e27":[13,0,0,27,13],
@@ -242,12 +249,5 @@ var NAVTREEINDEX2 =
 "classthid_1_1LinuxUInputOutput.html#aa7d3edae5068298642492cb52da7b54a":[14,0,0,40,2],
 "classthid_1_1LinuxUInputOutput.html#aa9d77343bffebd63fc3860682c9411c4":[13,0,0,45,4],
 "classthid_1_1LinuxUInputOutput.html#aa9d77343bffebd63fc3860682c9411c4":[14,0,0,40,4],
-"classthid_1_1Lock.html":[13,0,0,30],
-"classthid_1_1Lock.html":[14,0,0,25],
-"classthid_1_1Lock.html#a4e6701376adeda3f87199307afdeccfe":[13,0,0,30,4],
-"classthid_1_1Lock.html#a4e6701376adeda3f87199307afdeccfe":[14,0,0,25,4],
-"classthid_1_1Lock.html#a660acd3eb82c21ea0073c99c24b7e3a8":[13,0,0,30,3],
-"classthid_1_1Lock.html#a660acd3eb82c21ea0073c99c24b7e3a8":[14,0,0,25,3],
-"classthid_1_1Lock.html#a9732f7c96486fe1d926559e87e41208f":[13,0,0,30,1],
-"classthid_1_1Lock.html#a9732f7c96486fe1d926559e87e41208f":[14,0,0,25,1]
+"classthid_1_1Lock.html":[13,0,0,30]
 };

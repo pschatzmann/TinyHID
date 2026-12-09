@@ -1,20 +1,24 @@
 <map id="src/TinyHID/core/Lock.h" name="src/TinyHID/core/Lock.h">
-<area shape="rect" id="Node000001" title="Small lock usable from tasks, other cores and (on the RP2040) interrupt context." alt="" coords="166,5,341,33"/>
-<area shape="rect" id="Node000002" href="$EventQueue_8h.html" title="Fixed size, lock protected FIFO of HIDEvents." alt="" coords="67,81,290,109"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="228,46,194,82,190,79,231,42"/>
-<area shape="rect" id="Node000009" href="$LoopbackStream_8h.html" title="In&#45;memory Stream: what is written can be read back (same device forwarding, tests)." alt="" coords="282,157,428,201"/>
-<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="275,42,305,80,347,156,342,156,301,82,275,47"/>
-<area shape="rect" id="Node000003" href="$HIDBridge_8h.html" title="Connects inputs with outputs." alt="" coords="47,165,257,193"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="171,121,159,166,154,164,169,126"/>
-<area shape="rect" id="Node000004" href="$TinyHID_8h.html" title="Header&#45;only HID bridge: keyboard, mouse, consumer and gamepad events from BLE, Bluetooth Classic,..." alt="" coords="199,249,308,277"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="181,200,240,248,235,250,180,206"/>
-<area shape="rect" id="Node000005" href="$BLE_8h.html" title="BLEHIDInput and BLEHIDOutput: BLE HID host and device on every platform that has one." alt="" coords="5,325,142,353"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="206,285,107,327,104,322,209,281"/>
-<area shape="rect" id="Node000006" href="$Bluetooth_8h.html" title="BTHIDInput and BTHIDOutput: Bluetooth Classic HID host and device." alt="" coords="166,325,341,353"/>
-<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="255,291,256,326,251,323,252,295"/>
-<area shape="rect" id="Node000007" href="$USB_8h.html" title="USBHIDInput and USBHIDOutput: USB host for keyboards and mice, and USB HID device." alt="" coords="365,325,504,353"/>
-<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="300,281,405,324,400,325,300,286"/>
-<area shape="rect" id="Node000008" href="$Esp32USBHIDOutput_8h.html" title="USB HID device on ESP32&#45;S2/S3/P4 with the USB library of arduino&#45;esp32." alt="" coords="347,401,523,445"/>
-<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="437,367,437,402,433,398,433,370"/>
-<area shape="poly" id="edge9_Node000009_Node000004" title=" " alt="" coords="318,210,271,251,268,247,314,213"/>
+<area shape="rect" id="Node000001" title="Small lock usable from tasks, other cores and (on the RP2040) interrupt context." alt="" coords="566,5,740,33"/>
+<area shape="rect" id="Node000002" href="$EventQueue_8h.html" title="Fixed size, lock protected FIFO of HIDEvents." alt="" coords="466,81,690,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="631,43,593,83,590,78,626,46"/>
+<area shape="rect" id="Node000011" href="$LoopbackStream_8h.html" title="In&#45;memory Stream: what is written can be read back (same device forwarding, tests)." alt="" coords="681,157,827,201"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="675,42,704,80,747,157,741,156,700,82,673,47"/>
+<area shape="rect" id="Node000003" href="$HIDBridge_8h.html" title="Connects inputs with outputs." alt="" coords="446,165,656,193"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="571,122,558,167,554,163,567,125"/>
+<area shape="rect" id="Node000004" href="$TinyHID_8h.html" title="Header&#45;only HID bridge: keyboard, mouse, consumer and gamepad events from BLE, Bluetooth Classic,..." alt="" coords="598,249,707,277"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="580,200,639,249,634,249,579,205"/>
+<area shape="rect" id="Node000005" href="$BLEHIDInput_8h.html" title="BLEHIDInput: BLE HID host (connects to BLE keyboards, mice ...), with the implementation for the curr..." alt="" coords="5,325,199,353"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="583,276,199,327,199,322,583,271"/>
+<area shape="rect" id="Node000006" href="$BLEHIDOutput_8h.html" title="BLEHIDOutput: BLE HID device (the board appears as BLE keyboard/mouse), with the implementation for t..." alt="" coords="222,325,427,353"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="586,280,384,327,383,322,581,280"/>
+<area shape="rect" id="Node000007" href="$BTHIDInput_8h.html" title="BTHIDInput: Bluetooth Classic HID host, with the implementation for the current board." alt="" coords="452,325,638,353"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="623,285,565,327,563,322,618,287"/>
+<area shape="rect" id="Node000008" href="$BTHIDOutput_8h.html" title="BTHIDOutput: Bluetooth Classic HID device, with the implementation for the current board." alt="" coords="662,325,859,353"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="685,284,744,325,739,324,684,289"/>
+<area shape="rect" id="Node000009" href="$USBHIDInput_8h.html" title="USBHIDInput: USB host for keyboards, mice and gamepads, with the implementation for the current board..." alt="" coords="884,325,1080,353"/>
+<area shape="poly" id="edge8_Node000004_Node000009" title=" " alt="" coords="723,277,925,324,920,324,722,283"/>
+<area shape="rect" id="Node000010" href="$USBHIDOutput_8h.html" title="USBHIDOutput: USB HID device (the board appears as USB keyboard/mouse), with the implementation for t..." alt="" coords="1104,325,1311,353"/>
+<area shape="poly" id="edge9_Node000004_Node000010" title=" " alt="" coords="722,271,1110,324,1105,325,722,276"/>
+<area shape="poly" id="edge11_Node000011_Node000004" title=" " alt="" coords="718,210,670,251,668,246,713,212"/>
 </map>

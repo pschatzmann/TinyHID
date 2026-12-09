@@ -1,0 +1,5 @@
+<map id="thid::BLEHIDOutput" name="thid::BLEHIDOutput">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,81,152,109"/>
+<area shape="rect" id="Node000002" href="$classthid_1_1HIDOutput.html" title="Destination of HID events (USB device, BLE peripheral, Stream, uinput ...)." alt="" coords="17,5,140,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="80,47,81,81,76,80,77,51"/>
+</map>
