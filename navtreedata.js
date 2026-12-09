@@ -113,14 +113,14 @@ var NAVTREE =
 
 var NAVTREEINDEX =
 [
-"ArduinoShim_8h.html",
-"classthid_1_1CH9350Output.html#ad47bf8b0ef02bb7e1c5a333364c4ce8f",
-"classthid_1_1HIDReportParser.html#a9a331ef69f9dfb75aa861a35b218d825",
-"classthid_1_1Lock.html",
-"classthid_1_1PicoBluetoothHIDInput.html#adce9df8f29f75a838904b66358fc470a",
-"classthid_1_1ch9350proto_1_1FrameParser.html#a56548469f60e6232a767897e50822eff",
-"namespacethid_1_1hidusage.html#a243e34bc34e31076a5f6494a90cb18d7",
-"structthid_1_1USBHIDOutput.html#afd73c7816dc1290b4fb68cb580de3472"
+"ArduinoBLEHIDOutput_8h.html",
+"classthid_1_1CH9350Input.html#a810b90f6a4865bd2fd65be18348a1367",
+"classthid_1_1HIDOutput.html#a6ac7103b7ae79c36df05f81fdea1d78d",
+"classthid_1_1LinuxUHIDOutput.html#ac4e146e5ffefb62045bd8e33afc4bf2c",
+"classthid_1_1PS2MouseInput.html#a05a95e5a8fae1436c3421f144be54153",
+"classthid_1_1TinyUSBHIDInput.html#a8e282107ad389d033308ed9259abfd2a",
+"namespacethid.html#afbce4c7778ef035d4cda6f5a49ed9e4cae670f125e873afb2beb03f0f408d0624",
+"structthid_1_1LinuxDeviceInfo.html#a68f3055164643c1ceb9c07394ff380a0"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

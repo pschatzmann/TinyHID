@@ -10,8 +10,9 @@ var searchData=
   ['makeraw_7',['makeRaw',['../structthid_1_1HIDEvent.html#afb524e8d21858f4d918cc197122941c7',1,'thid::HIDEvent']]],
   ['makereleaseall_8',['makeReleaseAll',['../structthid_1_1HIDEvent.html#af8dbec36cb377df5c820e0ade6c4838b',1,'thid::HIDEvent']]],
   ['matches_9',['matches',['../classthid_1_1LinuxDeviceFinder.html#a1fb98a45b0eea8e69e1c5b83f75f1b47',1,'thid::LinuxDeviceFinder']]],
-  ['micros_10',['micros',['../ArduinoShim_8h.html#a8b24cbb7c3486e1bfa05c86db83ecb01',1,'ArduinoShim.h']]],
-  ['millis_11',['millis',['../ArduinoShim_8h.html#a6ff7f2532a22366f0013bc41397129fd',1,'ArduinoShim.h']]],
-  ['mouse_12',['mouse',['../namespacethid_1_1reports.html#ac90221b8e707427f8830b29ab0f71599',1,'thid::reports']]],
-  ['mousebuttons_13',['mouseButtons',['../classthid_1_1InputState.html#a7426923352233e2b97413aa710ef12d3',1,'thid::InputState']]]
+  ['mbedusbhidoutput_10',['MbedUSBHIDOutput',['../classthid_1_1MbedUSBHIDOutput.html#a16e51bc4c454ac86c1c89eb5a84c724f',1,'thid::MbedUSBHIDOutput']]],
+  ['micros_11',['micros',['../ArduinoShim_8h.html#a8b24cbb7c3486e1bfa05c86db83ecb01',1,'ArduinoShim.h']]],
+  ['millis_12',['millis',['../ArduinoShim_8h.html#a6ff7f2532a22366f0013bc41397129fd',1,'ArduinoShim.h']]],
+  ['mouse_13',['mouse',['../namespacethid_1_1reports.html#ac90221b8e707427f8830b29ab0f71599',1,'thid::reports']]],
+  ['mousebuttons_14',['mouseButtons',['../classthid_1_1InputState.html#a7426923352233e2b97413aa710ef12d3',1,'thid::InputState']]]
 ];

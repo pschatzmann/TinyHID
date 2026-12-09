@@ -25,7 +25,8 @@ var searchData=
   ['kindkeyboard_22',['KindKeyboard',['../namespacethid.html#ab02b7c4080a488f32adc081e3a46bb21a0237048b18c8de0f51da3c034861ff62',1,'thid']]],
   ['kindmouse_23',['KindMouse',['../namespacethid.html#ab02b7c4080a488f32adc081e3a46bb21a3e1d60b5ba9c007e8cb5d1d6fdb85084',1,'thid']]],
   ['kinds_24',['kinds',['../structthid_1_1DeviceData.html#a1b6ca3e3295d38e8310ff470ec0d435f',1,'thid::DeviceData::kinds'],['../structthid_1_1LinuxDeviceInfo.html#a24fc91ca151a2f6731bb07b5df542886',1,'thid::LinuxDeviceInfo::kinds'],['../classthid_1_1HIDReportParser.html#a9a331ef69f9dfb75aa861a35b218d825',1,'thid::HIDReportParser::kinds()'],['../classthid_1_1LinuxEvdevInput.html#a46a102c4d61539d976328600a770cfbe',1,'thid::LinuxEvdevInput::kinds()']]],
-  ['kmaxreportdescriptorsize_25',['kMaxReportDescriptorSize',['../namespacethid.html#a6fb1e733b51a2d36520405b6258d522e',1,'thid']]],
-  ['knormalizedevents_26',['kNormalizedEvents',['../namespacethid.html#a9e4348653928440d8f9062bd4c255bf9',1,'thid']]],
-  ['krawevents_27',['kRawEvents',['../namespacethid.html#a38d86d421573a6d27d7a6735ab76c276',1,'thid']]]
+  ['kmaxbonds_25',['kMaxBonds',['../classthid_1_1ArduinoBLEHIDOutput.html#aac4b88b15b349c8b4875d7bc7cdf4aa9',1,'thid::ArduinoBLEHIDOutput']]],
+  ['kmaxreportdescriptorsize_26',['kMaxReportDescriptorSize',['../namespacethid.html#a6fb1e733b51a2d36520405b6258d522e',1,'thid']]],
+  ['knormalizedevents_27',['kNormalizedEvents',['../namespacethid.html#a9e4348653928440d8f9062bd4c255bf9',1,'thid']]],
+  ['krawevents_28',['kRawEvents',['../namespacethid.html#a38d86d421573a6d27d7a6735ab76c276',1,'thid']]]
 ];

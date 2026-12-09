@@ -1,5 +1,6 @@
 var hierarchy =
 [
+    [ "thid::BLEBondStorage", "classthid_1_1BLEBondStorage.html", null ],
     [ "thid::ConsumerData", "structthid_1_1ConsumerData.html", null ],
     [ "thid::linuxkeys::ConsumerKey", "structthid_1_1linuxkeys_1_1ConsumerKey.html", null ],
     [ "thid::DependentFalse&lt; T &gt;", "structthid_1_1DependentFalse.html", null ],
@@ -47,10 +48,12 @@ var hierarchy =
       [ "thid::LinuxUInputOutput", "classthid_1_1LinuxUInputOutput.html", null ],
       [ "thid::PrintOutput", "classthid_1_1PrintOutput.html", null ],
       [ "thid::ReportOutput", "classthid_1_1ReportOutput.html", [
+        [ "thid::ArduinoBLEHIDOutput", "classthid_1_1ArduinoBLEHIDOutput.html", null ],
         [ "thid::Esp32USBHIDOutput", "classthid_1_1Esp32USBHIDOutput.html", null ],
         [ "thid::IdfBTHIDOutput", "classthid_1_1IdfBTHIDOutput.html", null ],
         [ "thid::LinuxBLEHIDOutput", "classthid_1_1LinuxBLEHIDOutput.html", null ],
         [ "thid::LinuxUHIDOutput", "classthid_1_1LinuxUHIDOutput.html", null ],
+        [ "thid::MbedUSBHIDOutput", "classthid_1_1MbedUSBHIDOutput.html", null ],
         [ "thid::NimBLEHIDOutput", "classthid_1_1NimBLEHIDOutput.html", null ],
         [ "thid::PicoBluetoothHIDOutput", "classthid_1_1PicoBluetoothHIDOutput.html", [
           [ "thid::PicoBLEHIDOutput", "classthid_1_1PicoBLEHIDOutput.html", null ],

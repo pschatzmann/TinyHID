@@ -1,6 +1,7 @@
 var searchData=
 [
-  ['uhiddevice_0',['UHIDDevice',['../classthid_1_1UHIDDevice.html',1,'thid']]],
-  ['usbhidinput_1',['USBHIDInput',['../structthid_1_1USBHIDInput.html',1,'thid']]],
-  ['usbhidoutput_2',['USBHIDOutput',['../structthid_1_1USBHIDOutput.html',1,'thid']]]
+  ['tcpclientstream_0',['TcpClientStream',['../classthid_1_1TcpClientStream.html',1,'thid']]],
+  ['tcpserverstream_1',['TcpServerStream',['../classthid_1_1TcpServerStream.html',1,'thid']]],
+  ['tinyusbhidinput_2',['TinyUSBHIDInput',['../classthid_1_1TinyUSBHIDInput.html',1,'thid']]],
+  ['tinyusbhidoutput_3',['TinyUSBHIDOutput',['../classthid_1_1TinyUSBHIDOutput.html',1,'thid']]]
 ];

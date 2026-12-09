@@ -1,6 +1,7 @@
 var searchData=
 [
-  ['unsupported_2eh_0',['Unsupported.h',['../Unsupported_8h.html',1,'']]],
-  ['usbhidinput_2eh_1',['USBHIDInput.h',['../USBHIDInput_8h.html',1,'']]],
-  ['usbhidoutput_2eh_2',['USBHIDOutput.h',['../USBHIDOutput_8h.html',1,'']]]
+  ['tinyhid_2eh_0',['TinyHID.h',['../TinyHID_8h.html',1,'']]],
+  ['tinyhidconfig_2eh_1',['TinyHIDConfig.h',['../TinyHIDConfig_8h.html',1,'']]],
+  ['tinyusbhidinput_2eh_2',['TinyUSBHIDInput.h',['../TinyUSBHIDInput_8h.html',1,'']]],
+  ['tinyusbhidoutput_2eh_3',['TinyUSBHIDOutput.h',['../TinyUSBHIDOutput_8h.html',1,'']]]
 ];

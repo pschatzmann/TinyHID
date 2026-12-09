@@ -8,6 +8,7 @@ var TinyHIDConfig_8h =
     [ "THID_PARSER_MAX_USAGES", "TinyHIDConfig_8h.html#af84f8644543f05e6dc40b3074ed78f25", null ],
     [ "THID_PLATFORM_ESP32", "TinyHIDConfig_8h.html#a9ed643b01b795d171e8bc044c41038a7", null ],
     [ "THID_PLATFORM_LINUX", "TinyHIDConfig_8h.html#a7e55aecff5e9bb4f618cb340a65b7418", null ],
+    [ "THID_PLATFORM_MBED", "TinyHIDConfig_8h.html#a1af98ed28b2d29467f56c5bc3f8027bd", null ],
     [ "THID_PLATFORM_RP2040", "TinyHIDConfig_8h.html#ae30652df198a2fbcf2c6b1978c059a29", null ],
     [ "THID_QUEUE_SIZE", "TinyHIDConfig_8h.html#a57bed5b40053d3a0c662f042997ca666", null ],
     [ "THID_RAW_MAX", "TinyHIDConfig_8h.html#a83019c6cb047936cfe5ba0ccb75e3412", null ],

@@ -1,0 +1,48 @@
+<map id="src/TinyHID/ports/arduinoble/ArduinoBLEHIDOutput.h" name="src/TinyHID/ports/arduinoble/ArduinoBLEHIDOutput.h">
+<area shape="rect" id="Node000001" title="BLE HID peripheral (keyboard/mouse/consumer/gamepad) with the ArduinoBLE library." alt="" coords="125,5,332,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,113,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="182,53,102,93,98,89,185,48"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="136,98,235,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="216,53,202,85,197,83,218,48"/>
+<area shape="rect" id="Node000004" href="$Logger_8h.html" title="Printf&#45;style logging through the global THID_LOGGER object." alt="" coords="205,249,337,277"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="235,48,250,97,271,234,265,234,244,99,234,53"/>
+<area shape="rect" id="Node000016" href="$ReportOutput_8h.html" title="Base class for outputs that act as an HID device with the composite descriptor (USB device,..." alt="" coords="364,98,540,126"/>
+<area shape="poly" id="edge19_Node000001_Node000016" title=" " alt="" coords="287,48,405,91,400,93,288,53"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="231,476,306,504"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="273,276,271,461,266,460,269,279"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="142,476,208,504"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="268,277,189,463,184,461,263,277"/>
+<area shape="rect" id="Node000007" href="$Platform_8h.html" title="Pulls in Arduino.h, or the small Arduino replacement when built on Linux with CMake." alt="" coords="464,325,553,353"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="314,275,454,319,449,321,313,280"/>
+<area shape="rect" id="Node000008" href="$TinyHIDConfig_8h.html" title="Compile time settings and platform detection. Every value can be overridden with a &#45;D build flag or a..." alt="" coords="643,401,782,428"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="545,351,664,395,659,395,544,356"/>
+<area shape="rect" id="Node000009" href="$ArduinoShim_8h.html" title="Minimal Arduino API (Print, Stream, millis, delay, Serial) for building and running the library on Li..." alt="" coords="306,401,470,428"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="489,352,423,395,421,390,484,354"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="740,476,810,504"/>
+<area shape="poly" id="edge16_Node000007_Node000010" title=" " alt="" coords="553,340,618,347,690,358,755,374,779,386,796,399,803,414,804,431,793,465,789,461,798,431,798,416,792,402,776,390,753,379,689,363,617,352,554,346"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="602,476,673,504"/>
+<area shape="poly" id="edge18_Node000007_Node000011" title=" " alt="" coords="511,351,519,388,526,408,537,427,561,450,591,470,586,469,558,454,533,430,521,411,514,390,508,355"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="546,401,620,428"/>
+<area shape="poly" id="edge17_Node000007_Node000015" title=" " alt="" coords="523,351,561,390,556,389,521,356"/>
+<area shape="poly" id="edge9_Node000009_Node000005" title=" " alt="" coords="369,428,303,471,301,466,364,430"/>
+<area shape="poly" id="edge11_Node000009_Node000006" title=" " alt="" coords="353,429,223,475,222,470,348,429"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="458,426,727,479,722,480,458,432"/>
+<area shape="poly" id="edge12_Node000009_Node000011" title=" " alt="" coords="433,426,590,474,585,474,433,432"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="329,476,402,504"/>
+<area shape="poly" id="edge13_Node000009_Node000012" title=" " alt="" coords="386,427,376,463,372,459,382,430"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="426,476,492,504"/>
+<area shape="poly" id="edge14_Node000009_Node000013" title=" " alt="" coords="402,426,439,466,434,465,400,431"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="515,476,579,504"/>
+<area shape="poly" id="edge15_Node000009_Node000014" title=" " alt="" coords="417,426,508,470,502,469,416,431"/>
+<area shape="rect" id="Node000017" href="$HIDDescriptors_8h.html" title="The report descriptor used by all HID outputs (USB, BLE, Bluetooth, uhid) and the functions that buil..." alt="" coords="440,174,571,201"/>
+<area shape="poly" id="edge20_Node000016_Node000017" title=" " alt="" coords="462,124,490,161,485,161,461,129"/>
+<area shape="rect" id="Node000019" href="$HIDOutput_8h.html" title="Base class of all event destinations." alt="" coords="595,174,696,201"/>
+<area shape="poly" id="edge23_Node000016_Node000019" title=" " alt="" coords="487,124,600,167,595,169,487,129"/>
+<area shape="rect" id="Node000020" href="$InputState_8h.html" title="Merges the keyboards, mouse buttons and consumer keys of several devices into the state of one virtua..." alt="" coords="316,174,416,201"/>
+<area shape="poly" id="edge25_Node000016_Node000020" title=" " alt="" coords="435,128,394,166,391,162,439,124"/>
+<area shape="rect" id="Node000018" href="$HIDEvent_8h.html" title="The event that travels from inputs through the bridge to outputs." alt="" coords="460,249,554,277"/>
+<area shape="poly" id="edge21_Node000017_Node000018" title=" " alt="" coords="507,200,509,235,504,232,505,204"/>
+<area shape="poly" id="edge22_Node000018_Node000007" title=" " alt="" coords="509,275,510,311,506,308,506,280"/>
+<area shape="poly" id="edge24_Node000019_Node000018" title=" " alt="" coords="623,201,546,244,544,239,618,203"/>
+<area shape="poly" id="edge26_Node000020_Node000018" title=" " alt="" coords="391,199,471,241,466,242,391,205"/>
+</map>
