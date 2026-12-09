@@ -9,27 +9,27 @@ namespace thid {
 
 /// HID usage pages and usages used by the parser.
 namespace hidusage {
-constexpr uint16_t PageGenericDesktop = 0x01;
-constexpr uint16_t PageKeyboard = 0x07;
-constexpr uint16_t PageButton = 0x09;
-constexpr uint16_t PageConsumer = 0x0C;
-constexpr uint16_t Pointer = 0x01;
-constexpr uint16_t Mouse = 0x02;
-constexpr uint16_t Joystick = 0x04;
-constexpr uint16_t GamePad = 0x05;
-constexpr uint16_t Keyboard = 0x06;
-constexpr uint16_t Keypad = 0x07;
-constexpr uint16_t MultiAxis = 0x08;
-constexpr uint16_t X = 0x30;
-constexpr uint16_t Y = 0x31;
-constexpr uint16_t Z = 0x32;
-constexpr uint16_t Rx = 0x33;
-constexpr uint16_t Ry = 0x34;
-constexpr uint16_t Rz = 0x35;
-constexpr uint16_t Wheel = 0x38;
-constexpr uint16_t HatSwitch = 0x39;
-constexpr uint16_t ConsumerControl = 0x01;
-constexpr uint16_t ACPan = 0x238;
+constexpr uint16_t PageGenericDesktop = 0x01; ///< Usage page Generic Desktop.
+constexpr uint16_t PageKeyboard = 0x07;       ///< Usage page Keyboard/Keypad.
+constexpr uint16_t PageButton = 0x09;         ///< Usage page Button.
+constexpr uint16_t PageConsumer = 0x0C;       ///< Usage page Consumer.
+constexpr uint16_t Pointer = 0x01;            ///< Generic Desktop: Pointer.
+constexpr uint16_t Mouse = 0x02;              ///< Generic Desktop: Mouse.
+constexpr uint16_t Joystick = 0x04;           ///< Generic Desktop: Joystick.
+constexpr uint16_t GamePad = 0x05;            ///< Generic Desktop: Game Pad.
+constexpr uint16_t Keyboard = 0x06;           ///< Generic Desktop: Keyboard.
+constexpr uint16_t Keypad = 0x07;             ///< Generic Desktop: Keypad.
+constexpr uint16_t MultiAxis = 0x08;          ///< Generic Desktop: Multi-axis Controller.
+constexpr uint16_t X = 0x30;                  ///< Generic Desktop: X axis.
+constexpr uint16_t Y = 0x31;                  ///< Generic Desktop: Y axis.
+constexpr uint16_t Z = 0x32;                  ///< Generic Desktop: Z axis.
+constexpr uint16_t Rx = 0x33;                 ///< Generic Desktop: X rotation.
+constexpr uint16_t Ry = 0x34;                 ///< Generic Desktop: Y rotation.
+constexpr uint16_t Rz = 0x35;                 ///< Generic Desktop: Z rotation.
+constexpr uint16_t Wheel = 0x38;              ///< Generic Desktop: Wheel.
+constexpr uint16_t HatSwitch = 0x39;          ///< Generic Desktop: Hat Switch.
+constexpr uint16_t ConsumerControl = 0x01;    ///< Consumer: Consumer Control.
+constexpr uint16_t ACPan = 0x238;             ///< Consumer: AC Pan (horizontal scroll).
 }  // namespace hidusage
 
 /**

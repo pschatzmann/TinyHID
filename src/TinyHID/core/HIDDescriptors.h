@@ -39,8 +39,10 @@ enum DescriptorPart : uint8_t {
   PartKeyboardMouse = PartKeyboard | PartMouse | PartConsumer
 };
 
+/// Report descriptor parts that buildReportDescriptor() combines into one composite descriptor.
 namespace descriptors {
 
+/// Boot compatible keyboard: modifiers, 6 keys, LED output report.
 static const uint8_t keyboard[] = {
     0x05, 0x01,        // Usage Page (Generic Desktop)
     0x09, 0x06,        // Usage (Keyboard)
@@ -60,6 +62,7 @@ static const uint8_t keyboard[] = {
     0xC0               // End Collection
 };
 
+/// Relative mouse: 5 buttons, 16 bit X/Y, wheel and horizontal pan.
 static const uint8_t mouse[] = {
     0x05, 0x01, 0x09, 0x02,  // Usage Page (Generic Desktop), Usage (Mouse)
     0xA1, 0x01,              // Collection (Application)
@@ -78,6 +81,7 @@ static const uint8_t mouse[] = {
     0xC0, 0xC0               //   End Collection, End Collection
 };
 
+/// Consumer control (media keys): one 16 bit usage.
 static const uint8_t consumer[] = {
     0x05, 0x0C, 0x09, 0x01,  // Usage Page (Consumer), Usage (Consumer Control)
     0xA1, 0x01,              // Collection (Application)
@@ -87,6 +91,7 @@ static const uint8_t consumer[] = {
     0xC0                     // End Collection
 };
 
+/// Absolute mouse (touch screen, tablet): 5 buttons, X/Y in 0..32767, wheel.
 static const uint8_t absMouse[] = {
     0x05, 0x01, 0x09, 0x02,  // Usage Page (Generic Desktop), Usage (Mouse)
     0xA1, 0x01,              // Collection (Application)
@@ -103,6 +108,7 @@ static const uint8_t absMouse[] = {
     0xC0, 0xC0               //   End Collection, End Collection
 };
 
+/// Gamepad: 6 axes, hat switch, 32 buttons.
 static const uint8_t gamepad[] = {
     0x05, 0x01, 0x09, 0x05,  // Usage Page (Generic Desktop), Usage (Game Pad)
     0xA1, 0x01,              // Collection (Application)

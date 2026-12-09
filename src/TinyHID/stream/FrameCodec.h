@@ -21,12 +21,13 @@ namespace thid {
 
 /// Constants of the stream protocol.
 namespace wire {
-constexpr uint8_t Version = 1;
-constexpr uint8_t FrameHello = 0x40;
-constexpr uint8_t FrameHeartbeat = 0x41;
-constexpr size_t HeaderSize = 5;
+constexpr uint8_t Version = 1;               ///< Protocol version sent in the frame header.
+constexpr uint8_t FrameHello = 0x40;         ///< Frame type sent by StreamOutput::begin().
+constexpr uint8_t FrameHeartbeat = 0x41;     ///< Frame type sent periodically to detect link loss.
+constexpr size_t HeaderSize = 5;             ///< Bytes before the payload.
 /// Largest payload: raw report (id, len, data) or descriptor chunk (offset, total, len, data).
 constexpr size_t MaxPayload = (2 + THID_RAW_MAX) > (5 + kDescriptorChunk) ? (2 + THID_RAW_MAX) : (5 + kDescriptorChunk);
+/// Largest frame before COBS encoding: header, payload and CRC-16.
 constexpr size_t MaxFrame = HeaderSize + MaxPayload + 2;
 /// COBS adds one byte per 254 plus one; plus the 0x00 delimiter.
 constexpr size_t MaxEncoded = MaxFrame + MaxFrame / 254 + 2;

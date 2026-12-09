@@ -7,6 +7,7 @@
 #include <stdint.h>
 
 namespace thid {
+/// Conversion between HID keyboard and consumer usages and Linux input key codes.
 namespace linuxkeys {
 
 /// HID keyboard usage (page 0x07) -> Linux key code (same table as the kernel's hid-input.c).
@@ -30,10 +31,12 @@ static const uint8_t hidToLinux[256] = {
 };
 
 /// Consumer usage <-> Linux key code for common media keys.
+/// Maps a consumer control usage to a Linux key code.
 struct ConsumerKey {
   uint16_t usage;
   uint16_t key;
 };
+/// Consumer control usages that have a Linux key code.
 static const ConsumerKey consumerKeys[] = {
     {0x0030, KEY_POWER},        {0x0032, KEY_SLEEP},          {0x006F, KEY_BRIGHTNESSUP},
     {0x0070, KEY_BRIGHTNESSDOWN}, {0x00B0, KEY_PLAY},         {0x00B1, KEY_PAUSE},

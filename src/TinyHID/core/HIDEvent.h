@@ -5,6 +5,12 @@
  */
 #include "Platform.h"
 
+/**
+ * @brief All classes of TinyHID: the HIDBridge, its inputs and outputs, and the event types.
+ *
+ * TinyHID.h makes the namespace available with `using namespace thid;`;
+ * define THID_NO_USING_NAMESPACE to prevent that.
+ */
 namespace thid {
 
 /// Kind of an HIDEvent. The numeric values are part of the stream protocol: do not reorder.

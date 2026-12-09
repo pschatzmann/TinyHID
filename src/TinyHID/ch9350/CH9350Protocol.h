@@ -30,10 +30,11 @@
 #include "../core/Platform.h"
 
 namespace thid {
+/// Frame format, commands and frame parser of the CH9350L serial protocol.
 namespace ch9350proto {
 
-constexpr uint8_t Header0 = 0x57;
-constexpr uint8_t Header1 = 0xAB;
+constexpr uint8_t Header0 = 0x57;  ///< First byte of every frame.
+constexpr uint8_t Header1 = 0xAB;  ///< Second byte of every frame.
 
 /// Command codes.
 enum Command : uint8_t {
