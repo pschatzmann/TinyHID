@@ -2,7 +2,7 @@
 /**
  * @file TinyHIDConfig.h
  * @brief Compile time settings and platform detection. Every value can be
- * overridden with a -D build flag or a #define before including TinyHID.h.
+ * overridden with a -D build flag or a \#define before including TinyHID.h.
  */
 
 // ---------------------------------------------------------------- platform

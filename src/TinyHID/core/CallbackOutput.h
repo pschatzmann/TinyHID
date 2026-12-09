@@ -24,7 +24,11 @@ class CallbackOutput : public HIDOutput {
  public:
   using Callback = void (*)(const HIDEvent& event, void* ctx);
 
+  /// Calls `cb` for every event routed to this output.
+  /// @param cb function called with each event
+  /// @param ctx pointer passed to `cb` unchanged
   /// @param mask event types passed to the callback (default all, see eventMask())
+  /// @param name name used in log messages
   explicit CallbackOutput(Callback cb = nullptr, void* ctx = nullptr, uint16_t mask = kAllEvents,
                           const char* name = "callback")
       : cb_(cb), ctx_(ctx), mask_(mask), name_(name) {}
