@@ -35,9 +35,10 @@ TinyHID is that glue, as a library:
 - __Several devices at once:__ any number of inputs and outputs in one sketch, with routing. The state of all devices is merged correctly, and disconnects or link losses release the keys.
 - __Same code on every board:__ `BLEHIDInput`, `USBHIDOutput` etc. select the implementation for the board, so a sketch moves between ESP32, RP2040 and Linux with few or no changes.
 - __Between boards and PCs:__ events can be forwarded over a UART or TCP, so the input and the output do not need to be on the same board. `thid-bridge` makes a Linux PC part of the chain.
+- __Generic HID support for your application:__ a synthesizer, robot, game, data logger or kiosk often needs a keyboard, mouse or gamepad, whichever one the user has. Add the inputs your board supports (BLE, Bluetooth, USB, PS/2, CH9350) and receive their events in one `CallbackOutput`, or text in a `KeyboardTextSink`. Your code handles one event model and works with any of these devices, without code for each protocol (see [Events](docs/events.md)).
 - __Tested:__ the core runs on Linux, where the protocol handling is unit tested without hardware.
 
-If you only need one thing, e.g. a board that types text as a BLE keyboard, a library with a `print()`-style API like ESP32 BLE Keyboard is simpler. TinyHID is for connecting devices: reading, converting, combining and forwarding HID input.
+If you only need one thing, e.g. a board that types text as a BLE keyboard, a library with a `print()`-style API like ESP32 BLE Keyboard is simpler. TinyHID is for connecting devices and for adding HID input to an application: reading, converting, combining and forwarding HID input.
 
 ## Example
 
