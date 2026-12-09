@@ -5,11 +5,10 @@
 // Libraries: Pico-PIO-USB. Wiring: GP16 = D+, GP17 = D-, 5 V and GND to the USB socket.
 
 #include "TinyHID.h"
-#include "TinyHID/ports/rp2040/TinyUSBHIDInput.h"
-#include "TinyHID/ports/rp2040/TinyUSBHIDOutput.h"
+#include "TinyHID/USB.h"
 
-TinyUSBHIDInput usbIn;
-TinyUSBHIDOutput usbOut(PartAll);
+USBHIDInput usbIn;
+USBHIDOutput usbOut("TinyHID", PartAll);
 HIDBridge bridge;
 
 // core 0: bridge and USB device

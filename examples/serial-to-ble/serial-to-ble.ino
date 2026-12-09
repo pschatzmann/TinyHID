@@ -7,10 +7,10 @@
 // The serial port carries the frames, so there is no logging on it.
 
 #include "TinyHID.h"
-#include "TinyHID/ports/esp32/NimBLEHIDOutput.h"
+#include "TinyHID/BLE.h"
 
 StreamInput fromPC(Serial);
-NimBLEHIDOutput bleOut("TinyHID", PartAll);
+BLEHIDOutput bleOut("TinyHID", PartAll);
 HIDBridge bridge;
 
 void setup() {

@@ -102,7 +102,7 @@ class UHIDDevice {
 class LinuxUHIDOutput : public ReportOutput {
  public:
   /// Creates a virtual device `name` with the selected descriptor parts.
-  explicit LinuxUHIDOutput(const char* name = "TinyHID", uint8_t parts = PartAll) : name_(name) {
+  explicit LinuxUHIDOutput(const char* name = "TinyHID", uint8_t parts = PartKeyboardMouse) : name_(name) {
     setParts(parts);
   }
 

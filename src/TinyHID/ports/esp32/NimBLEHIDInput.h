@@ -60,8 +60,8 @@ namespace thid {
  */
 class NimBLEHIDInput : public HIDInput, private NimBLEScanCallbacks, private NimBLEClientCallbacks {
  public:
-  /// @param deviceName BLE name of this board (used only if NimBLE is not initialized yet)
-  explicit NimBLEHIDInput(const char* deviceName = "TinyHID") : deviceName_(deviceName) {}
+  /// @param name BLE name of this board (used only if NimBLE is not initialized yet)
+  explicit NimBLEHIDInput(const char* name = "TinyHID") : deviceName_(name) {}
 
   /// Only connect to devices whose name contains `filter` (case sensitive, nullptr = any).
   /// Bonded devices that reconnect without a name in their advertisement are accepted anyway.

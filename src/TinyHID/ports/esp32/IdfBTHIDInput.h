@@ -37,8 +37,8 @@ namespace thid {
  */
 class IdfBTHIDInput : public HIDInput {
  public:
-  /// Bluetooth Classic host that appears as `deviceName`.
-  explicit IdfBTHIDInput(const char* deviceName = "TinyHID") : deviceName_(deviceName) { instance() = this; }
+  /// Bluetooth Classic host that appears as `name`.
+  explicit IdfBTHIDInput(const char* name = "TinyHID") : deviceName_(name) { instance() = this; }
 
   /// Connect to this address instead of discovering (e.g. a known keyboard).
   void setPeerAddress(const uint8_t bda[6]) {

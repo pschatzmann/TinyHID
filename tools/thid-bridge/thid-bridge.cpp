@@ -165,7 +165,7 @@ struct App {
     const std::string& kind = p[0];
     HIDOutput* out = nullptr;
     if (kind == "uinput") out = new LinuxUInputOutput();
-    else if (kind == "uhid") out = new LinuxUHIDOutput();
+    else if (kind == "uhid") out = new LinuxUHIDOutput("TinyHID", PartAll);
     else if (kind == "uhid-raw") out = new LinuxUHIDPassthroughOutput();
     else if (kind == "console") out = new PrintOutput(Serial);
     else if (kind == "ble") {

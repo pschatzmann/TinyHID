@@ -18,12 +18,22 @@ namespace thid {
  */
 class TinyUSBHIDOutput : public ReportOutput {
  public:
-  /// USB HID device with the selected descriptor parts.
-  explicit TinyUSBHIDOutput(uint8_t parts = PartKeyboardMouse) { setParts(parts); }
+  /// USB HID device with the product name `name` and the selected descriptor parts.
+  explicit TinyUSBHIDOutput(const char* name = "TinyHID", uint8_t parts = PartKeyboardMouse) : product_(name) {
+    setParts(parts);
+  }
+
+  /// USB vendor and product id (call before begin(); default: those of the board).
+  void setVidPid(uint16_t vid, uint16_t pid) {
+    vid_ = vid;
+    pid_ = pid;
+  }
 
   /// Starts the USB HID device.
   bool begin() override {
     if (!TinyUSBDevice.isInitialized()) TinyUSBDevice.begin(0);
+    if (product_) TinyUSBDevice.setProductDescriptor(product_);
+    if (vid_) TinyUSBDevice.setID(vid_, pid_);
     descLen_ = descriptor(desc_, sizeof(desc_));
     hid_.setReportDescriptor(desc_, (uint16_t)descLen_);
     hid_.setPollInterval(2);
@@ -56,6 +66,8 @@ class TinyUSBHIDOutput : public ReportOutput {
 
  private:
   Adafruit_USBD_HID hid_;
+  const char* product_;
+  uint16_t vid_ = 0, pid_ = 0;
   uint8_t desc_[kMaxReportDescriptorSize];
   size_t descLen_ = 0;
 };

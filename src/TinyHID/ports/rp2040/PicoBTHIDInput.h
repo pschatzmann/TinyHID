@@ -1,7 +1,8 @@
 #pragma once
 /**
  * @file PicoBTHIDInput.h
- * @brief Bluetooth Classic or BLE keyboards, mice, remotes and gamepads on the Pico W / Pico 2 W
+ * @brief Bluetooth Classic (PicoBTHIDInput) and BLE (PicoBLEHIDInput) keyboards, mice, remotes
+ * and gamepads on the Pico W / Pico 2 W
  * via the BluetoothHIDMaster library of arduino-pico (BTstack).
  *
  * Board setting: "IP/Bluetooth Stack: IPv4 + Bluetooth".
@@ -15,18 +16,17 @@
 namespace thid {
 
 /**
- * @brief Connects to one Bluetooth HID device and converts its callbacks into events.
+ * @brief Common implementation of PicoBTHIDInput and PicoBLEHIDInput: use one of those.
+ *
+ * Connects to one Bluetooth HID device and converts its callbacks into events.
  *
  * Limits of BluetoothHIDMaster: one device at a time; connecting scans for a few seconds
  * (blocking, done in loop() while not connected) and clears the stored pairing, so put the
  * device into pairing mode when the board starts. Gamepad axes are scaled assuming
  * 8 bit (0..255) or 16 bit (0..65535) values; raw reports are not available.
  */
-class PicoBTHIDInput : public HIDInput {
+class PicoBluetoothHIDInput : public HIDInput {
  public:
-  /// ble = false: Bluetooth Classic, true: BLE.
-  explicit PicoBTHIDInput(bool ble = false, const char* name = "TinyHID") : ble_(ble), localName_(name) {}
-
   /// Time between connection attempts (ms).
   void setRetryInterval(uint32_t ms) { retryMs_ = ms; }
 
@@ -71,8 +71,12 @@ class PicoBTHIDInput : public HIDInput {
 
   /// True while a device is connected.
   bool isConnected() const override { return connected_; }
-  /// Returns "bt-in".
-  const char* name() const override { return "bt-in"; }
+  /// Returns "ble-in" or "bt-in".
+  const char* name() const override { return ble_ ? "ble-in" : "bt-in"; }
+
+ protected:
+  /// Host that appears as `name`; BLE if `ble` is true, else Bluetooth Classic.
+  PicoBluetoothHIDInput(bool ble, const char* name) : ble_(ble), localName_(name) {}
 
  private:
   BluetoothHIDMaster hid_;
@@ -132,6 +136,20 @@ class PicoBTHIDInput : public HIDInput {
     int16_t axes[6] = {scale(x), scale(y), scale(z), 0, 0, scale(rz)};
     ((PicoBTHIDInput*)ref)->emit(HIDEvent::makeGamepad(axes, hat <= 7 ? hat : kHatCentered, buttons));
   }
+};
+
+/// Connects to one Bluetooth Classic keyboard, mouse, remote or gamepad.
+class PicoBTHIDInput : public PicoBluetoothHIDInput {
+ public:
+  /// Bluetooth Classic host that appears as `name`.
+  explicit PicoBTHIDInput(const char* name = "TinyHID") : PicoBluetoothHIDInput(false, name) {}
+};
+
+/// Connects to one BLE keyboard, mouse, remote or gamepad.
+class PicoBLEHIDInput : public PicoBluetoothHIDInput {
+ public:
+  /// BLE host that appears as `name`.
+  explicit PicoBLEHIDInput(const char* name = "TinyHID") : PicoBluetoothHIDInput(true, name) {}
 };
 
 }  // namespace thid

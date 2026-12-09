@@ -6,9 +6,9 @@
 // Libraries: NimBLE-Arduino 2.x
 
 #include "TinyHID.h"
-#include "TinyHID/ports/esp32/NimBLEHIDInput.h"
+#include "TinyHID/BLE.h"
 
-NimBLEHIDInput bleIn;
+BLEHIDInput bleIn;
 CH9350Output ch9350(Serial1);
 HIDBridge bridge;
 

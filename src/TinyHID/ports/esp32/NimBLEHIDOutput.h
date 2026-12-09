@@ -23,9 +23,9 @@ namespace thid {
  */
 class NimBLEHIDOutput : public ReportOutput, private NimBLEServerCallbacks {
  public:
-  /// BLE HID device that advertises as `deviceName` with the selected descriptor parts.
-  explicit NimBLEHIDOutput(const char* deviceName = "TinyHID", uint8_t parts = PartKeyboardMouse)
-      : deviceName_(deviceName) {
+  /// BLE HID device that advertises as `name` with the selected descriptor parts.
+  explicit NimBLEHIDOutput(const char* name = "TinyHID", uint8_t parts = PartKeyboardMouse)
+      : deviceName_(name) {
     setParts(parts);
   }
 

@@ -1,14 +1,14 @@
 # PS/2 Keyboards and Mice
 
-`PS2KeyboardInput` and `PS2MouseInput` read a PS/2 keyboard or mouse connected to two GPIOs. Their events work with every output: a PS/2 keyboard becomes a BLE keyboard (`NimBLEHIDOutput`), a USB keyboard (`TinyUSBHIDOutput`, `Esp32USBHIDOutput`), or is forwarded over a `Stream`.
+`PS2KeyboardInput` and `PS2MouseInput` read a PS/2 keyboard or mouse connected to two GPIOs. Their events work with every output: a PS/2 keyboard becomes a BLE keyboard (`BLEHIDOutput`), a USB keyboard (`USBHIDOutput`), or is forwarded over a `Stream`.
 
 ```cpp
 #include "TinyHID.h"
-#include "TinyHID/ports/esp32/NimBLEHIDOutput.h"
+#include "TinyHID/BLE.h"
 
 PS2KeyboardInput keyboard(4, 5);  // clock GPIO, data GPIO
 PS2MouseInput mouse(6, 7);
-NimBLEHIDOutput bleOut("TinyHID PS/2");
+BLEHIDOutput bleOut("TinyHID PS/2");
 HIDBridge bridge;
 
 void setup() {

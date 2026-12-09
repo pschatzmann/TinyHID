@@ -5,13 +5,9 @@
 // Baud rate 921600 on both sides.
 
 #include "TinyHID.h"
-#if defined(ARDUINO_ARCH_ESP32)
-#include "TinyHID/ports/esp32/Esp32USBHIDOutput.h"
-Esp32USBHIDOutput usbOut(PartAll);
-#else
-#include "TinyHID/ports/rp2040/TinyUSBHIDOutput.h"
-TinyUSBHIDOutput usbOut(PartAll);
-#endif
+#include "TinyHID/USB.h"
+
+USBHIDOutput usbOut("TinyHID", PartAll);
 
 StreamInput fromUart(Serial1);
 HIDBridge bridge;

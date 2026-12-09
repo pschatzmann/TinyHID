@@ -5,11 +5,11 @@
 // Libraries: NimBLE-Arduino 2.x. Log output on Serial0 (UART).
 
 #include "TinyHID.h"
-#include "TinyHID/ports/esp32/Esp32USBHIDInput.h"
-#include "TinyHID/ports/esp32/NimBLEHIDOutput.h"
+#include "TinyHID/USB.h"
+#include "TinyHID/BLE.h"
 
-Esp32USBHIDInput usbIn;
-NimBLEHIDOutput bleOut("TinyHID", PartAll);
+USBHIDInput usbIn;
+BLEHIDOutput bleOut("TinyHID", PartAll);
 HIDBridge bridge;
 
 void setup() {

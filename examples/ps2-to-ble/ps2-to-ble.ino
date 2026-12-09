@@ -7,11 +7,11 @@
 // Leave out the input you do not need.
 
 #include "TinyHID.h"
-#include "TinyHID/ports/esp32/NimBLEHIDOutput.h"
+#include "TinyHID/BLE.h"
 
 PS2KeyboardInput keyboard(4, 5);  // clock, data
 PS2MouseInput mouse(6, 7);
-NimBLEHIDOutput bleOut("TinyHID PS/2");
+BLEHIDOutput bleOut("TinyHID PS/2");
 HIDBridge bridge;
 
 void setup() {

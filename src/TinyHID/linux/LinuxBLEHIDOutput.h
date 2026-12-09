@@ -37,9 +37,9 @@ namespace thid {
  */
 class LinuxBLEHIDOutput : public ReportOutput {
  public:
-  /// Advertises as `deviceName` with the selected descriptor parts.
-  explicit LinuxBLEHIDOutput(const char* deviceName = "TinyHID", uint8_t parts = PartKeyboardMouse)
-      : name_(deviceName) {
+  /// Advertises as `name` with the selected descriptor parts.
+  explicit LinuxBLEHIDOutput(const char* name = "TinyHID", uint8_t parts = PartKeyboardMouse)
+      : name_(name) {
     setParts(parts);
   }
   ~LinuxBLEHIDOutput() override { end(); }

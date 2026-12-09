@@ -29,11 +29,11 @@ Runs on ESP32 (incl. S2/S3/P4/C3/C6/H2), RP2040/RP2350 (incl. Pico W) and Linux:
 
 ```cpp
 #include "TinyHID.h"
-#include "TinyHID/ports/esp32/NimBLEHIDInput.h"
-#include "TinyHID/ports/esp32/Esp32USBHIDOutput.h"
+#include "TinyHID/BLE.h"       // BLEHIDInput, BLEHIDOutput
+#include "TinyHID/USB.h"       // USBHIDInput, USBHIDOutput
 
-NimBLEHIDInput bleIn;          // BLE keyboard, mouse, remote ...
-Esp32USBHIDOutput usbOut;      // appears as USB keyboard/mouse on the PC
+BLEHIDInput bleIn;             // BLE keyboard, mouse, remote ...
+USBHIDOutput usbOut;           // appears as USB keyboard/mouse on the PC
 HIDBridge bridge;
 
 void setup() {
@@ -46,6 +46,8 @@ void setup() {
 
 void loop() { bridge.loop(); }
 ```
+
+`TinyHID/BLE.h`, `TinyHID/USB.h` and `TinyHID/Bluetooth.h` select the implementation for the board, e.g. on an ESP32-S3 `BLEHIDInput` is `NimBLEHIDInput` and `USBHIDOutput` is `Esp32USBHIDOutput`. On a board without the feature, the compiler explains what is missing (see [Platforms](docs/platforms.md#common-headers)).
 
 More in [examples](examples).
 

@@ -1,7 +1,7 @@
 // Bluetooth input in a separate translation unit (see bt-to-usb.ino).
 #include "TinyHID.h"
-#include "TinyHID/ports/rp2040/PicoBTHIDInput.h"
+#include "TinyHID/Bluetooth.h"
 
-static PicoBTHIDInput btIn(false);  // true = BLE
+static BTHIDInput btIn;  // Bluetooth Classic; BLE: TinyHID/BLE.h, BLEHIDInput
 
 HIDInput& bluetoothInput() { return btIn; }

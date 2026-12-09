@@ -21,11 +21,16 @@ namespace thid {
  */
 class Esp32USBHIDOutput : public ReportOutput, private USBHIDDevice {
  public:
-  /// USB HID device with the selected descriptor parts.
-  explicit Esp32USBHIDOutput(uint8_t parts = PartKeyboardMouse) { setParts(parts); }
+  /// USB HID device with the product name `name` and the selected descriptor parts.
+  explicit Esp32USBHIDOutput(const char* name = "TinyHID", uint8_t parts = PartKeyboardMouse) : product_(name) {
+    setParts(parts);
+  }
 
-  /// Product name shown on the PC (call before begin()).
-  void setProductName(const char* name) { product_ = name; }
+  /// USB vendor and product id (call before begin(); default: those of the board).
+  void setVidPid(uint16_t vid, uint16_t pid) {
+    vid_ = vid;
+    pid_ = pid;
+  }
 
   /// Registers the HID device and starts USB.
   bool begin() override {
@@ -35,6 +40,10 @@ class Esp32USBHIDOutput : public ReportOutput, private USBHIDDevice {
       hid_.addDevice(this, (uint16_t)descriptorSize());
     }
     if (product_) USB.productName(product_);
+    if (vid_) {
+      USB.VID(vid_);
+      USB.PID(pid_);
+    }
     hid_.begin();
     return USB.begin();
   }
@@ -52,7 +61,8 @@ class Esp32USBHIDOutput : public ReportOutput, private USBHIDDevice {
 
  private:
   USBHID hid_;
-  const char* product_ = nullptr;
+  const char* product_;
+  uint16_t vid_ = 0, pid_ = 0;
 
   uint16_t _onGetDescriptor(uint8_t* buffer) override { return (uint16_t)descriptor(buffer, descriptorSize()); }
 };

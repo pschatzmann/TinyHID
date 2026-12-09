@@ -61,9 +61,9 @@ One `NimBLEHIDInput` connects to up to 3 BLE devices, e.g. a keyboard and a mous
 
 ```cpp
 #include "TinyHID.h"
-#include "TinyHID/ports/esp32/NimBLEHIDInput.h"
+#include "TinyHID/BLE.h"
 
-NimBLEHIDInput bleIn;          // BLE keyboard + mouse
+BLEHIDInput bleIn;             // BLE keyboard + mouse
 HIDBridge bridge;
 
 void onEvent(const HIDEvent& e, void*) {
@@ -99,7 +99,7 @@ void loop() { bridge.loop(); }
 - If keyboard and mouse use different connections, add one input per connection; `e.source` is the value returned by `addInput()`:
 
   ```cpp
-  NimBLEHIDInput bleIn;               // e.g. BLE keyboard
+  BLEHIDInput bleIn;                  // e.g. BLE keyboard
   CH9350Input usbIn(Serial1);         // e.g. USB mouse via a CH9350 module
   int ble = bridge.addInput(bleIn);   // e.source == ble for its events
   int usb = bridge.addInput(usbIn);   // e.source == usb

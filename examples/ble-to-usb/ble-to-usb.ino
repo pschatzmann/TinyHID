@@ -5,17 +5,16 @@
 // Put the BLE device into pairing mode; log output goes to Serial0 (UART, 115200).
 
 #include "TinyHID.h"
-#include "TinyHID/ports/esp32/NimBLEHIDInput.h"
-#include "TinyHID/ports/esp32/Esp32USBHIDOutput.h"
+#include "TinyHID/BLE.h"
+#include "TinyHID/USB.h"
 
-NimBLEHIDInput bleIn;
-Esp32USBHIDOutput usbOut(PartKeyboardMouse);
+BLEHIDInput bleIn;
+USBHIDOutput usbOut("TinyHID");
 HIDBridge bridge;
 
 void setup() {
   Serial0.begin(115200);
   THID_LOGGER.begin(Serial0, Logger::LogLevel::Info);
-  usbOut.setProductName("TinyHID");
   bridge.addInput(bleIn);
   bridge.addOutput(usbOut);
   bridge.begin();

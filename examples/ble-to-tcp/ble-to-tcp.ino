@@ -6,7 +6,7 @@
 #include <WiFi.h>
 
 #include "TinyHID.h"
-#include "TinyHID/ports/esp32/NimBLEHIDInput.h"
+#include "TinyHID/BLE.h"
 
 const char* SSID = "ssid";
 const char* PASSWORD = "password";
@@ -16,7 +16,7 @@ const uint16_t PORT = 7000;
 WiFiClient client;
 // BLE host: connects to up to 3 BLE keyboards/mice (pairing mode the first time; bonded devices
 // reconnect by themselves). bleIn.setNameFilter("...") limits it to devices with this name.
-NimBLEHIDInput bleIn;
+BLEHIDInput bleIn;
 StreamOutput toTcp(client);
 HIDBridge bridge;
 

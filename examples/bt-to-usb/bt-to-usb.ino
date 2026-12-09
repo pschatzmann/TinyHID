@@ -7,11 +7,11 @@
 // file (bluetooth.cpp) and is only used here through the HIDInput interface.
 
 #include "TinyHID.h"
-#include "TinyHID/ports/rp2040/TinyUSBHIDOutput.h"
+#include "TinyHID/USB.h"
 
 HIDInput& bluetoothInput();  // bluetooth.cpp
 
-TinyUSBHIDOutput usbOut(PartAll);
+USBHIDOutput usbOut("TinyHID", PartAll);
 HIDBridge bridge;
 
 void setup() {

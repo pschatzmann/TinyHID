@@ -7,11 +7,11 @@
 // Leave out the input you do not need.
 
 #include "TinyHID.h"
-#include "TinyHID/ports/rp2040/TinyUSBHIDOutput.h"
+#include "TinyHID/USB.h"
 
 PS2KeyboardInput keyboard(2, 3);  // clock, data
 PS2MouseInput mouse(4, 5);
-TinyUSBHIDOutput usbOut;  // keyboard, mouse and consumer control
+USBHIDOutput usbOut;  // keyboard, mouse and consumer control
 HIDBridge bridge;
 
 void setup() {

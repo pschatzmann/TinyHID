@@ -9,8 +9,7 @@
 #include "nvs_flash.h"
 
 #include "TinyHID.h"
-#include "TinyHID/ports/esp32/IdfBTHIDInput.h"
-#include "TinyHID/ports/esp32/IdfBTHIDOutput.h"
+#include "TinyHID/Bluetooth.h"
 
 #ifndef MODE_DEVICE
 #define MODE_DEVICE 0
@@ -48,11 +47,11 @@ extern "C" void app_main() {
   static HIDBridge bridge;
 #if MODE_DEVICE
   static DemoInput demo;
-  static IdfBTHIDOutput btOut("TinyHID");
+  static BTHIDOutput btOut("TinyHID");
   bridge.addInput(demo);
   bridge.addOutput(btOut);
 #else
-  static IdfBTHIDInput btIn;
+  static BTHIDInput btIn;
   static PrintOutput printer(Serial);
   static KeyboardTextSink text(onLine);
   bridge.addInput(btIn);
