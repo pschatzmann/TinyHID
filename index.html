@@ -120,9 +120,10 @@ Why another HID library</h1>
 <li><b>Several devices at once:</b> any number of inputs and outputs in one sketch, with routing. The state of all devices is merged correctly, and disconnects or link losses release the keys.</li>
 <li><b>Same code on every board:</b> <span class="tt">BLEHIDInput</span>, <span class="tt">USBHIDOutput</span> etc. select the implementation for the board, so a sketch moves between ESP32, RP2040 and Linux with few or no changes.</li>
 <li><b>Between boards and PCs:</b> events can be forwarded over a UART or TCP, so the input and the output do not need to be on the same board. <span class="tt">thid-bridge</span> makes a Linux PC part of the chain.</li>
+<li><b>Generic HID support for your application:</b> a synthesizer, robot, game, data logger or kiosk often needs a keyboard, mouse or gamepad, whichever one the user has. Add the inputs your board supports (BLE, Bluetooth, USB, PS/2, CH9350) and receive their events in one <span class="tt">CallbackOutput</span>, or text in a <span class="tt">KeyboardTextSink</span>. Your code handles one event model and works with any of these devices, without code for each protocol (see <a class="el" href="md_docs_2events.html">Events</a>).</li>
 <li><b>Tested:</b> the core runs on Linux, where the protocol handling is unit tested without hardware.</li>
 </ul>
-<p>If you only need one thing, e.g. a board that types text as a BLE keyboard, a library with a <span class="tt">print()</span>-style API like ESP32 BLE Keyboard is simpler. TinyHID is for connecting devices: reading, converting, combining and forwarding HID input.</p>
+<p>If you only need one thing, e.g. a board that types text as a BLE keyboard, a library with a <span class="tt">print()</span>-style API like ESP32 BLE Keyboard is simpler. TinyHID is for connecting devices and for adding HID input to an application: reading, converting, combining and forwarding HID input.</p>
 <h1 class="doxsection"><a class="anchor" id="example"></a>
 Example</h1>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &quot;<a class="code" href="TinyHID_8h.html">TinyHID.h</a>&quot;</span></div>
