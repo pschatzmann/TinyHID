@@ -1,0 +1,5 @@
+<map id="src/TinyHID/linux/LinuxEvdevInput.h" name="src/TinyHID/linux/LinuxEvdevInput.h">
+<area shape="rect" id="Node000001" title="Linux input device (/dev/input/eventN) as event source." alt="" coords="8,5,219,50"/>
+<area shape="rect" id="Node000002" href="$LinuxDeviceFinder_8h.html" title="Finds evdev and hidraw devices by name, Bluetooth address or vendor/product id (from sysfs,..." alt="" coords="5,98,222,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="115,64,116,99,111,97,112,68"/>
+</map>

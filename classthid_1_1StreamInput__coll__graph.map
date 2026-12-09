@@ -1,0 +1,5 @@
+<map id="thid::StreamInput" name="thid::StreamInput">
+<area shape="rect" id="Node000001" title="Reads frames from a Stream (non&#45;blocking, in loop()) and emits the events." alt="" coords="5,81,140,109"/>
+<area shape="rect" id="Node000002" href="$classthid_1_1HIDInput.html" title="Source of HID events." alt="" coords="17,5,128,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="74,47,75,81,70,80,71,51"/>
+</map>

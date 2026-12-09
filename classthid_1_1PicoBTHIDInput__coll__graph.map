@@ -1,0 +1,5 @@
+<map id="thid::PicoBTHIDInput" name="thid::PicoBTHIDInput">
+<area shape="rect" id="Node000001" title="Connects to one Bluetooth HID device and converts its callbacks into events." alt="" coords="5,81,161,109"/>
+<area shape="rect" id="Node000002" href="$classthid_1_1HIDInput.html" title="Source of HID events." alt="" coords="27,5,139,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,47,86,81,80,80,81,51"/>
+</map>

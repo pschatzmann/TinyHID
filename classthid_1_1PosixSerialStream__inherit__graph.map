@@ -1,0 +1,9 @@
+<map id="thid::PosixSerialStream" name="thid::PosixSerialStream">
+<area shape="rect" id="Node000001" title="Serial port (/dev/ttyUSB0, /dev/ttyACM0 ...) in raw mode, 8N1." alt="" coords="5,232,179,260"/>
+<area shape="rect" id="Node000002" href="$classthid_1_1FdStream.html" title="Non&#45;blocking Stream on a read and a write file descriptor. write() blocks (with poll) until all bytes..." alt="" coords="33,157,151,184"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,198,94,233,90,231,90,202"/>
+<area shape="rect" id="Node000003" href="$classStream.html" title="Byte input/output like Arduino&#39;s Stream." alt="" coords="58,81,126,109"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="93,122,95,157,89,156,91,127"/>
+<area shape="rect" id="Node000004" href="$classPrint.html" title="Byte output like Arduino&#39;s Print." alt="" coords="66,5,118,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="93,46,95,81,89,80,91,51"/>
+</map>

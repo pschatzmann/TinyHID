@@ -1,0 +1,5 @@
+<map id="thid::LinuxUHIDPassthroughOutput" name="thid::LinuxUHIDPassthroughOutput">
+<area shape="rect" id="Node000001" title="Raw passthrough: recreates every forwarded device from its Descriptor events and sends its Raw report..." alt="" coords="5,81,208,126"/>
+<area shape="rect" id="Node000002" href="$classthid_1_1HIDOutput.html" title="Destination of HID events (USB device, BLE peripheral, Stream, uinput ...)." alt="" coords="45,5,168,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,47,109,81,104,79,105,51"/>
+</map>

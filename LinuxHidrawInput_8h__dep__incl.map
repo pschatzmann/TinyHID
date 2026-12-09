@@ -1,0 +1,5 @@
+<map id="src/TinyHID/linux/LinuxHidrawInput.h" name="src/TinyHID/linux/LinuxHidrawInput.h">
+<area shape="rect" id="Node000001" title="Linux hidraw device (/dev/hidrawN): report descriptor + raw reports." alt="" coords="5,5,223,50"/>
+<area shape="rect" id="Node000002" href="$LinuxDeviceFinder_8h.html" title="Finds evdev and hidraw devices by name, Bluetooth address or vendor/product id (from sysfs,..." alt="" coords="6,98,222,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,64,116,99,112,97,112,68"/>
+</map>

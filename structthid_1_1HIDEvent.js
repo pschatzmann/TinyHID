@@ -1,0 +1,25 @@
+var structthid_1_1HIDEvent =
+[
+    [ "HIDEvent", "structthid_1_1HIDEvent.html#a550ab58f7a911b8a35533b547efe1045", null ],
+    [ "deviceKey", "structthid_1_1HIDEvent.html#ae607102f64871a9b3a0ecced19727067", null ],
+    [ "makeAbsMouse", "structthid_1_1HIDEvent.html#a487135b850ce0c17ee697e27ac91fe84", null ],
+    [ "makeConsumer", "structthid_1_1HIDEvent.html#af0f54dd81f5bde90a99427f9ce4a3616", null ],
+    [ "makeDeviceAdded", "structthid_1_1HIDEvent.html#a3405a47e1d52c23dc19383bf7e9f3447", null ],
+    [ "makeDeviceRemoved", "structthid_1_1HIDEvent.html#a54b7a4a6c6db1635ae8a63342992fde8", null ],
+    [ "makeGamepad", "structthid_1_1HIDEvent.html#ac25a3a225e93c3f4dfe80052b3ff651d", null ],
+    [ "makeKeyboard", "structthid_1_1HIDEvent.html#aa02abedd6b2909c2bc11e395b96b2891", null ],
+    [ "makeMouse", "structthid_1_1HIDEvent.html#a26e62a176b03bbddc1b8c481a5341fd7", null ],
+    [ "makeRaw", "structthid_1_1HIDEvent.html#afb524e8d21858f4d918cc197122941c7", null ],
+    [ "makeReleaseAll", "structthid_1_1HIDEvent.html#af8dbec36cb377df5c820e0ade6c4838b", null ],
+    [ "consumer", "structthid_1_1HIDEvent.html#a281e1a00ecbf9a09522cb57901de7395", null ],
+    [ "descriptor", "structthid_1_1HIDEvent.html#a52d45b5c1ce06155138c2c3614829461", null ],
+    [ "device", "structthid_1_1HIDEvent.html#a0044c1eb39c55303c2c2f79197448d77", null ],
+    [ "flags", "structthid_1_1HIDEvent.html#ae02157a5893a039043d1113890f482fe", null ],
+    [ "gamepad", "structthid_1_1HIDEvent.html#aa727e3402bde6c015af546472ca7455b", null ],
+    [ "info", "structthid_1_1HIDEvent.html#a74ff5a2e170f22bdcf1730efe3d126c4", null ],
+    [ "keyboard", "structthid_1_1HIDEvent.html#a225210b84672e90fdda00da407ed1e65", null ],
+    [ "mouse", "structthid_1_1HIDEvent.html#a6ac74c71f7a6cae4ffc5cbf4fff6b46a", null ],
+    [ "raw", "structthid_1_1HIDEvent.html#a9314227fb3b31f515066691312d4a88f", null ],
+    [ "source", "structthid_1_1HIDEvent.html#a7096bbf6ac9307c788d9c583488b1648", null ],
+    [ "type", "structthid_1_1HIDEvent.html#a72dd25eb26a7940761b634f5c8c754db", null ]
+];

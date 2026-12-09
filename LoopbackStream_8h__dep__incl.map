@@ -1,0 +1,5 @@
+<map id="src/TinyHID/stream/LoopbackStream.h" name="src/TinyHID/stream/LoopbackStream.h">
+<area shape="rect" id="Node000001" title="In&#45;memory Stream: what is written can be read back (same device forwarding, tests)." alt="" coords="5,5,152,50"/>
+<area shape="rect" id="Node000002" href="$TinyHID_8h.html" title="Header&#45;only HID bridge: keyboard, mouse, consumer and gamepad events from BLE, Bluetooth Classic,..." alt="" coords="24,98,133,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="80,64,81,98,76,96,77,68"/>
+</map>

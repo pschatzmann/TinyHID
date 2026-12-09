@@ -1,0 +1,15 @@
+<map id="thid::FdStream" name="thid::FdStream">
+<area shape="rect" id="Node000001" title="Non&#45;blocking Stream on a read and a write file descriptor. write() blocks (with poll) until all bytes..." alt="" coords="221,84,338,112"/>
+<area shape="rect" id="Node000004" href="$classthid_1_1PosixSerialStream.html" title="Serial port (/dev/ttyUSB0, /dev/ttyACM0 ...) in raw mode, 8N1." alt="" coords="386,5,560,33"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="320,74,385,43,424,33,419,34,387,48,322,79"/>
+<area shape="rect" id="Node000005" href="$classthid_1_1StdioStream.html" title="stdin/stdout as Stream (e.g. to pipe frames through ssh or socat)." alt="" coords="406,57,540,85"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="353,85,408,80,403,81,354,90"/>
+<area shape="rect" id="Node000006" href="$classthid_1_1TcpClientStream.html" title="TCP client that connects (and reconnects) to host:port. Call poll() regularly (TcpClientInput/Output ..." alt="" coords="393,109,553,137"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="354,105,395,112,390,113,354,110"/>
+<area shape="rect" id="Node000007" href="$classthid_1_1TcpServerStream.html" title="TCP server for one client at a time: accepts connections on port; a new client replaces the old one." alt="" coords="391,161,555,189"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="322,116,387,146,424,161,419,160,385,151,321,122"/>
+<area shape="rect" id="Node000002" href="$classStream.html" title="Byte input/output like Arduino&#39;s Stream." alt="" coords="105,84,173,112"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="188,95,223,97,218,99,189,100"/>
+<area shape="rect" id="Node000003" href="$classPrint.html" title="Byte output like Arduino&#39;s Print." alt="" coords="5,84,57,112"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="72,95,106,96,102,99,73,100"/>
+</map>

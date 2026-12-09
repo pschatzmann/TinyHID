@@ -1,0 +1,5 @@
+<map id="src/TinyHID/core/PrintOutput.h" name="src/TinyHID/core/PrintOutput.h">
+<area shape="rect" id="Node000001" title="Output that prints every event in readable form (debugging)." alt="" coords="5,5,224,33"/>
+<area shape="rect" id="Node000002" href="$TinyHID_8h.html" title="Header&#45;only HID bridge: keyboard, mouse, consumer and gamepad events from BLE, Bluetooth Classic,..." alt="" coords="60,81,169,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,47,117,82,112,79,113,51"/>
+</map>

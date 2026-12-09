@@ -1,0 +1,9 @@
+<map id="thid::Esp32USBHIDOutput" name="thid::Esp32USBHIDOutput">
+<area shape="rect" id="Node000001" title="The board appears to the PC as a USB keyboard/mouse/consumer/gamepad device." alt="" coords="58,157,246,184"/>
+<area shape="rect" id="Node000002" href="$classthid_1_1ReportOutput.html" title="Turns normalized events into reports of the composite descriptor." alt="" coords="5,81,147,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="101,117,141,156,136,157,99,122"/>
+<area shape="rect" id="Node000003" href="$classthid_1_1HIDOutput.html" title="Destination of HID events (USB device, BLE peripheral, Stream, uinput ...)." alt="" coords="15,5,137,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="77,46,79,81,73,80,75,51"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="171,81,288,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="207,119,167,158,164,154,202,120"/>
+</map>

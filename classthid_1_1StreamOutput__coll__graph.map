@@ -1,0 +1,5 @@
+<map id="thid::StreamOutput" name="thid::StreamOutput">
+<area shape="rect" id="Node000001" title="Writes every event as a COBS frame (see FrameCodec.h) to a Print." alt="" coords="5,81,151,109"/>
+<area shape="rect" id="Node000002" href="$classthid_1_1HIDOutput.html" title="Destination of HID events (USB device, BLE peripheral, Stream, uinput ...)." alt="" coords="17,5,139,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="80,47,81,81,75,80,76,51"/>
+</map>

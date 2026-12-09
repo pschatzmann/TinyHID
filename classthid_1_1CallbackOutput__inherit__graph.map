@@ -1,0 +1,5 @@
+<map id="thid::CallbackOutput" name="thid::CallbackOutput">
+<area shape="rect" id="Node000001" title="Calls a function for every event routed to it, so events can be processed in the sketch without writi..." alt="" coords="5,81,160,109"/>
+<area shape="rect" id="Node000002" href="$classthid_1_1HIDOutput.html" title="Destination of HID events (USB device, BLE peripheral, Stream, uinput ...)." alt="" coords="21,5,144,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="84,47,85,81,80,80,81,51"/>
+</map>

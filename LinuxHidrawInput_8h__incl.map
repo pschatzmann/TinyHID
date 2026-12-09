@@ -1,0 +1,50 @@
+<map id="src/TinyHID/linux/LinuxHidrawInput.h" name="src/TinyHID/linux/LinuxHidrawInput.h">
+<area shape="rect" id="Node000001" title="Linux hidraw device (/dev/hidrawN): report descriptor + raw reports." alt="" coords="382,5,600,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,73,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="380,46,246,70,89,100,86,95,245,64,384,43"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="97,98,160,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="381,53,176,100,174,95,384,48"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="184,98,296,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="422,52,296,95,294,90,427,49"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="321,98,424,126"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="458,52,405,91,402,87,462,49"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="447,98,535,126"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="492,48,493,84,489,81,490,53"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="576,401,649,428"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="513,48,533,71,549,97,569,140,575,186,575,264,578,298,585,330,603,388,598,385,579,332,572,298,570,265,570,186,564,141,545,99,528,74,512,53"/>
+<area shape="rect" id="Node000008" href="$HIDInput_8h.html" title="Base class of all event sources (BLE, Bluetooth, USB, Stream, CH9350, Linux ...)." alt="" coords="817,98,952,126"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="595,48,809,94,804,95,595,53"/>
+<area shape="rect" id="Node000020" href="$HIDReportParser_8h.html" title="Parses an HID report descriptor and converts input reports into normalized events." alt="" coords="610,98,793,126"/>
+<area shape="poly" id="edge22_Node000001_Node000020" title=" " alt="" coords="547,48,656,91,651,92,547,53"/>
+<area shape="rect" id="Node000021" href="$Logger_8h.html" title="Printf&#45;style logging through the global THID_LOGGER object." alt="" coords="1067,174,1187,201"/>
+<area shape="poly" id="edge24_Node000001_Node000021" title=" " alt="" coords="600,32,681,39,773,51,870,70,964,95,1037,127,1098,165,1093,165,1034,132,962,101,869,75,773,57,681,44,601,37"/>
+<area shape="rect" id="Node000009" href="$HIDEvent_8h.html" title="The event that travels from inputs through the bridge to outputs." alt="" coords="814,174,909,201"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="882,124,872,161,868,157,878,128"/>
+<area shape="rect" id="Node000010" href="$Platform_8h.html" title="Pulls in Arduino.h, or the small Arduino replacement when built on Linux with CMake." alt="" coords="817,249,906,277"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="863,200,864,235,860,232,860,204"/>
+<area shape="rect" id="Node000011" href="$TinyHIDConfig_8h.html" title="Compile time settings and platform detection. Every value can be overridden with a &#45;D build flag or a..." alt="" coords="947,325,1086,353"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="890,275,978,318,972,318,889,280"/>
+<area shape="rect" id="Node000012" href="$ArduinoShim_8h.html" title="Minimal Arduino API (Print, Stream, millis, delay, Serial) for building and running the library on Li..." alt="" coords="758,325,922,353"/>
+<area shape="poly" id="edge11_Node000010_Node000012" title=" " alt="" coords="860,276,850,312,847,308,856,279"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="986,401,1057,428"/>
+<area shape="poly" id="edge19_Node000010_Node000014" title=" " alt="" coords="907,267,1017,286,1068,302,1087,312,1100,324,1106,343,1098,362,1082,380,1061,395,1059,390,1078,376,1094,359,1101,343,1095,326,1084,317,1066,307,1016,292,906,272"/>
+<area shape="rect" id="Node000016" title=" " alt="" coords="693,401,764,428"/>
+<area shape="poly" id="edge21_Node000010_Node000016" title=" " alt="" coords="819,270,720,294,676,309,650,327,645,343,653,360,669,376,691,393,685,392,666,380,648,363,640,344,646,323,674,304,718,289,814,271"/>
+<area shape="rect" id="Node000019" title=" " alt="" coords="661,325,734,353"/>
+<area shape="poly" id="edge20_Node000010_Node000019" title=" " alt="" coords="835,277,741,321,740,316,830,278"/>
+<area shape="poly" id="edge16_Node000012_Node000007" title=" " alt="" coords="802,353,664,399,663,394,797,354"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="1087,401,1162,428"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="891,351,1075,400,1070,400,891,356"/>
+<area shape="poly" id="edge13_Node000012_Node000014" title=" " alt="" coords="873,351,978,395,973,394,872,356"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="1188,401,1253,428"/>
+<area shape="poly" id="edge14_Node000012_Node000015" title=" " alt="" coords="923,351,1037,371,1176,401,1170,401,1036,376,923,356"/>
+<area shape="poly" id="edge15_Node000012_Node000016" title=" " alt="" coords="823,352,762,395,760,390,818,354"/>
+<area shape="rect" id="Node000017" title=" " alt="" coords="797,401,862,428"/>
+<area shape="poly" id="edge17_Node000012_Node000017" title=" " alt="" coords="840,351,836,387,832,383,836,355"/>
+<area shape="rect" id="Node000018" title=" " alt="" coords="886,401,949,428"/>
+<area shape="poly" id="edge18_Node000012_Node000018" title=" " alt="" coords="855,351,896,391,890,389,853,356"/>
+<area shape="poly" id="edge23_Node000020_Node000009" title=" " alt="" coords="731,124,822,167,817,167,730,129"/>
+<area shape="poly" id="edge27_Node000021_Node000010" title=" " alt="" coords="1082,201,922,248,920,243,1077,202"/>
+<area shape="poly" id="edge25_Node000021_Node000013" title=" " alt="" coords="1129,200,1127,387,1122,383,1125,203"/>
+<area shape="poly" id="edge26_Node000021_Node000015" title=" " alt="" coords="1134,199,1212,387,1207,385,1131,204"/>
+</map>

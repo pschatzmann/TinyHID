@@ -1,0 +1,23 @@
+<map id="thid::HIDInput" name="thid::HIDInput">
+<area shape="rect" id="Node000001" title="Source of HID events." alt="" coords="5,240,117,268"/>
+<area shape="rect" id="Node000002" href="$classthid_1_1CH9350Input.html" title="Reads a CH9350L in lower computer mode (SEL high, the default) from a serial port." alt="" coords="184,5,322,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="66,225,78,184,97,136,125,86,163,44,186,31,183,36,166,48,130,89,102,138,83,186,71,226"/>
+<area shape="rect" id="Node000003" href="$classthid_1_1Esp32USBHIDInput.html" title="Receives the reports of all HID interfaces (up to THID_USB_HOST_INTERFACES, hubs supported by the cor..." alt="" coords="165,57,342,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="71,224,106,160,132,125,163,96,188,84,185,88,166,100,136,129,110,163,76,227"/>
+<area shape="rect" id="Node000004" href="$classthid_1_1IdfBTHIDInput.html" title="Discovers Bluetooth Classic peripherals (keyboards, mice, gamepads), connects and converts their repo..." alt="" coords="181,109,326,137"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="80,226,116,186,163,148,192,136,189,140,166,152,119,190,84,229"/>
+<area shape="rect" id="Node000005" href="$classthid_1_1LinuxEvdevInput.html" title="Reads keyboard, mouse, consumer keys and gamepad events from an evdev device." alt="" coords="172,161,334,189"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="99,230,164,199,201,188,197,191,166,204,103,234"/>
+<area shape="rect" id="Node000006" href="$classthid_1_1LinuxHidrawInput.html" title="Reads the report descriptor and the input reports of a hidraw device." alt="" coords="169,213,338,241"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="131,242,171,237,167,241,134,246"/>
+<area shape="rect" id="Node000007" href="$classthid_1_1LinuxMatchInput.html" title="Reads all evdev (or hidraw) devices that match a selector, and picks up devices that appear later,..." alt="" coords="172,265,334,293"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="131,261,174,267,169,270,133,266"/>
+<area shape="rect" id="Node000008" href="$classthid_1_1NimBLEHIDInput.html" title="BLE HID host (central) for ESP32 chips with BLE: connects to BLE keyboards, mice, media remotes,..." alt="" coords="172,317,334,345"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="101,273,166,302,202,316,197,318,164,307,102,278"/>
+<area shape="rect" id="Node000009" href="$classthid_1_1PicoBTHIDInput.html" title="Connects to one Bluetooth HID device and converts its callbacks into events." alt="" coords="176,369,331,397"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="82,277,120,318,166,354,194,368,189,369,163,359,116,321,82,283"/>
+<area shape="rect" id="Node000010" href="$classthid_1_1StreamInput.html" title="Reads frames from a Stream (non&#45;blocking, in loop()) and emits the events." alt="" coords="186,421,320,449"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="74,279,111,344,136,378,166,406,189,421,184,421,163,411,132,381,106,347,73,284"/>
+<area shape="rect" id="Node000011" href="$classthid_1_1TinyUSBHIDInput.html" title="Receives the reports of up to THID_USB_HOST_INTERFACES HID interfaces. The device number of an event ..." alt="" coords="170,473,336,501"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="69,280,83,322,102,369,130,417,166,458,187,473,182,472,163,463,126,421,98,372,78,324,68,285"/>
+</map>

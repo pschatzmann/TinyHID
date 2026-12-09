@@ -1,0 +1,5 @@
+<map id="thid::TinyUSBHIDInput" name="thid::TinyUSBHIDInput">
+<area shape="rect" id="Node000001" title="Receives the reports of up to THID_USB_HOST_INTERFACES HID interfaces. The device number of an event ..." alt="" coords="5,81,172,109"/>
+<area shape="rect" id="Node000002" href="$classthid_1_1HIDInput.html" title="Source of HID events." alt="" coords="33,5,144,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="90,47,91,82,86,80,87,51"/>
+</map>

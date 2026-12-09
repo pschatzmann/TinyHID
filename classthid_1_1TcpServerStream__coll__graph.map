@@ -1,0 +1,9 @@
+<map id="thid::TcpServerStream" name="thid::TcpServerStream">
+<area shape="rect" id="Node000001" title="TCP server for one client at a time: accepts connections on port; a new client replaces the old one." alt="" coords="5,232,170,260"/>
+<area shape="rect" id="Node000002" href="$classthid_1_1FdStream.html" title="Non&#45;blocking Stream on a read and a write file descriptor. write() blocks (with poll) until all bytes..." alt="" coords="29,157,146,184"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,198,90,233,85,231,86,202"/>
+<area shape="rect" id="Node000003" href="$classStream.html" title="Byte input/output like Arduino&#39;s Stream." alt="" coords="53,81,122,109"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="89,122,90,157,85,156,86,127"/>
+<area shape="rect" id="Node000004" href="$classPrint.html" title="Byte output like Arduino&#39;s Print." alt="" coords="62,5,113,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="88,46,90,81,85,80,87,51"/>
+</map>

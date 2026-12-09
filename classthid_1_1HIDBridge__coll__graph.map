@@ -1,0 +1,5 @@
+<map id="thid::HIDBridge" name="thid::HIDBridge">
+<area shape="rect" id="Node000001" title="Collects events of all inputs in a queue and passes them to the outputs." alt="" coords="17,81,137,109"/>
+<area shape="rect" id="Node000002" href="$classthid_1_1HIDEventSink.html" title="Receiver of events (implemented by HIDBridge; inputs call it)." alt="" coords="5,5,149,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="79,47,80,81,74,80,75,51"/>
+</map>

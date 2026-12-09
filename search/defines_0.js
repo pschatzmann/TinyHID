@@ -1,0 +1,21 @@
+var searchData=
+[
+  ['thid_5fble_5fmax_5fdevices_0',['THID_BLE_MAX_DEVICES',['../NimBLEHIDInput_8h.html#a4a323f18e4ad212a74fc7e35e165657d',1,'NimBLEHIDInput.h']]],
+  ['thid_5fch9350_5fmax_5fframe_1',['THID_CH9350_MAX_FRAME',['../CH9350Protocol_8h.html#a58cca6233dfa54482bf116e7afbdde6a',1,'CH9350Protocol.h']]],
+  ['thid_5fhas_5fpio_5fusb_2',['THID_HAS_PIO_USB',['../TinyUSBHIDInput_8h.html#a56bd1e03dce997f30a97d31728ecb2b6',1,'TinyUSBHIDInput.h']]],
+  ['thid_5fmax_5fdescriptor_3',['THID_MAX_DESCRIPTOR',['../TinyHIDConfig_8h.html#a2df9319c7f626e3bf80eea8839649a29',1,'TinyHIDConfig.h']]],
+  ['thid_5fmax_5fdevice_5fstates_4',['THID_MAX_DEVICE_STATES',['../TinyHIDConfig_8h.html#a6e8dc5cb84c6c496613e05ef0aaf6b99',1,'TinyHIDConfig.h']]],
+  ['thid_5fmax_5finputs_5',['THID_MAX_INPUTS',['../TinyHIDConfig_8h.html#af33da0830d6b123e1045a23746dc71a1',1,'TinyHIDConfig.h']]],
+  ['thid_5fmax_5foutputs_6',['THID_MAX_OUTPUTS',['../TinyHIDConfig_8h.html#a5369b46b21c3c2adace54bf4ef97dc16',1,'TinyHIDConfig.h']]],
+  ['thid_5fparser_5fmax_5ffields_7',['THID_PARSER_MAX_FIELDS',['../TinyHIDConfig_8h.html#acfa76b2b501d65835d48492730508645',1,'TinyHIDConfig.h']]],
+  ['thid_5fparser_5fmax_5fusages_8',['THID_PARSER_MAX_USAGES',['../TinyHIDConfig_8h.html#af84f8644543f05e6dc40b3074ed78f25',1,'TinyHIDConfig.h']]],
+  ['thid_5fplatform_5fesp32_9',['THID_PLATFORM_ESP32',['../TinyHIDConfig_8h.html#a9ed643b01b795d171e8bc044c41038a7',1,'TinyHIDConfig.h']]],
+  ['thid_5fplatform_5flinux_10',['THID_PLATFORM_LINUX',['../TinyHIDConfig_8h.html#a7e55aecff5e9bb4f618cb340a65b7418',1,'TinyHIDConfig.h']]],
+  ['thid_5fplatform_5frp2040_11',['THID_PLATFORM_RP2040',['../TinyHIDConfig_8h.html#ae30652df198a2fbcf2c6b1978c059a29',1,'TinyHIDConfig.h']]],
+  ['thid_5fqueue_5fsize_12',['THID_QUEUE_SIZE',['../TinyHIDConfig_8h.html#a57bed5b40053d3a0c662f042997ca666',1,'TinyHIDConfig.h']]],
+  ['thid_5fraw_5fmax_13',['THID_RAW_MAX',['../TinyHIDConfig_8h.html#a83019c6cb047936cfe5ba0ccb75e3412',1,'TinyHIDConfig.h']]],
+  ['thid_5fstream_5fheartbeat_5fms_14',['THID_STREAM_HEARTBEAT_MS',['../TinyHIDConfig_8h.html#ab2b59eff484446b1b7270c8137b8b03a',1,'TinyHIDConfig.h']]],
+  ['thid_5fstream_5fread_5fchunk_15',['THID_STREAM_READ_CHUNK',['../TinyHIDConfig_8h.html#a47ecf33e22cef129871b7e8604a9a2b4',1,'TinyHIDConfig.h']]],
+  ['thid_5fstream_5ftimeout_5fms_16',['THID_STREAM_TIMEOUT_MS',['../TinyHIDConfig_8h.html#a2ec3a2e1f569b39617833cc9721f7364',1,'TinyHIDConfig.h']]],
+  ['thid_5fusb_5fhost_5finterfaces_17',['THID_USB_HOST_INTERFACES',['../Esp32USBHIDInput_8h.html#ab3accc08cf683d99698952c633bbb62c',1,'THID_USB_HOST_INTERFACES:&#160;Esp32USBHIDInput.h'],['../TinyUSBHIDInput_8h.html#ab3accc08cf683d99698952c633bbb62c',1,'THID_USB_HOST_INTERFACES:&#160;TinyUSBHIDInput.h']]]
+];

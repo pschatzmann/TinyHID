@@ -1,0 +1,5 @@
+<map id="thid::LinuxEvdevInput" name="thid::LinuxEvdevInput">
+<area shape="rect" id="Node000001" title="Reads keyboard, mouse, consumer keys and gamepad events from an evdev device." alt="" coords="5,81,168,109"/>
+<area shape="rect" id="Node000002" href="$classthid_1_1HIDInput.html" title="Source of HID events." alt="" coords="31,5,142,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="88,47,89,82,84,80,85,51"/>
+</map>

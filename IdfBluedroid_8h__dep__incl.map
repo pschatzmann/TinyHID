@@ -1,0 +1,7 @@
+<map id="src/TinyHID/ports/esp32/IdfBluedroid.h" name="src/TinyHID/ports/esp32/IdfBluedroid.h">
+<area shape="rect" id="Node000001" title="Starts the Bluetooth controller (BTDM) and Bluedroid once; shared by the ESP&#45;IDF Bluetooth ports." alt="" coords="105,5,282,50"/>
+<area shape="rect" id="Node000002" href="$IdfBTHIDInput_8h.html" title="Bluetooth Classic HID host on the original ESP32 with ESP&#45;IDF&#39;s esp_hidh (Bluedroid)." alt="" coords="5,98,182,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="161,59,119,100,116,95,156,62"/>
+<area shape="rect" id="Node000003" href="$IdfBTHIDOutput_8h.html" title="Bluetooth Classic HID device on the original ESP32 with ESP&#45;IDF&#39;s esp_bt_hid_device API." alt="" coords="205,98,382,143"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="230,58,272,98,267,97,228,63"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="thid::KeyboardTextSink" name="thid::KeyboardTextSink">
+<area shape="rect" id="Node000001" title="Collects the characters typed on keyboards and calls a callback for each line." alt="" coords="5,81,176,109"/>
+<area shape="rect" id="Node000002" href="$classthid_1_1HIDOutput.html" title="Destination of HID events (USB device, BLE peripheral, Stream, uinput ...)." alt="" coords="29,5,152,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="92,47,93,82,88,80,89,51"/>
+</map>

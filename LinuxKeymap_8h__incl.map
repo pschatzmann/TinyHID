@@ -1,0 +1,7 @@
+<map id="src/TinyHID/linux/LinuxKeymap.h" name="src/TinyHID/linux/LinuxKeymap.h">
+<area shape="rect" id="Node000001" title="Conversion between HID usages and Linux input key codes." alt="" coords="57,5,293,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,81,193,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,33,125,72,122,68,159,35"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="217,81,288,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="190,31,230,70,225,70,188,36"/>
+</map>

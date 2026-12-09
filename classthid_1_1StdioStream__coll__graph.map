@@ -1,0 +1,9 @@
+<map id="thid::StdioStream" name="thid::StdioStream">
+<area shape="rect" id="Node000001" title="stdin/stdout as Stream (e.g. to pipe frames through ssh or socat)." alt="" coords="5,232,140,260"/>
+<area shape="rect" id="Node000002" href="$classthid_1_1FdStream.html" title="Non&#45;blocking Stream on a read and a write file descriptor. write() blocks (with poll) until all bytes..." alt="" coords="14,157,131,184"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="74,198,75,233,70,231,71,202"/>
+<area shape="rect" id="Node000003" href="$classStream.html" title="Byte input/output like Arduino&#39;s Stream." alt="" coords="38,81,107,109"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="73,122,75,157,70,156,72,127"/>
+<area shape="rect" id="Node000004" href="$classPrint.html" title="Byte output like Arduino&#39;s Print." alt="" coords="47,5,98,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="73,46,75,81,70,80,72,51"/>
+</map>

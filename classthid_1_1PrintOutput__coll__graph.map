@@ -1,0 +1,5 @@
+<map id="thid::PrintOutput" name="thid::PrintOutput">
+<area shape="rect" id="Node000001" title="Writes one text line per event to a Print, e.g. Serial." alt="" coords="5,81,134,109"/>
+<area shape="rect" id="Node000002" href="$classthid_1_1HIDOutput.html" title="Destination of HID events (USB device, BLE peripheral, Stream, uinput ...)." alt="" coords="8,5,131,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="71,47,72,81,67,80,68,51"/>
+</map>

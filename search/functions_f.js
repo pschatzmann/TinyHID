@@ -1,0 +1,9 @@
+var searchData=
+[
+  ['read_0',['read',['../classStream.html#aea5dee9fcb038148515b7c9212d38dc0',1,'Stream::read()'],['../classStdioSerial.html#a60aaa1d2683283f10dc7c0dc2b36b942',1,'StdioSerial::read()'],['../classthid_1_1FdStream.html#a3878027c1353b3990a9553b9dcc98f82',1,'thid::FdStream::read()'],['../classthid_1_1LoopbackStream.html#ae5532d4f2c7169154dd92f512b11d095',1,'thid::LoopbackStream::read()'],['../classthid_1_1StreamPair_1_1End.html#affdf8c8154d3d4a775cf00ce8ebc4a45',1,'thid::StreamPair::End::read()']]],
+  ['readbytes_1',['readBytes',['../classStream.html#ad0d39f7d69e901836dac736b97bc33a7',1,'Stream::readBytes(uint8_t *buffer, size_t length)'],['../classStream.html#a45fd1336a323ea83b16e8507055f44ea',1,'Stream::readBytes(char *buffer, size_t length)']]],
+  ['releaseall_2',['releaseAll',['../classthid_1_1ReportOutput.html#a25be106fbc2d2537f2d8c32cbf0ca8ce',1,'thid::ReportOutput']]],
+  ['reportdescriptorsize_3',['reportDescriptorSize',['../namespacethid.html#aa72fd198f6661b7eb52f9256cce98cac',1,'thid']]],
+  ['reset_4',['reset',['../classthid_1_1ch9350proto_1_1FrameParser.html#acb17328727f94ec3caf4b3bf8ea7a165',1,'thid::ch9350proto::FrameParser::reset()'],['../classthid_1_1HIDReportParser.html#a4541cd2ca61b5857e4aba64a47c96f34',1,'thid::HIDReportParser::reset()'],['../classthid_1_1InputState.html#af8d04ee3b5841a50ce4539ce3b853415',1,'thid::InputState::reset()'],['../classthid_1_1FrameReader.html#a2437ac9daa1da172610545a880fe44e1',1,'thid::FrameReader::reset()']]],
+  ['route_5',['route',['../classthid_1_1HIDBridge.html#a02642a0130d1f5ee6773dd6856ebbc95',1,'thid::HIDBridge::route(int in, int out, uint16_t typeMask=kAllEvents)'],['../classthid_1_1HIDBridge.html#abe35a8f4451574ca08c43c67ff1d1251',1,'thid::HIDBridge::route(HIDInput &amp;in, HIDOutput &amp;out, uint16_t typeMask=kAllEvents)']]]
+];

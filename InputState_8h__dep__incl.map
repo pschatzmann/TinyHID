@@ -1,0 +1,27 @@
+<map id="src/TinyHID/core/InputState.h" name="src/TinyHID/core/InputState.h">
+<area shape="rect" id="Node000001" title="Merges the keyboards, mouse buttons and consumer keys of several devices into the state of one virtua..." alt="" coords="431,5,642,33"/>
+<area shape="rect" id="Node000002" href="$TinyHID_8h.html" title="Header&#45;only HID bridge: keyboard, mouse, consumer and gamepad events from BLE, Bluetooth Classic,..." alt="" coords="5,182,114,210"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="475,39,346,84,203,138,91,184,89,179,201,133,344,78,480,37"/>
+<area shape="rect" id="Node000003" href="$CH9350Output_8h.html" title="Sends keyboard and mouse events to a PC through a CH9350L in upper computer mode." alt="" coords="356,81,504,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="510,42,460,83,457,78,505,44"/>
+<area shape="rect" id="Node000004" href="$ReportOutput_8h.html" title="Base class for outputs that act as an HID device with the composite descriptor (USB device,..." alt="" coords="573,90,804,117"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="575,38,667,89,662,89,574,43"/>
+<area shape="rect" id="Node000012" href="$LinuxUInputOutput_8h.html" title="Creates virtual Linux input devices (/dev/uinput) from the events." alt="" coords="828,81,1043,126"/>
+<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="616,34,832,80,827,81,616,39"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="341,126,127,176,100,184,98,179,125,171,341,120"/>
+<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="566,122,127,176,98,184,96,179,126,171,566,117"/>
+<area shape="rect" id="Node000005" href="$LinuxBLEHIDOutput_8h.html" title="BLE HID peripheral (HID over GATT) on Linux with BlueZ over D&#45;Bus." alt="" coords="138,182,413,210"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="617,121,336,184,335,179,611,121"/>
+<area shape="rect" id="Node000006" href="$LinuxUHIDOutput_8h.html" title="Virtual HID devices via /dev/uhid: the composite device, or exact copies (raw passthrough)." alt="" coords="437,182,698,210"/>
+<area shape="poly" id="edge7_Node000004_Node000006" title=" " alt="" coords="662,126,586,184,584,179,657,127"/>
+<area shape="rect" id="Node000007" href="$Esp32USBHIDOutput_8h.html" title="USB HID device on ESP32&#45;S2/S3/P4 with the USB library of arduino&#45;esp32." alt="" coords="722,174,898,218"/>
+<area shape="poly" id="edge8_Node000004_Node000007" title=" " alt="" coords="719,124,784,174,778,173,718,129"/>
+<area shape="rect" id="Node000008" href="$IdfBTHIDOutput_8h.html" title="Bluetooth Classic HID device on the original ESP32 with ESP&#45;IDF&#39;s esp_bt_hid_device API." alt="" coords="922,174,1098,218"/>
+<area shape="poly" id="edge9_Node000004_Node000008" title=" " alt="" coords="751,119,936,173,930,173,750,125"/>
+<area shape="rect" id="Node000009" href="$NimBLEHIDOutput_8h.html" title="BLE HID peripheral (keyboard/mouse/consumer/gamepad) with NimBLE&#45;Arduino." alt="" coords="1122,174,1298,218"/>
+<area shape="poly" id="edge10_Node000004_Node000009" title=" " alt="" coords="784,118,817,123,964,146,1111,171,1125,176,1119,176,1110,176,963,151,816,128,784,123"/>
+<area shape="rect" id="Node000010" href="$PicoBTHIDOutput_8h.html" title="Bluetooth Classic or BLE HID device on the Pico W / Pico 2 W (arduino&#45;pico HID_Bluetooth)." alt="" coords="1323,174,1505,218"/>
+<area shape="poly" id="edge11_Node000004_Node000010" title=" " alt="" coords="779,118,817,123,956,138,1064,146,1172,154,1311,171,1325,176,1320,175,1310,176,1172,159,1064,151,955,143,817,128,779,123"/>
+<area shape="rect" id="Node000011" href="$TinyUSBHIDOutput_8h.html" title="USB HID device with Adafruit TinyUSB (RP2040/RP2350; also other Adafruit TinyUSB targets)." alt="" coords="1530,174,1712,218"/>
+<area shape="poly" id="edge12_Node000004_Node000011" title=" " alt="" coords="777,118,817,123,1014,140,1167,145,1321,151,1517,171,1532,176,1526,175,1517,176,1320,156,1167,150,1013,145,817,128,776,123"/>
+</map>

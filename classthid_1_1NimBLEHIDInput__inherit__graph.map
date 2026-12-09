@@ -1,0 +1,9 @@
+<map id="thid::NimBLEHIDInput" name="thid::NimBLEHIDInput">
+<area shape="rect" id="Node000001" title="BLE HID host (central) for ESP32 chips with BLE: connects to BLE keyboards, mice, media remotes,..." alt="" coords="142,81,305,109"/>
+<area shape="rect" id="Node000002" href="$classthid_1_1HIDInput.html" title="Source of HID events." alt="" coords="5,5,117,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="104,37,197,79,193,82,103,42"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="140,5,307,33"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="226,47,226,82,221,79,222,51"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="330,5,504,33"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="371,38,259,83,257,78,366,39"/>
+</map>

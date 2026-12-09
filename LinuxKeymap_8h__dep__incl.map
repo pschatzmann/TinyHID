@@ -1,0 +1,9 @@
+<map id="src/TinyHID/linux/LinuxKeymap.h" name="src/TinyHID/linux/LinuxKeymap.h">
+<area shape="rect" id="Node000001" title="Conversion between HID usages and Linux input key codes." alt="" coords="114,5,350,33"/>
+<area shape="rect" id="Node000002" href="$LinuxEvdevInput_8h.html" title="Linux input device (/dev/input/eventN) as event source." alt="" coords="8,81,219,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="199,44,147,82,143,78,203,40"/>
+<area shape="rect" id="Node000004" href="$LinuxUInputOutput_8h.html" title="Creates virtual Linux input devices (/dev/uinput) from the events." alt="" coords="244,81,458,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="264,39,322,80,317,81,263,45"/>
+<area shape="rect" id="Node000003" href="$LinuxDeviceFinder_8h.html" title="Finds evdev and hidraw devices by name, Bluetooth address or vendor/product id (from sysfs,..." alt="" coords="5,174,222,218"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="115,139,116,175,111,172,112,143"/>
+</map>

@@ -1,0 +1,10 @@
+<map id="src/TinyHID/ch9350/CH9350Protocol.h" name="src/TinyHID/ch9350/CH9350Protocol.h">
+<area shape="rect" id="Node000001" title="Serial protocol of the WCH CH9350L USB keyboard/mouse to UART chip (from the CH9350 datasheet,..." alt="" coords="91,5,238,50"/>
+<area shape="rect" id="Node000002" href="$CH9350Input_8h.html" title="USB keyboards, mice and barcode scanners via a CH9350L module in lower computer mode." alt="" coords="5,98,153,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="132,63,101,100,97,96,135,59"/>
+<area shape="rect" id="Node000004" href="$CH9350Output_8h.html" title="Sends keyboard and mouse events to a PC through a CH9350L in upper computer mode." alt="" coords="177,98,325,143"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="196,58,233,98,228,98,195,64"/>
+<area shape="rect" id="Node000003" href="$TinyHID_8h.html" title="Header&#45;only HID bridge: keyboard, mouse, consumer and gamepad events from BLE, Bluetooth Classic,..." alt="" coords="110,191,218,218"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="113,151,153,190,148,190,111,156"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="220,152,180,192,177,188,215,154"/>
+</map>

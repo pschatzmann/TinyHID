@@ -1,0 +1,5 @@
+<map id="thid::ReportOutput" name="thid::ReportOutput">
+<area shape="rect" id="Node000001" title="Turns normalized events into reports of the composite descriptor." alt="" coords="5,81,147,109"/>
+<area shape="rect" id="Node000002" href="$classthid_1_1HIDOutput.html" title="Destination of HID events (USB device, BLE peripheral, Stream, uinput ...)." alt="" coords="15,5,137,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="78,47,79,81,73,80,74,51"/>
+</map>

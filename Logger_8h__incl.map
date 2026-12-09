@@ -1,0 +1,29 @@
+<map id="src/TinyHID/core/Logger.h" name="src/TinyHID/core/Logger.h">
+<area shape="rect" id="Node000001" title="Printf&#45;style logging through the global THID_LOGGER object." alt="" coords="42,5,230,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,232,80,260"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="133,34,56,219,51,217,128,32"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="103,232,168,260"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="138,32,138,217,133,216,133,34"/>
+<area shape="rect" id="Node000004" href="$Platform_8h.html" title="Pulls in Arduino.h, or the small Arduino replacement when built on Linux with CMake." alt="" coords="402,81,491,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="192,31,389,78,385,81,192,36"/>
+<area shape="rect" id="Node000005" href="$TinyHIDConfig_8h.html" title="Compile time settings and platform detection. Every value can be overridden with a &#45;D build flag or a..." alt="" coords="544,157,682,184"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="477,107,572,150,567,150,476,112"/>
+<area shape="rect" id="Node000006" href="$ArduinoShim_8h.html" title="Minimal Arduino API (Print, Stream, millis, delay, Serial) for building and running the library on Li..." alt="" coords="207,157,371,184"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="421,108,332,152,330,147,416,110"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="622,232,692,260"/>
+<area shape="poly" id="edge13_Node000004_Node000007" title=" " alt="" coords="491,98,547,105,609,117,662,133,683,143,697,155,703,172,701,190,682,223,679,218,696,188,698,172,692,158,680,148,660,138,607,122,547,111,492,103"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="466,232,536,260"/>
+<area shape="poly" id="edge15_Node000004_Node000008" title=" " alt="" coords="443,108,434,145,434,164,438,183,452,204,470,224,465,222,448,207,433,185,428,165,429,144,439,111"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="447,157,520,184"/>
+<area shape="poly" id="edge14_Node000004_Node000012" title=" " alt="" coords="454,107,473,144,468,142,452,112"/>
+<area shape="poly" id="edge6_Node000006_Node000002" title=" " alt="" coords="246,187,95,232,94,227,244,182"/>
+<area shape="poly" id="edge8_Node000006_Node000003" title=" " alt="" coords="264,184,178,228,176,223,259,185"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="356,182,609,234,604,236,355,188"/>
+<area shape="poly" id="edge9_Node000006_Node000008" title=" " alt="" coords="328,182,454,227,448,228,327,188"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="192,232,266,260"/>
+<area shape="poly" id="edge10_Node000006_Node000009" title=" " alt="" coords="281,184,251,222,248,218,276,186"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="290,232,355,260"/>
+<area shape="poly" id="edge11_Node000006_Node000010" title=" " alt="" coords="297,183,313,219,308,217,294,187"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="379,232,442,260"/>
+<area shape="poly" id="edge12_Node000006_Node000011" title=" " alt="" coords="312,182,379,224,373,224,310,187"/>
+</map>

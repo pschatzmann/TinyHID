@@ -1,0 +1,7 @@
+<map id="thid::IdfBTHIDOutput" name="thid::IdfBTHIDOutput">
+<area shape="rect" id="Node000001" title="The ESP32 appears as a Bluetooth Classic keyboard/mouse/consumer/gamepad device. Discoverable while n..." alt="" coords="5,157,162,184"/>
+<area shape="rect" id="Node000002" href="$classthid_1_1ReportOutput.html" title="Turns normalized events into reports of the composite descriptor." alt="" coords="13,81,154,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,123,86,157,81,155,82,126"/>
+<area shape="rect" id="Node000003" href="$classthid_1_1HIDOutput.html" title="Destination of HID events (USB device, BLE peripheral, Stream, uinput ...)." alt="" coords="22,5,145,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="85,46,86,81,81,80,82,51"/>
+</map>

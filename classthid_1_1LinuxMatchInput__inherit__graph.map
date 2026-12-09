@@ -1,0 +1,7 @@
+<map id="thid::LinuxMatchInput" name="thid::LinuxMatchInput">
+<area shape="rect" id="Node000001" title="Reads all evdev (or hidraw) devices that match a selector, and picks up devices that appear later,..." alt="" coords="56,81,218,109"/>
+<area shape="rect" id="Node000002" href="$classthid_1_1HIDInput.html" title="Source of HID events." alt="" coords="5,5,117,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="86,41,126,80,121,81,84,46"/>
+<area shape="rect" id="Node000003" href="$classthid_1_1HIDEventSink.html" title="Receiver of events (implemented by HIDBridge; inputs call it)." alt="" coords="141,5,285,33"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="191,43,152,83,149,78,186,45"/>
+</map>

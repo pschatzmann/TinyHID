@@ -1,0 +1,12 @@
+<map id="src/TinyHID/core/Lock.h" name="src/TinyHID/core/Lock.h">
+<area shape="rect" id="Node000001" title="Small lock usable from tasks, other cores and (on the RP2040) interrupt context." alt="" coords="125,5,299,33"/>
+<area shape="rect" id="Node000002" href="$EventQueue_8h.html" title="Fixed size, lock protected FIFO of HIDEvents." alt="" coords="26,81,249,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="186,46,152,82,148,79,189,42"/>
+<area shape="rect" id="Node000005" href="$LoopbackStream_8h.html" title="In&#45;memory Stream: what is written can be read back (same device forwarding, tests)." alt="" coords="240,157,386,201"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="234,42,263,80,306,156,300,156,259,82,233,47"/>
+<area shape="rect" id="Node000003" href="$HIDBridge_8h.html" title="Connects inputs with outputs." alt="" coords="5,165,216,193"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="130,121,117,166,112,164,127,126"/>
+<area shape="rect" id="Node000004" href="$TinyHID_8h.html" title="Header&#45;only HID bridge: keyboard, mouse, consumer and gamepad events from BLE, Bluetooth Classic,..." alt="" coords="158,249,266,277"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="140,200,199,249,193,249,138,205"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="277,210,229,251,227,246,272,212"/>
+</map>
