@@ -38,6 +38,15 @@ var NAVTREE =
         [ "Example: keyboard and mouse at the same time", "md_docs_2events.html#example-keyboard-and-mouse-at-the-same-time", null ]
       ] ]
     ] ],
+    [ "Potential Improvements", "md_docs_2improvements.html", [
+      [ "Additional microcontrollers", "md_docs_2improvements.html#additional-microcontrollers", [
+        [ "Good fits", "md_docs_2improvements.html#good-fits", null ],
+        [ "Reasonable, with less gain", "md_docs_2improvements.html#reasonable-with-less-gain", null ],
+        [ "Probably not worth it", "md_docs_2improvements.html#probably-not-worth-it", null ],
+        [ "Probably free", "md_docs_2improvements.html#probably-free", null ]
+      ] ],
+      [ "Arduino Nano 33 BLE / BLE Sense (nRF52840, Mbed core)", "md_docs_2improvements.html#arduino-nano-33-ble--ble-sense-nrf52840-mbed-core", null ]
+    ] ],
     [ "Linux", "md_docs_2linux.html", [
       [ "thid-bridge command line tool", "md_docs_2linux.html#thid-bridge-command-line-tool", null ]
     ] ],
@@ -110,7 +119,8 @@ var NAVTREEINDEX =
 "classthid_1_1Lock.html",
 "classthid_1_1PicoBluetoothHIDInput.html#adce9df8f29f75a838904b66358fc470a",
 "classthid_1_1ch9350proto_1_1FrameParser.html#a56548469f60e6232a767897e50822eff",
-"namespacethid_1_1hidusage.html#a879eaf265e8550fa7b2edd4e6e36eae5"
+"namespacethid_1_1hidusage.html#a243e34bc34e31076a5f6494a90cb18d7",
+"structthid_1_1USBHIDOutput.html#afd73c7816dc1290b4fb68cb580de3472"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

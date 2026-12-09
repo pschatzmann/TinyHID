@@ -1,11 +1,11 @@
 <map id="src/TinyHID/core/EventQueue.h" name="src/TinyHID/core/EventQueue.h">
-<area shape="rect" id="Node000001" title="Fixed size, lock protected FIFO of HIDEvents." alt="" coords="261,5,484,33"/>
-<area shape="rect" id="Node000002" href="$HIDEvent_8h.html" title="The event that travels from inputs through the bridge to outputs." alt="" coords="275,81,369,109"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="365,32,342,70,338,66,362,35"/>
-<area shape="rect" id="Node000014" href="$Lock_8h.html" title="Small lock usable from tasks, other cores and (on the RP2040) interrupt context." alt="" coords="393,81,456,109"/>
-<area shape="poly" id="edge15_Node000001_Node000014" title=" " alt="" coords="382,31,409,69,404,68,381,36"/>
+<area shape="rect" id="Node000001" title="Fixed size, lock protected FIFO of HIDEvents." alt="" coords="262,5,486,33"/>
+<area shape="rect" id="Node000002" href="$HIDEvent_8h.html" title="The event that travels from inputs through the bridge to outputs." alt="" coords="276,81,370,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="367,32,343,70,339,66,363,35"/>
+<area shape="rect" id="Node000014" href="$Lock_8h.html" title="Small lock usable from tasks, other cores and (on the RP2040) interrupt context." alt="" coords="394,81,458,109"/>
+<area shape="poly" id="edge15_Node000001_Node000014" title=" " alt="" coords="384,31,411,69,405,68,383,36"/>
 <area shape="rect" id="Node000003" href="$Platform_8h.html" title="Pulls in Arduino.h, or the small Arduino replacement when built on Linux with CMake." alt="" coords="278,157,368,184"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="323,107,325,142,320,140,321,112"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="325,107,326,142,321,140,322,111"/>
 <area shape="rect" id="Node000004" href="$TinyHIDConfig_8h.html" title="Compile time settings and platform detection. Every value can be overridden with a &#45;D build flag or a..." alt="" coords="27,232,166,260"/>
 <area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="281,187,152,230,150,225,284,183"/>
 <area shape="rect" id="Node000005" href="$ArduinoShim_8h.html" title="Minimal Arduino API (Print, Stream, millis, delay, Serial) for building and running the library on Li..." alt="" coords="241,232,405,260"/>
@@ -28,7 +28,7 @@
 <area shape="poly" id="edge10_Node000005_Node000011" title=" " alt="" coords="341,258,391,299,386,298,339,263"/>
 <area shape="rect" id="Node000012" title=" " alt="" coords="473,308,536,336"/>
 <area shape="poly" id="edge11_Node000005_Node000012" title=" " alt="" coords="356,258,461,302,456,302,355,263"/>
-<area shape="poly" id="edge16_Node000014_Node000003" title=" " alt="" coords="409,108,355,150,352,145,404,111"/>
-<area shape="rect" id="Node000015" title=" " alt="" coords="393,157,456,184"/>
-<area shape="poly" id="edge17_Node000014_Node000015" title=" " alt="" coords="426,107,427,142,422,140,423,111"/>
+<area shape="poly" id="edge16_Node000014_Node000003" title=" " alt="" coords="410,108,355,150,352,145,405,111"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="392,157,476,184"/>
+<area shape="poly" id="edge17_Node000014_Node000015" title=" " alt="" coords="429,107,433,142,428,140,426,111"/>
 </map>

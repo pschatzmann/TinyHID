@@ -1,12 +1,17 @@
 var searchData=
 [
-  ['va_5fend_0',['va_end',['../classPrint.html#a96481cc32870c331f8d0fda45ade110c',1,'Print']]],
-  ['va_5fstart_1',['va_start',['../classPrint.html#a65080636429ed9203791764a1307bbc1',1,'Print']]],
-  ['valid_2',['valid',['../classthid_1_1HIDReportParser.html#af966f41c47c3d4e0b66fdf31db677e27',1,'thid::HIDReportParser::valid()'],['../classthid_1_1UHIDDevice.html#aa409e0669f67b314948ad1b013b8c208',1,'thid::UHIDDevice::valid()']]],
-  ['value_3',['value',['../structthid_1_1DependentFalse.html#a20bb674a91dfa5d8d0c296bc53690107',1,'thid::DependentFalse']]],
-  ['vendor_4',['vendor',['../structthid_1_1LinuxDeviceInfo.html#a4fcd0442028100bfb9ed6fadde323632',1,'thid::LinuxDeviceInfo']]],
-  ['version_5',['Version',['../namespacethid_1_1wire.html#ac7fe5da4f5a29b9e7ec62700eb4e05bd',1,'thid::wire']]],
-  ['vid_6',['vid',['../structthid_1_1DeviceData.html#ab9e53f4980614947f9bd37607fb9d05c',1,'thid::DeviceData']]],
-  ['virtual_7',['Virtual',['../namespacethid.html#a1017cfaff927701c264579676b5c598fa615e6f9baca5553d44683a098d342b70',1,'thid']]],
-  ['vlog_8',['vlog',['../classthid_1_1Logger.html#aa134f2db438e4ad120d4e1db0bd938ca',1,'thid::Logger']]]
+  ['uhiddevice_0',['UHIDDevice',['../classthid_1_1UHIDDevice.html',1,'thid']]],
+  ['uniq_1',['uniq',['../structthid_1_1LinuxDeviceInfo.html#ad3abbd7caa98ca2e86bc227bcef8acc9',1,'thid::LinuxDeviceInfo']]],
+  ['unknown_2',['Unknown',['../namespacethid.html#a1017cfaff927701c264579676b5c598fa88183b946cc5f0e8c96b2e66e1c74a7e',1,'thid']]],
+  ['unlock_3',['unlock',['../classthid_1_1Lock.html#a4e6701376adeda3f87199307afdeccfe',1,'thid::Lock']]],
+  ['unroute_4',['unroute',['../classthid_1_1HIDBridge.html#acae3d4ba206181cb73088837c03ba96f',1,'thid::HIDBridge']]],
+  ['unsupported_2eh_5',['Unsupported.h',['../Unsupported_8h.html',1,'']]],
+  ['usage_6',['usage',['../structthid_1_1ConsumerData.html#aba815f20445f55170c755cbb1044c281',1,'thid::ConsumerData::usage'],['../structthid_1_1linuxkeys_1_1ConsumerKey.html#ac776705a001d542953678d0d705b4f11',1,'thid::linuxkeys::ConsumerKey::usage']]],
+  ['usb_7',['USB',['../namespacethid.html#a1017cfaff927701c264579676b5c598fa7aca5ec618f7317328dcd7014cf9bdcf',1,'thid']]],
+  ['usbhidinput_8',['USBHIDInput',['../structthid_1_1USBHIDInput.html',1,'thid::USBHIDInput'],['../structthid_1_1USBHIDInput.html#ac04f1db53095b7059d462eb8a2f3e869',1,'thid::USBHIDInput::USBHIDInput()']]],
+  ['usbhidinput_2eh_9',['USBHIDInput.h',['../USBHIDInput_8h.html',1,'']]],
+  ['usbhidoutput_10',['USBHIDOutput',['../structthid_1_1USBHIDOutput.html',1,'thid::USBHIDOutput'],['../structthid_1_1USBHIDOutput.html#afd73c7816dc1290b4fb68cb580de3472',1,'thid::USBHIDOutput::USBHIDOutput()']]],
+  ['usbhidoutput_2eh_11',['USBHIDOutput.h',['../USBHIDOutput_8h.html',1,'']]],
+  ['usesreportids_12',['usesReportIds',['../classthid_1_1HIDReportParser.html#af10e521629b27030be597d1b1e0295a9',1,'thid::HIDReportParser']]],
+  ['using_20your_20own_20link_13',['Using your own link',['../md_docs_2ps2.html#using-your-own-link',1,'']]]
 ];

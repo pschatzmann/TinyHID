@@ -1,9 +1,9 @@
 <map id="src/TinyHID/core/Lock.h" name="src/TinyHID/core/Lock.h">
-<area shape="rect" id="Node000001" title="Small lock usable from tasks, other cores and (on the RP2040) interrupt context." alt="" coords="285,5,460,33"/>
+<area shape="rect" id="Node000001" title="Small lock usable from tasks, other cores and (on the RP2040) interrupt context." alt="" coords="291,5,465,33"/>
 <area shape="rect" id="Node000002" href="$Platform_8h.html" title="Pulls in Arduino.h, or the small Arduino replacement when built on Linux with CMake." alt="" coords="278,81,368,109"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="366,32,342,70,339,66,362,35"/>
-<area shape="rect" id="Node000013" title=" " alt="" coords="392,81,455,109"/>
-<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="382,31,408,68,403,68,381,36"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="370,32,344,70,340,66,366,35"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="392,81,476,109"/>
+<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="389,31,417,69,412,68,387,36"/>
 <area shape="rect" id="Node000003" href="$TinyHIDConfig_8h.html" title="Compile time settings and platform detection. Every value can be overridden with a &#45;D build flag or a..." alt="" coords="27,157,166,184"/>
 <area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="281,111,152,154,150,149,284,107"/>
 <area shape="rect" id="Node000004" href="$ArduinoShim_8h.html" title="Minimal Arduino API (Print, Stream, millis, delay, Serial) for building and running the library on Li..." alt="" coords="241,157,405,184"/>

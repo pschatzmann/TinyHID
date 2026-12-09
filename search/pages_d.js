@@ -1,9 +1,9 @@
 var searchData=
 [
-  ['on_20the_20esp32_20nimblehidinput_0',['BLE Input on the ESP32 (NimBLEHIDInput)',['../md_docs_2ble-input.html',1,'']]],
-  ['other_20languages_1',['Other languages',['../md_docs_2stream.html#other-languages',1,'']]],
-  ['outputs_2',['Supported inputs and outputs',['../md_docs_2platforms.html#supported-inputs-and-outputs',1,'']]],
-  ['over_20a_20stream_3',['Forwarding over a Stream',['../md_docs_2stream.html',1,'']]],
-  ['own_20code_4',['Processing events in your own code',['../md_docs_2events.html#processing-events-in-your-own-code',1,'']]],
-  ['own_20link_5',['Using your own link',['../md_docs_2ps2.html#using-your-own-link',1,'']]]
+  ['mbed_20core_0',['Arduino Nano 33 BLE / BLE Sense (nRF52840, Mbed core)',['../md_docs_2improvements.html#arduino-nano-33-ble--ble-sense-nrf52840-mbed-core',1,'']]],
+  ['mice_1',['PS/2 Keyboards and Mice',['../md_docs_2ps2.html',1,'']]],
+  ['microcontrollers_2',['Additional microcontrollers',['../md_docs_2improvements.html#additional-microcontrollers',1,'']]],
+  ['modules_3',['CH9350 Modules',['../md_docs_2ch9350.html',1,'']]],
+  ['mouse_4',['Mouse',['../md_docs_2ps2.html#mouse',1,'']]],
+  ['mouse_20at_20the_20same_20time_5',['Example: keyboard and mouse at the same time',['../md_docs_2events.html#example-keyboard-and-mouse-at-the-same-time',1,'']]]
 ];

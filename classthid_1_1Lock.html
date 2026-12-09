@@ -111,9 +111,9 @@ Public Member Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Short critical section; only hold it for a few instructions. </p>
-<p>ESP32: portMUX spinlock (safe across tasks and both cores). RP2040/RP2350: pico-sdk critical_section (safe across cores and from IRQs, as BTstack and TinyUSB callbacks can run there). Linux: std::mutex. </p>
+<p>ESP32: portMUX spinlock (safe across tasks and both cores). RP2040/RP2350: pico-sdk critical_section (safe across cores and from IRQs, as BTstack and TinyUSB callbacks can run there). Linux: std::mutex. Other Arduino boards (single core): interrupts are disabled while the lock is held. </p>
 
-<p class="definition">Definition at line <a class="el" href="Lock_8h_source.html#l00025">25</a> of file <a class="el" href="Lock_8h_source.html">Lock.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="Lock_8h_source.html#l00028">28</a> of file <a class="el" href="Lock_8h_source.html">Lock.h</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="afe0b62016c8d88f06e4c44e7760a0113" name="afe0b62016c8d88f06e4c44e7760a0113"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afe0b62016c8d88f06e4c44e7760a0113">&#9670;&#160;</a></span>Lock() <span class="overload">[1/2]</span></h2>
@@ -140,7 +140,7 @@ Public Member Functions</h2></td></tr>
 
 <p>Creates an unlocked lock. </p>
 
-<p class="definition">Definition at line <a class="el" href="Lock_8h_source.html#l00028">28</a> of file <a class="el" href="Lock_8h_source.html">Lock.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="Lock_8h_source.html#l00031">31</a> of file <a class="el" href="Lock_8h_source.html">Lock.h</a>.</p>
 
 </div>
 </div>
@@ -195,7 +195,7 @@ Public Member Functions</h2></td></tr>
 
 <p>Acquires the lock (waits if necessary). </p>
 
-<p class="definition">Definition at line <a class="el" href="Lock_8h_source.html#l00037">37</a> of file <a class="el" href="Lock_8h_source.html">Lock.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="Lock_8h_source.html#l00040">40</a> of file <a class="el" href="Lock_8h_source.html">Lock.h</a>.</p>
 
 </div>
 </div>
@@ -249,7 +249,7 @@ Public Member Functions</h2></td></tr>
 
 <p>Releases the lock. </p>
 
-<p class="definition">Definition at line <a class="el" href="Lock_8h_source.html#l00047">47</a> of file <a class="el" href="Lock_8h_source.html">Lock.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="Lock_8h_source.html#l00052">52</a> of file <a class="el" href="Lock_8h_source.html">Lock.h</a>.</p>
 
 </div>
 </div>
