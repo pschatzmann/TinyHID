@@ -3,3 +3,4 @@ docs/html/
 examples/idf-classic-bt/sdkconfig
 examples/idf-classic-bt/sdkconfig.old
 examples/idf-classic-bt/build/
+.claude/
